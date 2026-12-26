@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-2dxwHeJrsCH3/mssGS6yr7Ec0NjdvX8C+BasjgzOmOc='; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>0x5366103add2bb251ebdf21c51f2cba27f15eb807: a source without the miner’s comments</title>
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#111;--weak:#666;--line:#d9d9d6;--gone:#efefec;--red:#c01c0c}
+@media (prefers-color-scheme:dark){:root{--paper:#121212;--ink:#f1f1ee;--weak:#999;--line:#3a3a3a;--gone:#262626;--red:#ff8370}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:1120px;padding:28px clamp(14px,4vw,56px) 72px;background:var(--paper);color:var(--ink);font:17px/1.5 "Libre Franklin","Franklin Gothic",Arial,sans-serif}
+p,ul,h1,h2,h3,pre{margin:0;padding:0}
+.top{font-weight:700}
+h1{font-size:clamp(24px,4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:900;margin:28px 0 6px}
+.at{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.is{font-size:clamp(18px,2vw,22px);line-height:1.35;font-weight:600;max-width:46ch;margin-top:20px}
+.no{color:var(--red)}
+.sum{margin-top:14px;max-width:68ch}
+.key{list-style:none;margin-top:24px;border-top:2px solid;max-width:860px}
+.key li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+code,.words pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-variant-ligatures:none;tab-size:4;direction:ltr;unicode-bidi:bidi-override;white-space:pre-wrap;overflow-wrap:anywhere}
+.l code{padding-left:6ch;text-indent:-6ch}
+.key code{font-size:14px;line-height:1.6}
+b{font-weight:800}
+b.k{text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+code i{color:var(--weak)}
+s{text-decoration:none;background:var(--gone);color:var(--weak)}
+s b,s b.k{font-weight:400}
+em{font-style:normal;font-weight:700;color:var(--red)}
+.look{margin-top:26px;border-left:4px solid var(--red);padding-left:16px;max-width:80ch}
+.look h2{font-size:18px}
+.look ul{padding-left:1.1em}
+.look li{margin-top:6px;overflow-wrap:anywhere}
+.file{margin-top:44px}
+.file h2{font-size:16px;font-weight:400;border-bottom:2px solid;padding-bottom:6px;margin-bottom:8px}
+.l{display:grid;grid-template-columns:4.2ch minmax(0,1fr);gap:0 14px;font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.n{color:var(--weak);text-align:right;user-select:none;-webkit-user-select:none}
+.l:target{outline:2px solid}
+.say{font-size:14px;line-height:1.4;margin:10px 0 3px calc(4.2ch + 8px);padding-left:10px;border-left:3px solid var(--weak);max-width:80ch;overflow-wrap:anywhere}
+.here{border-color:var(--ink);font-weight:700}
+.void{color:var(--weak);font-size:13px;margin:3px 0 3px calc(4.2ch + 8px);padding-left:10px}
+details{margin-top:48px;border:2px solid;padding:0 16px}
+summary{position:sticky;top:0;background:var(--paper);font-weight:800;font-size:18px;line-height:1.3;padding:14px 0;cursor:pointer}
+.words h3{font-size:15px;font-weight:400;margin-top:18px}
+.words div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:2px 14px;border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.words pre{font-size:13px;line-height:1.5}
+.end{margin-top:40px;border-top:2px solid;padding-top:14px;max-width:72ch;font-size:16px}
+.end p+p{margin-top:10px}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid;outline-offset:3px}
+@media (max-width:560px){.l{font-size:12px;grid-template-columns:3.4ch minmax(0,1fr);gap:0 9px}.l code{padding-left:3ch;text-indent:-3ch}.say,.void{margin-left:0}.key li,.words div{grid-template-columns:minmax(0,1fr)}}
+@media print{details{display:none}}
+</style>
+</head>
+<body>
+<p class="top">Missing Source</p>
+<main>
+<h1>The code first. The miner’s words last.</h1>
+<p class="at">0x5366103add2bb251ebdf21c51f2cba27f15eb807, solc 0.8.15<br>answer 04f0270bcac14c9b5497e3b30e32e7f60eceb386bf47eba552ab742016061d80</p>
+<p class="is">This source compiles to the program on the chain, byte for byte. It was compiled as you see it here, without its comments.</p>
+<p class="sum">18 names fit an id in the deployed code (15 functions and 3 events). 41 names are the miner’s word. 10 texts are in the deployed code, 4 not found there. 66 comments are taken out.</p>
+<p class="sum"><a href="#f5L13">The contract itself begins in line 13 of <code><i>Main.sol</i></code>.</a></p>
+<ul class="key">
+<li><code><b>rescue_x7Kq2a</b></code><span>This name fits an id in the deployed code. An id has only four bytes, so other names can be found that fit it too.</span></li>
+<li><code><b class=k>transfer</b></code><span>Underlined: public lists of names have it for this id as well, or it is an event, whose whole hash is in the code.</span></li>
+<li><code><i>checkOwner</i></code><span>The miner’s word. Nothing in the deployed code confirms it.</span></li>
+<li><code>&quot;a text&quot; <i>&quot;a text&quot;</i></code><span>Upright: these letters are in the deployed code. That does not make them true. Slanted and pale: they were not found there.</span></li>
+<li><code><s>owner = msg.sender;</s></code><span>Shaded: this is not in the program.</span></li>
+</ul>
+<section class="look"><h2>Look twice</h2><ul>
+<li>Nothing is done or checked in _afterTokenTransfer and _beforeTokenTransfer, whatever the name says.</li>
+<li>File names are the miner’s word too. A file that is called like one of a known library was not compared with it.</li>
+</ul></section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/access/Ownable.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f0L4"><span class="n">4</span><code>pragma solidity ^0.8.0;</code></div>
+<div class="l" id="f0L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f0L6"><span class="n">6</span><code>import <i>&quot;../utils/Context.sol&quot;</i>;</code></div>
+<p class="void">lines 7 to 19: comments or nothing</p>
+<div class="l" id="f0L20"><span class="n">20</span><code>abstract contract <i>Ownable</i> is <i>Context</i> {</code></div>
+<div class="l" id="f0L21"><span class="n">21</span><code>    address private <i>_owner</i>;</code></div>
+<div class="l" id="f0L22"><span class="n">22</span><code></code></div>
+<div class="l" id="f0L23"><span class="n">23</span><code>    event <b class=k title="OwnershipTransferred(address,address): its whole hash is in the deployed code">OwnershipTransferred</b>(address indexed <i>previousOwner</i>, address indexed <i>newOwner</i>);</code></div>
+<p class="void">lines 24 to 27: comments or nothing</p>
+<p class="say gone">Not in the program: a constructor runs once, before the code is there. Lines 28 to 30 are the miner’s guess, and nobody can check it here.</p>
+<div class="l" id="f0L28"><span class="n">28</span><code>    <s>constructor() {</s></code></div>
+<div class="l" id="f0L29"><span class="n">29</span><code>        <s><i>_transferOwnership</i>(<i>_msgSender</i>());</s></code></div>
+<div class="l" id="f0L30"><span class="n">30</span><code>    <s>}</s></code></div>
+<p class="void">lines 31 to 34: comments or nothing</p>
+<div class="l" id="f0L35"><span class="n">35</span><code>    modifier <i>onlyOwner</i>() {</code></div>
+<div class="l" id="f0L36"><span class="n">36</span><code>        <i>_checkOwner</i>();</code></div>
+<div class="l" id="f0L37"><span class="n">37</span><code>        _;</code></div>
+<div class="l" id="f0L38"><span class="n">38</span><code>    }</code></div>
+<p class="void">lines 39 to 42: comments or nothing</p>
+<div class="l" id="f0L43"><span class="n">43</span><code>    function <b class=k title="owner() fits 0x8da5cb5b, one of its functions">owner</b>() public view virtual returns (address) {</code></div>
+<div class="l" id="f0L44"><span class="n">44</span><code>        return <i>_owner</i>;</code></div>
+<div class="l" id="f0L45"><span class="n">45</span><code>    }</code></div>
+<p class="void">lines 46 to 49: comments or nothing</p>
+<div class="l" id="f0L50"><span class="n">50</span><code>    function <i>_checkOwner</i>() internal view virtual {</code></div>
+<div class="l" id="f0L51"><span class="n">51</span><code>        require(<b class=k title="owner() fits 0x8da5cb5b, one of its functions">owner</b>() == <i>_msgSender</i>(), &quot;Ownable: caller is not the owner&quot;);</code></div>
+<div class="l" id="f0L52"><span class="n">52</span><code>    }</code></div>
+<p class="void">lines 53 to 60: comments or nothing</p>
+<div class="l" id="f0L61"><span class="n">61</span><code>    function <b class=k title="renounceOwnership() fits 0x715018a6, one of its functions">renounceOwnership</b>() public virtual <i>onlyOwner</i> {</code></div>
+<div class="l" id="f0L62"><span class="n">62</span><code>        <i>_transferOwnership</i>(address(0));</code></div>
+<div class="l" id="f0L63"><span class="n">63</span><code>    }</code></div>
+<p class="void">lines 64 to 68: comments or nothing</p>
+<div class="l" id="f0L69"><span class="n">69</span><code>    function <b class=k title="transferOwnership(address) fits 0xf2fde38b, one of its functions">transferOwnership</b>(address <i>newOwner</i>) public virtual <i>onlyOwner</i> {</code></div>
+<div class="l" id="f0L70"><span class="n">70</span><code>        require(<i>newOwner</i> != address(0), &quot;Ownable: new owner is the zero address&quot;);</code></div>
+<div class="l" id="f0L71"><span class="n">71</span><code>        <i>_transferOwnership</i>(<i>newOwner</i>);</code></div>
+<div class="l" id="f0L72"><span class="n">72</span><code>    }</code></div>
+<p class="void">lines 73 to 77: comments or nothing</p>
+<div class="l" id="f0L78"><span class="n">78</span><code>    function <i>_transferOwnership</i>(address <i>newOwner</i>) internal virtual {</code></div>
+<div class="l" id="f0L79"><span class="n">79</span><code>        address <i>oldOwner</i> = <i>_owner</i>;</code></div>
+<div class="l" id="f0L80"><span class="n">80</span><code>        <i>_owner</i> = <i>newOwner</i>;</code></div>
+<div class="l" id="f0L81"><span class="n">81</span><code>        emit <b class=k title="OwnershipTransferred(address,address): its whole hash is in the deployed code">OwnershipTransferred</b>(<i>oldOwner</i>, <i>newOwner</i>);</code></div>
+<div class="l" id="f0L82"><span class="n">82</span><code>    }</code></div>
+<div class="l" id="f0L83"><span class="n">83</span><code>}</code></div>
+<div class="l" id="f0L84"><span class="n">84</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/token/ERC20/ERC20.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f1L4"><span class="n">4</span><code>pragma solidity ^0.8.0;</code></div>
+<div class="l" id="f1L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f1L6"><span class="n">6</span><code>import <i>&quot;./IERC20.sol&quot;</i>;</code></div>
+<div class="l" id="f1L7"><span class="n">7</span><code>import <i>&quot;./extensions/IERC20Metadata.sol&quot;</i>;</code></div>
+<div class="l" id="f1L8"><span class="n">8</span><code>import <i>&quot;../../utils/Context.sol&quot;</i>;</code></div>
+<p class="void">lines 9 to 37: comments or nothing</p>
+<div class="l" id="f1L38"><span class="n">38</span><code>contract <i>ERC20</i> is <i>Context</i>, <i>IERC20</i>, <i>IERC20Metadata</i> {</code></div>
+<div class="l" id="f1L39"><span class="n">39</span><code>    mapping(address =&gt; uint256) private <i>_balances</i>;</code></div>
+<div class="l" id="f1L40"><span class="n">40</span><code></code></div>
+<div class="l" id="f1L41"><span class="n">41</span><code>    mapping(address =&gt; mapping(address =&gt; uint256)) private <i>_allowances</i>;</code></div>
+<div class="l" id="f1L42"><span class="n">42</span><code></code></div>
+<div class="l" id="f1L43"><span class="n">43</span><code>    uint256 private <i>_totalSupply</i>;</code></div>
+<div class="l" id="f1L44"><span class="n">44</span><code></code></div>
+<div class="l" id="f1L45"><span class="n">45</span><code>    string private <i>_name</i>;</code></div>
+<div class="l" id="f1L46"><span class="n">46</span><code>    string private <i>_symbol</i>;</code></div>
+<p class="void">lines 47 to 53: comments or nothing</p>
+<p class="say gone">Not in the program: a constructor runs once, before the code is there. Lines 54 to 57 are the miner’s guess, and nobody can check it here.</p>
+<div class="l" id="f1L54"><span class="n">54</span><code>    <s>constructor(string memory <i>name_</i>, string memory <i>symbol_</i>) {</s></code></div>
+<div class="l" id="f1L55"><span class="n">55</span><code>        <s><i>_name</i> = <i>name_</i>;</s></code></div>
+<div class="l" id="f1L56"><span class="n">56</span><code>        <s><i>_symbol</i> = <i>symbol_</i>;</s></code></div>
+<div class="l" id="f1L57"><span class="n">57</span><code>    <s>}</s></code></div>
+<p class="void">lines 58 to 61: comments or nothing</p>
+<div class="l" id="f1L62"><span class="n">62</span><code>    function <b class=k title="name() fits 0x06fdde03, one of its functions">name</b>() public view virtual override returns (string memory) {</code></div>
+<div class="l" id="f1L63"><span class="n">63</span><code>        return <i>_name</i>;</code></div>
+<div class="l" id="f1L64"><span class="n">64</span><code>    }</code></div>
+<p class="void">lines 65 to 69: comments or nothing</p>
+<div class="l" id="f1L70"><span class="n">70</span><code>    function <b class=k title="symbol() fits 0x95d89b41, one of its functions">symbol</b>() public view virtual override returns (string memory) {</code></div>
+<div class="l" id="f1L71"><span class="n">71</span><code>        return <i>_symbol</i>;</code></div>
+<div class="l" id="f1L72"><span class="n">72</span><code>    }</code></div>
+<p class="void">lines 73 to 86: comments or nothing</p>
+<div class="l" id="f1L87"><span class="n">87</span><code>    function <b class=k title="decimals() fits 0x313ce567, one of its functions">decimals</b>() public view virtual override returns (uint8) {</code></div>
+<div class="l" id="f1L88"><span class="n">88</span><code>        return 18;</code></div>
+<div class="l" id="f1L89"><span class="n">89</span><code>    }</code></div>
+<p class="void">lines 90 to 93: comments or nothing</p>
+<div class="l" id="f1L94"><span class="n">94</span><code>    function <b class=k title="totalSupply() fits 0x18160ddd, one of its functions">totalSupply</b>() public view virtual override returns (uint256) {</code></div>
+<div class="l" id="f1L95"><span class="n">95</span><code>        return <i>_totalSupply</i>;</code></div>
+<div class="l" id="f1L96"><span class="n">96</span><code>    }</code></div>
+<p class="void">lines 97 to 100: comments or nothing</p>
+<div class="l" id="f1L101"><span class="n">101</span><code>    function <b class=k title="balanceOf(address) fits 0x70a08231, one of its functions">balanceOf</b>(address <i>account</i>) public view virtual override returns (uint256) {</code></div>
+<div class="l" id="f1L102"><span class="n">102</span><code>        return <i>_balances</i>[<i>account</i>];</code></div>
+<div class="l" id="f1L103"><span class="n">103</span><code>    }</code></div>
+<p class="void">lines 104 to 112: comments or nothing</p>
+<div class="l" id="f1L113"><span class="n">113</span><code>    function <b class=k title="transfer(address,uint256) fits 0xa9059cbb, one of its functions">transfer</b>(address <i>to</i>, uint256 <i>amount</i>) public virtual override returns (bool) {</code></div>
+<div class="l" id="f1L114"><span class="n">114</span><code>        address <i>owner</i> = <i>_msgSender</i>();</code></div>
+<div class="l" id="f1L115"><span class="n">115</span><code>        <i>_transfer</i>(<i>owner</i>, <i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L116"><span class="n">116</span><code>        return true;</code></div>
+<div class="l" id="f1L117"><span class="n">117</span><code>    }</code></div>
+<p class="void">lines 118 to 121: comments or nothing</p>
+<div class="l" id="f1L122"><span class="n">122</span><code>    function <b class=k title="allowance(address,address) fits 0xdd62ed3e, one of its functions">allowance</b>(address <i>owner</i>, address <i>spender</i>) public view virtual override returns (uint256) {</code></div>
+<div class="l" id="f1L123"><span class="n">123</span><code>        return <i>_allowances</i>[<i>owner</i>][<i>spender</i>];</code></div>
+<div class="l" id="f1L124"><span class="n">124</span><code>    }</code></div>
+<p class="void">lines 125 to 135: comments or nothing</p>
+<div class="l" id="f1L136"><span class="n">136</span><code>    function <b class=k title="approve(address,uint256) fits 0x095ea7b3, one of its functions">approve</b>(address <i>spender</i>, uint256 <i>amount</i>) public virtual override returns (bool) {</code></div>
+<div class="l" id="f1L137"><span class="n">137</span><code>        address <i>owner</i> = <i>_msgSender</i>();</code></div>
+<div class="l" id="f1L138"><span class="n">138</span><code>        <i>_approve</i>(<i>owner</i>, <i>spender</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L139"><span class="n">139</span><code>        return true;</code></div>
+<div class="l" id="f1L140"><span class="n">140</span><code>    }</code></div>
+<p class="void">lines 141 to 157: comments or nothing</p>
+<div class="l" id="f1L158"><span class="n">158</span><code>    function <b class=k title="transferFrom(address,address,uint256) fits 0x23b872dd, one of its functions">transferFrom</b>(address <i>from</i>, address <i>to</i>, uint256 <i>amount</i>) public virtual override returns (bool) {</code></div>
+<div class="l" id="f1L159"><span class="n">159</span><code>        address <i>spender</i> = <i>_msgSender</i>();</code></div>
+<div class="l" id="f1L160"><span class="n">160</span><code>        <i>_spendAllowance</i>(<i>from</i>, <i>spender</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L161"><span class="n">161</span><code>        <i>_transfer</i>(<i>from</i>, <i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L162"><span class="n">162</span><code>        return true;</code></div>
+<div class="l" id="f1L163"><span class="n">163</span><code>    }</code></div>
+<p class="void">lines 164 to 176: comments or nothing</p>
+<div class="l" id="f1L177"><span class="n">177</span><code>    function <b class=k title="increaseAllowance(address,uint256) fits 0x39509351, one of its functions">increaseAllowance</b>(address <i>spender</i>, uint256 <i>addedValue</i>) public virtual returns (bool) {</code></div>
+<div class="l" id="f1L178"><span class="n">178</span><code>        address <i>owner</i> = <i>_msgSender</i>();</code></div>
+<div class="l" id="f1L179"><span class="n">179</span><code>        <i>_approve</i>(<i>owner</i>, <i>spender</i>, <b class=k title="allowance(address,address) fits 0xdd62ed3e, one of its functions">allowance</b>(<i>owner</i>, <i>spender</i>) + <i>addedValue</i>);</code></div>
+<div class="l" id="f1L180"><span class="n">180</span><code>        return true;</code></div>
+<div class="l" id="f1L181"><span class="n">181</span><code>    }</code></div>
+<p class="void">lines 182 to 196: comments or nothing</p>
+<div class="l" id="f1L197"><span class="n">197</span><code>    function <b class=k title="decreaseAllowance(address,uint256) fits 0xa457c2d7, one of its functions">decreaseAllowance</b>(address <i>spender</i>, uint256 <i>subtractedValue</i>) public virtual returns (bool) {</code></div>
+<div class="l" id="f1L198"><span class="n">198</span><code>        address <i>owner</i> = <i>_msgSender</i>();</code></div>
+<div class="l" id="f1L199"><span class="n">199</span><code>        uint256 <i>currentAllowance</i> = <b class=k title="allowance(address,address) fits 0xdd62ed3e, one of its functions">allowance</b>(<i>owner</i>, <i>spender</i>);</code></div>
+<div class="l" id="f1L200"><span class="n">200</span><code>        require(<i>currentAllowance</i> &gt;= <i>subtractedValue</i>, &quot;ERC20: decreased allowance below zero&quot;);</code></div>
+<div class="l" id="f1L201"><span class="n">201</span><code>        unchecked {</code></div>
+<div class="l" id="f1L202"><span class="n">202</span><code>            <i>_approve</i>(<i>owner</i>, <i>spender</i>, <i>currentAllowance</i> - <i>subtractedValue</i>);</code></div>
+<div class="l" id="f1L203"><span class="n">203</span><code>        }</code></div>
+<div class="l" id="f1L204"><span class="n">204</span><code></code></div>
+<div class="l" id="f1L205"><span class="n">205</span><code>        return true;</code></div>
+<div class="l" id="f1L206"><span class="n">206</span><code>    }</code></div>
+<p class="void">lines 207 to 221: comments or nothing</p>
+<div class="l" id="f1L222"><span class="n">222</span><code>    function <i>_transfer</i>(address <i>from</i>, address <i>to</i>, uint256 <i>amount</i>) internal virtual {</code></div>
+<div class="l" id="f1L223"><span class="n">223</span><code>        require(<i>from</i> != address(0), &quot;ERC20: transfer from the zero address&quot;);</code></div>
+<div class="l" id="f1L224"><span class="n">224</span><code>        require(<i>to</i> != address(0), &quot;ERC20: transfer to the zero address&quot;);</code></div>
+<div class="l" id="f1L225"><span class="n">225</span><code></code></div>
+<div class="l" id="f1L226"><span class="n">226</span><code>        <i>_beforeTokenTransfer</i>(<i>from</i>, <i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L227"><span class="n">227</span><code></code></div>
+<div class="l" id="f1L228"><span class="n">228</span><code>        uint256 <i>fromBalance</i> = <i>_balances</i>[<i>from</i>];</code></div>
+<div class="l" id="f1L229"><span class="n">229</span><code>        require(<i>fromBalance</i> &gt;= <i>amount</i>, &quot;ERC20: transfer amount exceeds balance&quot;);</code></div>
+<div class="l" id="f1L230"><span class="n">230</span><code>        unchecked {</code></div>
+<div class="l" id="f1L231"><span class="n">231</span><code>            <i>_balances</i>[<i>from</i>] = <i>fromBalance</i> - <i>amount</i>;</code></div>
+<div class="l" id="f1L232"><span class="n">232</span><code></code></div>
+<div class="l" id="f1L233"><span class="n">233</span><code></code></div>
+<div class="l" id="f1L234"><span class="n">234</span><code>            <i>_balances</i>[<i>to</i>] += <i>amount</i>;</code></div>
+<div class="l" id="f1L235"><span class="n">235</span><code>        }</code></div>
+<div class="l" id="f1L236"><span class="n">236</span><code></code></div>
+<div class="l" id="f1L237"><span class="n">237</span><code>        emit <b class=k title="Transfer(address,address,uint256): its whole hash is in the deployed code">Transfer</b>(<i>from</i>, <i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L238"><span class="n">238</span><code></code></div>
+<div class="l" id="f1L239"><span class="n">239</span><code>        <i>_afterTokenTransfer</i>(<i>from</i>, <i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L240"><span class="n">240</span><code>    }</code></div>
+<p class="void">lines 241 to 250: comments or nothing</p>
+<div class="l" id="f1L251"><span class="n">251</span><code>    function <i>_mint</i>(address <i>account</i>, uint256 <i>amount</i>) internal virtual {</code></div>
+<div class="l" id="f1L252"><span class="n">252</span><code>        require(<i>account</i> != address(0), &quot;ERC20: mint to the zero address&quot;);</code></div>
+<div class="l" id="f1L253"><span class="n">253</span><code></code></div>
+<div class="l" id="f1L254"><span class="n">254</span><code>        <i>_beforeTokenTransfer</i>(address(0), <i>account</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L255"><span class="n">255</span><code></code></div>
+<div class="l" id="f1L256"><span class="n">256</span><code>        <i>_totalSupply</i> += <i>amount</i>;</code></div>
+<div class="l" id="f1L257"><span class="n">257</span><code>        unchecked {</code></div>
+<div class="l" id="f1L258"><span class="n">258</span><code></code></div>
+<div class="l" id="f1L259"><span class="n">259</span><code>            <i>_balances</i>[<i>account</i>] += <i>amount</i>;</code></div>
+<div class="l" id="f1L260"><span class="n">260</span><code>        }</code></div>
+<div class="l" id="f1L261"><span class="n">261</span><code>        emit <b class=k title="Transfer(address,address,uint256): its whole hash is in the deployed code">Transfer</b>(address(0), <i>account</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L262"><span class="n">262</span><code></code></div>
+<div class="l" id="f1L263"><span class="n">263</span><code>        <i>_afterTokenTransfer</i>(address(0), <i>account</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L264"><span class="n">264</span><code>    }</code></div>
+<p class="void">lines 265 to 276: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 277 to 293.</p>
+<div class="l" id="f1L277"><span class="n">277</span><code>    <s>function <i>_burn</i>(address <i>account</i>, uint256 <i>amount</i>) internal virtual {</s></code></div>
+<div class="l" id="f1L278"><span class="n">278</span><code>        <s>require(<i>account</i> != address(0), <i>&quot;ERC20: burn from the zero address&quot;</i>);</s></code></div>
+<div class="l" id="f1L279"><span class="n">279</span><code></code></div>
+<div class="l" id="f1L280"><span class="n">280</span><code>        <s><i>_beforeTokenTransfer</i>(<i>account</i>, address(0), <i>amount</i>);</s></code></div>
+<div class="l" id="f1L281"><span class="n">281</span><code></code></div>
+<div class="l" id="f1L282"><span class="n">282</span><code>        <s>uint256 <i>accountBalance</i> = <i>_balances</i>[<i>account</i>];</s></code></div>
+<div class="l" id="f1L283"><span class="n">283</span><code>        <s>require(<i>accountBalance</i> &gt;= <i>amount</i>, <i>&quot;ERC20: burn amount exceeds balance&quot;</i>);</s></code></div>
+<div class="l" id="f1L284"><span class="n">284</span><code>        <s>unchecked {</s></code></div>
+<div class="l" id="f1L285"><span class="n">285</span><code>            <s><i>_balances</i>[<i>account</i>] = <i>accountBalance</i> - <i>amount</i>;</s></code></div>
+<div class="l" id="f1L286"><span class="n">286</span><code></code></div>
+<div class="l" id="f1L287"><span class="n">287</span><code>            <s><i>_totalSupply</i> -= <i>amount</i>;</s></code></div>
+<div class="l" id="f1L288"><span class="n">288</span><code>        <s>}</s></code></div>
+<div class="l" id="f1L289"><span class="n">289</span><code></code></div>
+<div class="l" id="f1L290"><span class="n">290</span><code>        <s>emit <b class=k title="Transfer(address,address,uint256): its whole hash is in the deployed code">Transfer</b>(<i>account</i>, address(0), <i>amount</i>);</s></code></div>
+<div class="l" id="f1L291"><span class="n">291</span><code></code></div>
+<div class="l" id="f1L292"><span class="n">292</span><code>        <s><i>_afterTokenTransfer</i>(<i>account</i>, address(0), <i>amount</i>);</s></code></div>
+<div class="l" id="f1L293"><span class="n">293</span><code>    <s>}</s></code></div>
+<p class="void">lines 294 to 307: comments or nothing</p>
+<div class="l" id="f1L308"><span class="n">308</span><code>    function <i>_approve</i>(address <i>owner</i>, address <i>spender</i>, uint256 <i>amount</i>) internal virtual {</code></div>
+<div class="l" id="f1L309"><span class="n">309</span><code>        require(<i>owner</i> != address(0), &quot;ERC20: approve from the zero address&quot;);</code></div>
+<div class="l" id="f1L310"><span class="n">310</span><code>        require(<i>spender</i> != address(0), &quot;ERC20: approve to the zero address&quot;);</code></div>
+<div class="l" id="f1L311"><span class="n">311</span><code></code></div>
+<div class="l" id="f1L312"><span class="n">312</span><code>        <i>_allowances</i>[<i>owner</i>][<i>spender</i>] = <i>amount</i>;</code></div>
+<div class="l" id="f1L313"><span class="n">313</span><code>        emit <b class=k title="Approval(address,address,uint256): its whole hash is in the deployed code">Approval</b>(<i>owner</i>, <i>spender</i>, <i>amount</i>);</code></div>
+<div class="l" id="f1L314"><span class="n">314</span><code>    }</code></div>
+<p class="void">lines 315 to 323: comments or nothing</p>
+<div class="l" id="f1L324"><span class="n">324</span><code>    function <i>_spendAllowance</i>(address <i>owner</i>, address <i>spender</i>, uint256 <i>amount</i>) internal virtual {</code></div>
+<div class="l" id="f1L325"><span class="n">325</span><code>        uint256 <i>currentAllowance</i> = <b class=k title="allowance(address,address) fits 0xdd62ed3e, one of its functions">allowance</b>(<i>owner</i>, <i>spender</i>);</code></div>
+<div class="l" id="f1L326"><span class="n">326</span><code>        if (<i>currentAllowance</i> != type(uint256).max) {</code></div>
+<div class="l" id="f1L327"><span class="n">327</span><code>            require(<i>currentAllowance</i> &gt;= <i>amount</i>, &quot;ERC20: insufficient allowance&quot;);</code></div>
+<div class="l" id="f1L328"><span class="n">328</span><code>            unchecked {</code></div>
+<div class="l" id="f1L329"><span class="n">329</span><code>                <i>_approve</i>(<i>owner</i>, <i>spender</i>, <i>currentAllowance</i> - <i>amount</i>);</code></div>
+<div class="l" id="f1L330"><span class="n">330</span><code>            }</code></div>
+<div class="l" id="f1L331"><span class="n">331</span><code>        }</code></div>
+<div class="l" id="f1L332"><span class="n">332</span><code>    }</code></div>
+<p class="void">lines 333 to 347: comments or nothing</p>
+<div class="l" id="f1L348"><span class="n">348</span><code>    function <i>_beforeTokenTransfer</i>(address <i>from</i>, address <i>to</i>, uint256 <i>amount</i>) internal virtual {}</code></div>
+<p class="void">lines 349 to 363: comments or nothing</p>
+<div class="l" id="f1L364"><span class="n">364</span><code>    function <i>_afterTokenTransfer</i>(address <i>from</i>, address <i>to</i>, uint256 <i>amount</i>) internal virtual {}</code></div>
+<div class="l" id="f1L365"><span class="n">365</span><code>}</code></div>
+<div class="l" id="f1L366"><span class="n">366</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/token/ERC20/IERC20.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f2L4"><span class="n">4</span><code>pragma solidity ^0.8.0;</code></div>
+<p class="void">lines 5 to 8: comments or nothing</p>
+<div class="l" id="f2L9"><span class="n">9</span><code>interface <i>IERC20</i> {</code></div>
+<p class="void">lines 10 to 15: comments or nothing</p>
+<div class="l" id="f2L16"><span class="n">16</span><code>    event <b class=k title="Transfer(address,address,uint256): its whole hash is in the deployed code">Transfer</b>(address indexed <i>from</i>, address indexed <i>to</i>, uint256 <i>value</i>);</code></div>
+<p class="void">lines 17 to 21: comments or nothing</p>
+<div class="l" id="f2L22"><span class="n">22</span><code>    event <b class=k title="Approval(address,address,uint256): its whole hash is in the deployed code">Approval</b>(address indexed <i>owner</i>, address indexed <i>spender</i>, uint256 <i>value</i>);</code></div>
+<p class="void">lines 23 to 26: comments or nothing</p>
+<div class="l" id="f2L27"><span class="n">27</span><code>    function <b class=k title="totalSupply() fits 0x18160ddd, one of its functions">totalSupply</b>() external view returns (uint256);</code></div>
+<p class="void">lines 28 to 31: comments or nothing</p>
+<div class="l" id="f2L32"><span class="n">32</span><code>    function <b class=k title="balanceOf(address) fits 0x70a08231, one of its functions">balanceOf</b>(address <i>account</i>) external view returns (uint256);</code></div>
+<p class="void">lines 33 to 40: comments or nothing</p>
+<div class="l" id="f2L41"><span class="n">41</span><code>    function <b class=k title="transfer(address,uint256) fits 0xa9059cbb, one of its functions">transfer</b>(address <i>to</i>, uint256 <i>amount</i>) external returns (bool);</code></div>
+<p class="void">lines 42 to 49: comments or nothing</p>
+<div class="l" id="f2L50"><span class="n">50</span><code>    function <b class=k title="allowance(address,address) fits 0xdd62ed3e, one of its functions">allowance</b>(address <i>owner</i>, address <i>spender</i>) external view returns (uint256);</code></div>
+<p class="void">lines 51 to 65: comments or nothing</p>
+<div class="l" id="f2L66"><span class="n">66</span><code>    function <b class=k title="approve(address,uint256) fits 0x095ea7b3, one of its functions">approve</b>(address <i>spender</i>, uint256 <i>amount</i>) external returns (bool);</code></div>
+<p class="void">lines 67 to 76: comments or nothing</p>
+<div class="l" id="f2L77"><span class="n">77</span><code>    function <b class=k title="transferFrom(address,address,uint256) fits 0x23b872dd, one of its functions">transferFrom</b>(address <i>from</i>, address <i>to</i>, uint256 <i>amount</i>) external returns (bool);</code></div>
+<div class="l" id="f2L78"><span class="n">78</span><code>}</code></div>
+<div class="l" id="f2L79"><span class="n">79</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f3L4"><span class="n">4</span><code>pragma solidity ^0.8.0;</code></div>
+<div class="l" id="f3L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f3L6"><span class="n">6</span><code>import <i>&quot;../IERC20.sol&quot;</i>;</code></div>
+<p class="void">lines 7 to 12: comments or nothing</p>
+<div class="l" id="f3L13"><span class="n">13</span><code>interface <i>IERC20Metadata</i> is <i>IERC20</i> {</code></div>
+<p class="void">lines 14 to 16: comments or nothing</p>
+<div class="l" id="f3L17"><span class="n">17</span><code>    function <b class=k title="name() fits 0x06fdde03, one of its functions">name</b>() external view returns (string memory);</code></div>
+<p class="void">lines 18 to 21: comments or nothing</p>
+<div class="l" id="f3L22"><span class="n">22</span><code>    function <b class=k title="symbol() fits 0x95d89b41, one of its functions">symbol</b>() external view returns (string memory);</code></div>
+<p class="void">lines 23 to 26: comments or nothing</p>
+<div class="l" id="f3L27"><span class="n">27</span><code>    function <b class=k title="decimals() fits 0x313ce567, one of its functions">decimals</b>() external view returns (uint8);</code></div>
+<div class="l" id="f3L28"><span class="n">28</span><code>}</code></div>
+<div class="l" id="f3L29"><span class="n">29</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/Context.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f4L4"><span class="n">4</span><code>pragma solidity ^0.8.0;</code></div>
+<p class="void">lines 5 to 15: comments or nothing</p>
+<div class="l" id="f4L16"><span class="n">16</span><code>abstract contract <i>Context</i> {</code></div>
+<div class="l" id="f4L17"><span class="n">17</span><code>    function <i>_msgSender</i>() internal view virtual returns (address) {</code></div>
+<div class="l" id="f4L18"><span class="n">18</span><code>        return msg.sender;</code></div>
+<div class="l" id="f4L19"><span class="n">19</span><code>    }</code></div>
+<div class="l" id="f4L20"><span class="n">20</span><code></code></div>
+<p class="say gone">Not in the program: no instruction comes from lines 21 to 23.</p>
+<div class="l" id="f4L21"><span class="n">21</span><code>    <s>function <i>_msgData</i>() internal view virtual returns (bytes calldata) {</s></code></div>
+<div class="l" id="f4L22"><span class="n">22</span><code>        <s>return msg.data;</s></code></div>
+<div class="l" id="f4L23"><span class="n">23</span><code>    <s>}</s></code></div>
+<div class="l" id="f4L24"><span class="n">24</span><code>}</code></div>
+<div class="l" id="f4L25"><span class="n">25</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>Main.sol</i></code></h2>
+<div class="l" id="f5L1"><span class="n">1</span><code></code></div>
+<div class="l" id="f5L2"><span class="n">2</span><code>pragma solidity 0.8.15;</code></div>
+<div class="l" id="f5L3"><span class="n">3</span><code></code></div>
+<div class="l" id="f5L4"><span class="n">4</span><code>import <i>&quot;@openzeppelin/contracts/token/ERC20/ERC20.sol&quot;</i>;</code></div>
+<div class="l" id="f5L5"><span class="n">5</span><code>import <i>&quot;@openzeppelin/contracts/access/Ownable.sol&quot;</i>;</code></div>
+<p class="void">lines 6 to 12: comments or nothing</p>
+<p class="say here">This is the contract at 0x5366103add2bb251ebdf21c51f2cba27f15eb807.</p>
+<div class="l" id="f5L13"><span class="n">13</span><code>contract <i>Poussins</i> is <i>ERC20</i>, <i>Ownable</i> {</code></div>
+<div class="l" id="f5L14"><span class="n">14</span><code></code></div>
+<div class="l" id="f5L15"><span class="n">15</span><code></code></div>
+<p class="say gone">Not in the program: a constructor runs once, before the code is there. Lines 16 to 18 are the miner’s guess, and nobody can check it here.</p>
+<div class="l" id="f5L16"><span class="n">16</span><code>    <s>constructor() <i>ERC20</i>(<i>&quot;Poussins&quot;</i>, <i>&quot;Poussins&quot;</i>) {</s></code></div>
+<div class="l" id="f5L17"><span class="n">17</span><code>        <s><i>_mint</i>(msg.sender, 35000 * 10 ** <b class=k title="decimals() fits 0x313ce567, one of its functions">decimals</b>());</s></code></div>
+<div class="l" id="f5L18"><span class="n">18</span><code>    <s>}</s></code></div>
+<div class="l" id="f5L19"><span class="n">19</span><code></code></div>
+<div class="l" id="f5L20"><span class="n">20</span><code></code></div>
+<div class="l" id="f5L21"><span class="n">21</span><code>    function <b class=k title="mint(address,uint256) fits 0x40c10f19, one of its functions">mint</b>(address <i>to</i>, uint256 <i>amount</i>) public <i>onlyOwner</i> {</code></div>
+<div class="l" id="f5L22"><span class="n">22</span><code>        <i>_mint</i>(<i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f5L23"><span class="n">23</span><code>    }</code></div>
+<div class="l" id="f5L24"><span class="n">24</span><code>}</code></div>
+<div class="l" id="f5L25"><span class="n">25</span><code></code></div>
+</section>
+<details class="words"><summary>The miner’s words. Nobody has checked them.</summary>
+<h3>In <code>@openzeppelin/contracts/access/Ownable.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v4.9.0) (access/Ownable.sol)</pre></div>
+<div><span>line 8</span><pre>/**
+ * @dev Contract module which provides a basic access control mechanism, where
+ * there is an account (an owner) that can be granted exclusive access to
+ * specific functions.
+ *
+ * By default, the owner account will be the one that deploys the contract. This
+ * can later be changed with {transferOwnership}.
+ *
+ * This module is used through inheritance. It will make available the modifier
+ * `onlyOwner`, which can be applied to your functions to restrict their use to
+ * the owner.
+ */</pre></div>
+<div><span>line 25</span><pre>/**
+     * @dev Initializes the contract setting the deployer as the initial owner.
+     */</pre></div>
+<div><span>line 32</span><pre>/**
+     * @dev Throws if called by any account other than the owner.
+     */</pre></div>
+<div><span>line 40</span><pre>/**
+     * @dev Returns the address of the current owner.
+     */</pre></div>
+<div><span>line 47</span><pre>/**
+     * @dev Throws if the sender is not the owner.
+     */</pre></div>
+<div><span>line 54</span><pre>/**
+     * @dev Leaves the contract without owner. It will not be possible to call
+     * `onlyOwner` functions. Can only be called by the current owner.
+     *
+     * NOTE: Renouncing ownership will leave the contract without an owner,
+     * thereby disabling any functionality that is only available to the owner.
+     */</pre></div>
+<div><span>line 65</span><pre>/**
+     * @dev Transfers ownership of the contract to a new account (`newOwner`).
+     * Can only be called by the current owner.
+     */</pre></div>
+<div><span>line 74</span><pre>/**
+     * @dev Transfers ownership of the contract to a new account (`newOwner`).
+     * Internal function without access restriction.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/token/ERC20/ERC20.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v4.9.0) (token/ERC20/ERC20.sol)</pre></div>
+<div><span>line 10</span><pre>/**
+ * @dev Implementation of the {IERC20} interface.
+ *
+ * This implementation is agnostic to the way tokens are created. This means
+ * that a supply mechanism has to be added in a derived contract using {_mint}.
+ * For a generic mechanism see {ERC20PresetMinterPauser}.
+ *
+ * TIP: For a detailed writeup see our guide
+ * https://forum.openzeppelin.com/t/how-to-implement-erc20-supply-mechanisms/226[How
+ * to implement supply mechanisms].
+ *
+ * The default value of {decimals} is 18. To change this, you should override
+ * this function so it returns a different value.
+ *
+ * We have followed general OpenZeppelin Contracts guidelines: functions revert
+ * instead returning `false` on failure. This behavior is nonetheless
+ * conventional and does not conflict with the expectations of ERC20
+ * applications.
+ *
+ * Additionally, an {Approval} event is emitted on calls to {transferFrom}.
+ * This allows applications to reconstruct the allowance for all accounts just
+ * by listening to said events. Other implementations of the EIP may not emit
+ * these events, as it isn&#x27;t required by the specification.
+ *
+ * Finally, the non-standard {decreaseAllowance} and {increaseAllowance}
+ * functions have been added to mitigate the well-known issues around setting
+ * allowances. See {IERC20-approve}.
+ */</pre></div>
+<div><span>line 48</span><pre>/**
+     * @dev Sets the values for {name} and {symbol}.
+     *
+     * All two of these values are immutable: they can only be set once during
+     * construction.
+     */</pre></div>
+<div><span>line 59</span><pre>/**
+     * @dev Returns the name of the token.
+     */</pre></div>
+<div><span>line 66</span><pre>/**
+     * @dev Returns the symbol of the token, usually a shorter version of the
+     * name.
+     */</pre></div>
+<div><span>line 74</span><pre>/**
+     * @dev Returns the number of decimals used to get its user representation.
+     * For example, if `decimals` equals `2`, a balance of `505` tokens should
+     * be displayed to a user as `5.05` (`505 / 10 ** 2`).
+     *
+     * Tokens usually opt for a value of 18, imitating the relationship between
+     * Ether and Wei. This is the default value returned by this function, unless
+     * it&#x27;s overridden.
+     *
+     * NOTE: This information is only used for _display_ purposes: it in
+     * no way affects any of the arithmetic of the contract, including
+     * {IERC20-balanceOf} and {IERC20-transfer}.
+     */</pre></div>
+<div><span>line 91</span><pre>/**
+     * @dev See {IERC20-totalSupply}.
+     */</pre></div>
+<div><span>line 98</span><pre>/**
+     * @dev See {IERC20-balanceOf}.
+     */</pre></div>
+<div><span>line 105</span><pre>/**
+     * @dev See {IERC20-transfer}.
+     *
+     * Requirements:
+     *
+     * - `to` cannot be the zero address.
+     * - the caller must have a balance of at least `amount`.
+     */</pre></div>
+<div><span>line 119</span><pre>/**
+     * @dev See {IERC20-allowance}.
+     */</pre></div>
+<div><span>line 126</span><pre>/**
+     * @dev See {IERC20-approve}.
+     *
+     * NOTE: If `amount` is the maximum `uint256`, the allowance is not updated on
+     * `transferFrom`. This is semantically equivalent to an infinite approval.
+     *
+     * Requirements:
+     *
+     * - `spender` cannot be the zero address.
+     */</pre></div>
+<div><span>line 142</span><pre>/**
+     * @dev See {IERC20-transferFrom}.
+     *
+     * Emits an {Approval} event indicating the updated allowance. This is not
+     * required by the EIP. See the note at the beginning of {ERC20}.
+     *
+     * NOTE: Does not update the allowance if the current allowance
+     * is the maximum `uint256`.
+     *
+     * Requirements:
+     *
+     * - `from` and `to` cannot be the zero address.
+     * - `from` must have a balance of at least `amount`.
+     * - the caller must have allowance for ``from``&#x27;s tokens of at least
+     * `amount`.
+     */</pre></div>
+<div><span>line 165</span><pre>/**
+     * @dev Atomically increases the allowance granted to `spender` by the caller.
+     *
+     * This is an alternative to {approve} that can be used as a mitigation for
+     * problems described in {IERC20-approve}.
+     *
+     * Emits an {Approval} event indicating the updated allowance.
+     *
+     * Requirements:
+     *
+     * - `spender` cannot be the zero address.
+     */</pre></div>
+<div><span>line 183</span><pre>/**
+     * @dev Atomically decreases the allowance granted to `spender` by the caller.
+     *
+     * This is an alternative to {approve} that can be used as a mitigation for
+     * problems described in {IERC20-approve}.
+     *
+     * Emits an {Approval} event indicating the updated allowance.
+     *
+     * Requirements:
+     *
+     * - `spender` cannot be the zero address.
+     * - `spender` must have allowance for the caller of at least
+     * `subtractedValue`.
+     */</pre></div>
+<div><span>line 208</span><pre>/**
+     * @dev Moves `amount` of tokens from `from` to `to`.
+     *
+     * This internal function is equivalent to {transfer}, and can be used to
+     * e.g. implement automatic token fees, slashing mechanisms, etc.
+     *
+     * Emits a {Transfer} event.
+     *
+     * Requirements:
+     *
+     * - `from` cannot be the zero address.
+     * - `to` cannot be the zero address.
+     * - `from` must have a balance of at least `amount`.
+     */</pre></div>
+<div><span>line 232</span><pre>// Overflow not possible: the sum of all balances is capped by totalSupply, and the sum is preserved by</pre></div>
+<div><span>line 233</span><pre>// decrementing then incrementing.</pre></div>
+<div><span>line 242</span><pre>/** @dev Creates `amount` tokens and assigns them to `account`, increasing
+     * the total supply.
+     *
+     * Emits a {Transfer} event with `from` set to the zero address.
+     *
+     * Requirements:
+     *
+     * - `account` cannot be the zero address.
+     */</pre></div>
+<div><span>line 258</span><pre>// Overflow not possible: balance + amount is at most totalSupply + amount, which is checked above.</pre></div>
+<div><span>line 266</span><pre>/**
+     * @dev Destroys `amount` tokens from `account`, reducing the
+     * total supply.
+     *
+     * Emits a {Transfer} event with `to` set to the zero address.
+     *
+     * Requirements:
+     *
+     * - `account` cannot be the zero address.
+     * - `account` must have at least `amount` tokens.
+     */</pre></div>
+<div><span>line 286</span><pre>// Overflow not possible: amount &lt;= accountBalance &lt;= totalSupply.</pre></div>
+<div><span>line 295</span><pre>/**
+     * @dev Sets `amount` as the allowance of `spender` over the `owner` s tokens.
+     *
+     * This internal function is equivalent to `approve`, and can be used to
+     * e.g. set automatic allowances for certain subsystems, etc.
+     *
+     * Emits an {Approval} event.
+     *
+     * Requirements:
+     *
+     * - `owner` cannot be the zero address.
+     * - `spender` cannot be the zero address.
+     */</pre></div>
+<div><span>line 316</span><pre>/**
+     * @dev Updates `owner` s allowance for `spender` based on spent `amount`.
+     *
+     * Does not update the allowance amount in case of infinite allowance.
+     * Revert if not enough allowance is available.
+     *
+     * Might emit an {Approval} event.
+     */</pre></div>
+<div><span>line 334</span><pre>/**
+     * @dev Hook that is called before any transfer of tokens. This includes
+     * minting and burning.
+     *
+     * Calling conditions:
+     *
+     * - when `from` and `to` are both non-zero, `amount` of ``from``&#x27;s tokens
+     * will be transferred to `to`.
+     * - when `from` is zero, `amount` tokens will be minted for `to`.
+     * - when `to` is zero, `amount` of ``from``&#x27;s tokens will be burned.
+     * - `from` and `to` are never both zero.
+     *
+     * To learn more about hooks, head to xref:ROOT:extending-contracts.adoc#using-hooks[Using Hooks].
+     */</pre></div>
+<div><span>line 350</span><pre>/**
+     * @dev Hook that is called after any transfer of tokens. This includes
+     * minting and burning.
+     *
+     * Calling conditions:
+     *
+     * - when `from` and `to` are both non-zero, `amount` of ``from``&#x27;s tokens
+     * has been transferred to `to`.
+     * - when `from` is zero, `amount` tokens have been minted for `to`.
+     * - when `to` is zero, `amount` of ``from``&#x27;s tokens have been burned.
+     * - `from` and `to` are never both zero.
+     *
+     * To learn more about hooks, head to xref:ROOT:extending-contracts.adoc#using-hooks[Using Hooks].
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/token/ERC20/IERC20.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v4.9.0) (token/ERC20/IERC20.sol)</pre></div>
+<div><span>line 6</span><pre>/**
+ * @dev Interface of the ERC20 standard as defined in the EIP.
+ */</pre></div>
+<div><span>line 10</span><pre>/**
+     * @dev Emitted when `value` tokens are moved from one account (`from`) to
+     * another (`to`).
+     *
+     * Note that `value` may be zero.
+     */</pre></div>
+<div><span>line 18</span><pre>/**
+     * @dev Emitted when the allowance of a `spender` for an `owner` is set by
+     * a call to {approve}. `value` is the new allowance.
+     */</pre></div>
+<div><span>line 24</span><pre>/**
+     * @dev Returns the amount of tokens in existence.
+     */</pre></div>
+<div><span>line 29</span><pre>/**
+     * @dev Returns the amount of tokens owned by `account`.
+     */</pre></div>
+<div><span>line 34</span><pre>/**
+     * @dev Moves `amount` tokens from the caller&#x27;s account to `to`.
+     *
+     * Returns a boolean value indicating whether the operation succeeded.
+     *
+     * Emits a {Transfer} event.
+     */</pre></div>
+<div><span>line 43</span><pre>/**
+     * @dev Returns the remaining number of tokens that `spender` will be
+     * allowed to spend on behalf of `owner` through {transferFrom}. This is
+     * zero by default.
+     *
+     * This value changes when {approve} or {transferFrom} are called.
+     */</pre></div>
+<div><span>line 52</span><pre>/**
+     * @dev Sets `amount` as the allowance of `spender` over the caller&#x27;s tokens.
+     *
+     * Returns a boolean value indicating whether the operation succeeded.
+     *
+     * IMPORTANT: Beware that changing an allowance with this method brings the risk
+     * that someone may use both the old and the new allowance by unfortunate
+     * transaction ordering. One possible solution to mitigate this race
+     * condition is to first reduce the spender&#x27;s allowance to 0 and set the
+     * desired value afterwards:
+     * https://github.com/ethereum/EIPs/issues/20#issuecomment-263524729
+     *
+     * Emits an {Approval} event.
+     */</pre></div>
+<div><span>line 68</span><pre>/**
+     * @dev Moves `amount` tokens from `from` to `to` using the
+     * allowance mechanism. `amount` is then deducted from the caller&#x27;s
+     * allowance.
+     *
+     * Returns a boolean value indicating whether the operation succeeded.
+     *
+     * Emits a {Transfer} event.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts v4.4.1 (token/ERC20/extensions/IERC20Metadata.sol)</pre></div>
+<div><span>line 8</span><pre>/**
+ * @dev Interface for the optional metadata functions from the ERC20 standard.
+ *
+ * _Available since v4.1._
+ */</pre></div>
+<div><span>line 14</span><pre>/**
+     * @dev Returns the name of the token.
+     */</pre></div>
+<div><span>line 19</span><pre>/**
+     * @dev Returns the symbol of the token.
+     */</pre></div>
+<div><span>line 24</span><pre>/**
+     * @dev Returns the decimals places of the token.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/Context.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts v4.4.1 (utils/Context.sol)</pre></div>
+<div><span>line 6</span><pre>/**
+ * @dev Provides information about the current execution context, including the
+ * sender of the transaction and its data. While these are generally available
+ * via msg.sender and msg.data, they should not be accessed in such a direct
+ * manner, since when dealing with meta-transactions the account sending and
+ * paying for execution may not be the actual sender (as far as an application
+ * is concerned).
+ *
+ * This contract is only required for intermediate, library-like contracts.
+ */</pre></div>
+<h3>In <code>Main.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 7</span><pre>// The token &quot;Poussins&quot;, built from OpenZeppelin Contracts 4.9.2 (MIT licence).</pre></div>
+<div><span>line 8</span><pre>// The owner can make any number of new tokens for any address with mint().</pre></div>
+<div><span>line 9</span><pre>// Nobody can stop transfers or take tokens from a wallet without permission.</pre></div>
+<div><span>line 10</span><pre>//</pre></div>
+<div><span>line 11</span><pre>// Written after the text that was published for this contract in a public question, and checked against the</pre></div>
+<div><span>line 12</span><pre>// deployed bytecode.</pre></div>
+<div><span>line 14</span><pre>// The constructor is not part of the deployed code. This one, from the text that was published for</pre></div>
+<div><span>line 15</span><pre>// this contract in a public question, compiles to the same bytes as the transaction that made it.</pre></div>
+<div><span>line 20</span><pre>// Makes `amount` new tokens for `to`. Only the owner, without a limit.</pre></div>
+</details>
+<div class="end">
+<p>A name that fits is still only a name. Nothing makes a function do what it is called. What it does stands in its lines.</p>
+<p>The compiler proves the program and says nothing about words. This page takes them out of the way. It does not say whether the program is safe.</p>
+<p>Anybody can make it again from the answer and the chain, with <code>missing read</code> from <a href="https://github.com/nobosslab/missing-source">our code</a>.</p>
+</div>
+</main>
+</body>
+</html>

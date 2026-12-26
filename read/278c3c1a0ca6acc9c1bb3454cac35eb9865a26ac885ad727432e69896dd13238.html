@@ -1,0 +1,1565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-2dxwHeJrsCH3/mssGS6yr7Ec0NjdvX8C+BasjgzOmOc='; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>0x7ecad265e9161fa2c534f53c75d378a8ba6b5731: a source without the miner’s comments</title>
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#111;--weak:#666;--line:#d9d9d6;--gone:#efefec;--red:#c01c0c}
+@media (prefers-color-scheme:dark){:root{--paper:#121212;--ink:#f1f1ee;--weak:#999;--line:#3a3a3a;--gone:#262626;--red:#ff8370}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:1120px;padding:28px clamp(14px,4vw,56px) 72px;background:var(--paper);color:var(--ink);font:17px/1.5 "Libre Franklin","Franklin Gothic",Arial,sans-serif}
+p,ul,h1,h2,h3,pre{margin:0;padding:0}
+.top{font-weight:700}
+h1{font-size:clamp(24px,4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:900;margin:28px 0 6px}
+.at{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.is{font-size:clamp(18px,2vw,22px);line-height:1.35;font-weight:600;max-width:46ch;margin-top:20px}
+.no{color:var(--red)}
+.sum{margin-top:14px;max-width:68ch}
+.key{list-style:none;margin-top:24px;border-top:2px solid;max-width:860px}
+.key li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+code,.words pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-variant-ligatures:none;tab-size:4;direction:ltr;unicode-bidi:bidi-override;white-space:pre-wrap;overflow-wrap:anywhere}
+.l code{padding-left:6ch;text-indent:-6ch}
+.key code{font-size:14px;line-height:1.6}
+b{font-weight:800}
+b.k{text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+code i{color:var(--weak)}
+s{text-decoration:none;background:var(--gone);color:var(--weak)}
+s b,s b.k{font-weight:400}
+em{font-style:normal;font-weight:700;color:var(--red)}
+.look{margin-top:26px;border-left:4px solid var(--red);padding-left:16px;max-width:80ch}
+.look h2{font-size:18px}
+.look ul{padding-left:1.1em}
+.look li{margin-top:6px;overflow-wrap:anywhere}
+.file{margin-top:44px}
+.file h2{font-size:16px;font-weight:400;border-bottom:2px solid;padding-bottom:6px;margin-bottom:8px}
+.l{display:grid;grid-template-columns:4.2ch minmax(0,1fr);gap:0 14px;font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.n{color:var(--weak);text-align:right;user-select:none;-webkit-user-select:none}
+.l:target{outline:2px solid}
+.say{font-size:14px;line-height:1.4;margin:10px 0 3px calc(4.2ch + 8px);padding-left:10px;border-left:3px solid var(--weak);max-width:80ch;overflow-wrap:anywhere}
+.here{border-color:var(--ink);font-weight:700}
+.void{color:var(--weak);font-size:13px;margin:3px 0 3px calc(4.2ch + 8px);padding-left:10px}
+details{margin-top:48px;border:2px solid;padding:0 16px}
+summary{position:sticky;top:0;background:var(--paper);font-weight:800;font-size:18px;line-height:1.3;padding:14px 0;cursor:pointer}
+.words h3{font-size:15px;font-weight:400;margin-top:18px}
+.words div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:2px 14px;border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.words pre{font-size:13px;line-height:1.5}
+.end{margin-top:40px;border-top:2px solid;padding-top:14px;max-width:72ch;font-size:16px}
+.end p+p{margin-top:10px}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid;outline-offset:3px}
+@media (max-width:560px){.l{font-size:12px;grid-template-columns:3.4ch minmax(0,1fr);gap:0 9px}.l code{padding-left:3ch;text-indent:-3ch}.say,.void{margin-left:0}.key li,.words div{grid-template-columns:minmax(0,1fr)}}
+@media print{details{display:none}}
+</style>
+</head>
+<body>
+<p class="top">Missing Source</p>
+<main>
+<h1>The code first. The miner’s words last.</h1>
+<p class="at">0x7ecad265e9161fa2c534f53c75d378a8ba6b5731, solc 0.8.24<br>answer 278c3c1a0ca6acc9c1bb3454cac35eb9865a26ac885ad727432e69896dd13238</p>
+<p class="is">This source compiles to the program on the chain, byte for byte. It was compiled as you see it here, without its comments.</p>
+<p class="sum">41 names fit an id in the deployed code (24 functions, 3 functions of other contracts, 6 errors and 8 events). 120 names are the miner’s word. 23 texts are in the deployed code, 1 not found there. 182 comments are taken out.</p>
+<p class="sum"><a href="#f13L22">The contract itself begins in line 22 of <code><i>Main.sol</i></code>.</a></p>
+<ul class="key">
+<li><code><b>rescue_x7Kq2a</b></code><span>This name fits an id in the deployed code. An id has only four bytes, so other names can be found that fit it too.</span></li>
+<li><code><b class=k>transfer</b></code><span>Underlined: public lists of names have it for this id as well, or it is an event, whose whole hash is in the code.</span></li>
+<li><code><i>checkOwner</i></code><span>The miner’s word. Nothing in the deployed code confirms it.</span></li>
+<li><code>&quot;a text&quot; <i>&quot;a text&quot;</i></code><span>Upright: these letters are in the deployed code. That does not make them true. Slanted and pale: they were not found there.</span></li>
+<li><code><s>owner = msg.sender;</s></code><span>Shaded: this is not in the program.</span></li>
+</ul>
+<section class="look"><h2>Look twice</h2><ul>
+<li>File names are the miner’s word too. A file that is called like one of a known library was not compared with it.</li>
+<li>lcen fits 0x1360051b, but no public list of names has it: it may be made up to fit.</li>
+<li>batchRegistered fits 0x5eeab7e8, but no public list of names has it: it may be made up to fit.</li>
+<li>batchRegisteredAtBlock fits 0x8f33020b, but no public list of names has it: it may be made up to fit.</li>
+<li>batchPayloadHash fits 0xd319916d, but no public list of names has it: it may be made up to fit.</li>
+<li>setClaimableBatch fits 0xf8297d3c, but no public list of names has it: it may be made up to fit.</li>
+</ul></section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/access/AccessControl.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f0L4"><span class="n">4</span><code>pragma solidity ^0.8.20;</code></div>
+<div class="l" id="f0L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f0L6"><span class="n">6</span><code>import {<i>IAccessControl</i>} from <i>&quot;./IAccessControl.sol&quot;</i>;</code></div>
+<div class="l" id="f0L7"><span class="n">7</span><code>import {<i>Context</i>} from <i>&quot;../utils/Context.sol&quot;</i>;</code></div>
+<div class="l" id="f0L8"><span class="n">8</span><code>import {<i>IERC165</i>, <i>ERC165</i>} from <i>&quot;../utils/introspection/ERC165.sol&quot;</i>;</code></div>
+<p class="void">lines 9 to 48: comments or nothing</p>
+<div class="l" id="f0L49"><span class="n">49</span><code>abstract contract <i>AccessControl</i> is <i>Context</i>, <i>IAccessControl</i>, <i>ERC165</i> {</code></div>
+<div class="l" id="f0L50"><span class="n">50</span><code>    struct <i>RoleData</i> {</code></div>
+<div class="l" id="f0L51"><span class="n">51</span><code>        mapping(address <i>account</i> =&gt; bool) <i>hasRole</i>;</code></div>
+<div class="l" id="f0L52"><span class="n">52</span><code>        bytes32 <i>adminRole</i>;</code></div>
+<div class="l" id="f0L53"><span class="n">53</span><code>    }</code></div>
+<div class="l" id="f0L54"><span class="n">54</span><code></code></div>
+<div class="l" id="f0L55"><span class="n">55</span><code>    mapping(bytes32 <i>role</i> =&gt; <i>RoleData</i>) private <i>_roles</i>;</code></div>
+<div class="l" id="f0L56"><span class="n">56</span><code></code></div>
+<div class="l" id="f0L57"><span class="n">57</span><code>    bytes32 public constant <b class=k title="DEFAULT_ADMIN_ROLE() fits 0xa217fddf, one of its functions">DEFAULT_ADMIN_ROLE</b> = 0x00;</code></div>
+<p class="void">lines 58 to 62: comments or nothing</p>
+<div class="l" id="f0L63"><span class="n">63</span><code>    modifier <i>onlyRole</i>(bytes32 <i>role</i>) {</code></div>
+<div class="l" id="f0L64"><span class="n">64</span><code>        <i>_checkRole</i>(<i>role</i>);</code></div>
+<div class="l" id="f0L65"><span class="n">65</span><code>        _;</code></div>
+<div class="l" id="f0L66"><span class="n">66</span><code>    }</code></div>
+<div class="l" id="f0L67"><span class="n">67</span><code></code></div>
+<div class="l" id="f0L68"><span class="n">68</span><code></code></div>
+<div class="l" id="f0L69"><span class="n">69</span><code>    function <b class=k title="supportsInterface(bytes4) fits 0x01ffc9a7, one of its functions">supportsInterface</b>(bytes4 <i>interfaceId</i>) public view virtual override returns (bool) {</code></div>
+<div class="l" id="f0L70"><span class="n">70</span><code>        return <i>interfaceId</i> == type(<i>IAccessControl</i>).interfaceId || super.<b class=k title="supportsInterface(bytes4) fits 0x01ffc9a7, one of its functions">supportsInterface</b>(<i>interfaceId</i>);</code></div>
+<div class="l" id="f0L71"><span class="n">71</span><code>    }</code></div>
+<p class="void">lines 72 to 75: comments or nothing</p>
+<div class="l" id="f0L76"><span class="n">76</span><code>    function <b class=k title="hasRole(bytes32,address) fits 0x91d14854, one of its functions">hasRole</b>(bytes32 <i>role</i>, address <i>account</i>) public view virtual returns (bool) {</code></div>
+<div class="l" id="f0L77"><span class="n">77</span><code>        return <i>_roles</i>[<i>role</i>].<i>hasRole</i>[<i>account</i>];</code></div>
+<div class="l" id="f0L78"><span class="n">78</span><code>    }</code></div>
+<p class="void">lines 79 to 83: comments or nothing</p>
+<div class="l" id="f0L84"><span class="n">84</span><code>    function <i>_checkRole</i>(bytes32 <i>role</i>) internal view virtual {</code></div>
+<div class="l" id="f0L85"><span class="n">85</span><code>        <i>_checkRole</i>(<i>role</i>, <i>_msgSender</i>());</code></div>
+<div class="l" id="f0L86"><span class="n">86</span><code>    }</code></div>
+<p class="void">lines 87 to 91: comments or nothing</p>
+<div class="l" id="f0L92"><span class="n">92</span><code>    function <i>_checkRole</i>(bytes32 <i>role</i>, address <i>account</i>) internal view virtual {</code></div>
+<div class="l" id="f0L93"><span class="n">93</span><code>        if (!<b class=k title="hasRole(bytes32,address) fits 0x91d14854, one of its functions">hasRole</b>(<i>role</i>, <i>account</i>)) {</code></div>
+<div class="l" id="f0L94"><span class="n">94</span><code>            revert <b class=k title="AccessControlUnauthorizedAccount(address,bytes32) fits 0xe2517d3f, an error">AccessControlUnauthorizedAccount</b>(<i>account</i>, <i>role</i>);</code></div>
+<div class="l" id="f0L95"><span class="n">95</span><code>        }</code></div>
+<div class="l" id="f0L96"><span class="n">96</span><code>    }</code></div>
+<p class="void">lines 97 to 103: comments or nothing</p>
+<div class="l" id="f0L104"><span class="n">104</span><code>    function <b class=k title="getRoleAdmin(bytes32) fits 0x248a9ca3, one of its functions">getRoleAdmin</b>(bytes32 <i>role</i>) public view virtual returns (bytes32) {</code></div>
+<div class="l" id="f0L105"><span class="n">105</span><code>        return <i>_roles</i>[<i>role</i>].<i>adminRole</i>;</code></div>
+<div class="l" id="f0L106"><span class="n">106</span><code>    }</code></div>
+<p class="void">lines 107 to 119: comments or nothing</p>
+<div class="l" id="f0L120"><span class="n">120</span><code>    function <b class=k title="grantRole(bytes32,address) fits 0x2f2ff15d, one of its functions">grantRole</b>(bytes32 <i>role</i>, address <i>account</i>) public virtual <i>onlyRole</i>(<b class=k title="getRoleAdmin(bytes32) fits 0x248a9ca3, one of its functions">getRoleAdmin</b>(<i>role</i>)) {</code></div>
+<div class="l" id="f0L121"><span class="n">121</span><code>        <i>_grantRole</i>(<i>role</i>, <i>account</i>);</code></div>
+<div class="l" id="f0L122"><span class="n">122</span><code>    }</code></div>
+<p class="void">lines 123 to 134: comments or nothing</p>
+<div class="l" id="f0L135"><span class="n">135</span><code>    function <b class=k title="revokeRole(bytes32,address) fits 0xd547741f, one of its functions">revokeRole</b>(bytes32 <i>role</i>, address <i>account</i>) public virtual <i>onlyRole</i>(<b class=k title="getRoleAdmin(bytes32) fits 0x248a9ca3, one of its functions">getRoleAdmin</b>(<i>role</i>)) {</code></div>
+<div class="l" id="f0L136"><span class="n">136</span><code>        <i>_revokeRole</i>(<i>role</i>, <i>account</i>);</code></div>
+<div class="l" id="f0L137"><span class="n">137</span><code>    }</code></div>
+<p class="void">lines 138 to 154: comments or nothing</p>
+<div class="l" id="f0L155"><span class="n">155</span><code>    function <b class=k title="renounceRole(bytes32,address) fits 0x36568abe, one of its functions">renounceRole</b>(bytes32 <i>role</i>, address <i>callerConfirmation</i>) public virtual {</code></div>
+<div class="l" id="f0L156"><span class="n">156</span><code>        if (<i>callerConfirmation</i> != <i>_msgSender</i>()) {</code></div>
+<div class="l" id="f0L157"><span class="n">157</span><code>            revert <b class=k title="AccessControlBadConfirmation() fits 0x6697b232, an error">AccessControlBadConfirmation</b>();</code></div>
+<div class="l" id="f0L158"><span class="n">158</span><code>        }</code></div>
+<div class="l" id="f0L159"><span class="n">159</span><code></code></div>
+<div class="l" id="f0L160"><span class="n">160</span><code>        <i>_revokeRole</i>(<i>role</i>, <i>callerConfirmation</i>);</code></div>
+<div class="l" id="f0L161"><span class="n">161</span><code>    }</code></div>
+<p class="void">lines 162 to 167: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 168 to 172.</p>
+<div class="l" id="f0L168"><span class="n">168</span><code>    <s>function <i>_setRoleAdmin</i>(bytes32 <i>role</i>, bytes32 <i>adminRole</i>) internal virtual {</s></code></div>
+<div class="l" id="f0L169"><span class="n">169</span><code>        <s>bytes32 <i>previousAdminRole</i> = <b class=k title="getRoleAdmin(bytes32) fits 0x248a9ca3, one of its functions">getRoleAdmin</b>(<i>role</i>);</s></code></div>
+<div class="l" id="f0L170"><span class="n">170</span><code>        <s><i>_roles</i>[<i>role</i>].<i>adminRole</i> = <i>adminRole</i>;</s></code></div>
+<div class="l" id="f0L171"><span class="n">171</span><code>        <s>emit <i>RoleAdminChanged</i>(<i>role</i>, <i>previousAdminRole</i>, <i>adminRole</i>);</s></code></div>
+<div class="l" id="f0L172"><span class="n">172</span><code>    <s>}</s></code></div>
+<p class="void">lines 173 to 180: comments or nothing</p>
+<div class="l" id="f0L181"><span class="n">181</span><code>    function <i>_grantRole</i>(bytes32 <i>role</i>, address <i>account</i>) internal virtual returns (bool) {</code></div>
+<div class="l" id="f0L182"><span class="n">182</span><code>        if (!<b class=k title="hasRole(bytes32,address) fits 0x91d14854, one of its functions">hasRole</b>(<i>role</i>, <i>account</i>)) {</code></div>
+<div class="l" id="f0L183"><span class="n">183</span><code>            <i>_roles</i>[<i>role</i>].<i>hasRole</i>[<i>account</i>] = true;</code></div>
+<div class="l" id="f0L184"><span class="n">184</span><code>            emit <b class=k title="RoleGranted(bytes32,address,address): its whole hash is in the deployed code">RoleGranted</b>(<i>role</i>, <i>account</i>, <i>_msgSender</i>());</code></div>
+<div class="l" id="f0L185"><span class="n">185</span><code>            return true;</code></div>
+<div class="l" id="f0L186"><span class="n">186</span><code>        } else {</code></div>
+<div class="l" id="f0L187"><span class="n">187</span><code>            return false;</code></div>
+<div class="l" id="f0L188"><span class="n">188</span><code>        }</code></div>
+<div class="l" id="f0L189"><span class="n">189</span><code>    }</code></div>
+<p class="void">lines 190 to 197: comments or nothing</p>
+<div class="l" id="f0L198"><span class="n">198</span><code>    function <i>_revokeRole</i>(bytes32 <i>role</i>, address <i>account</i>) internal virtual returns (bool) {</code></div>
+<div class="l" id="f0L199"><span class="n">199</span><code>        if (<b class=k title="hasRole(bytes32,address) fits 0x91d14854, one of its functions">hasRole</b>(<i>role</i>, <i>account</i>)) {</code></div>
+<div class="l" id="f0L200"><span class="n">200</span><code>            <i>_roles</i>[<i>role</i>].<i>hasRole</i>[<i>account</i>] = false;</code></div>
+<div class="l" id="f0L201"><span class="n">201</span><code>            emit <b class=k title="RoleRevoked(bytes32,address,address): its whole hash is in the deployed code">RoleRevoked</b>(<i>role</i>, <i>account</i>, <i>_msgSender</i>());</code></div>
+<div class="l" id="f0L202"><span class="n">202</span><code>            return true;</code></div>
+<div class="l" id="f0L203"><span class="n">203</span><code>        } else {</code></div>
+<div class="l" id="f0L204"><span class="n">204</span><code>            return false;</code></div>
+<div class="l" id="f0L205"><span class="n">205</span><code>        }</code></div>
+<div class="l" id="f0L206"><span class="n">206</span><code>    }</code></div>
+<div class="l" id="f0L207"><span class="n">207</span><code>}</code></div>
+<div class="l" id="f0L208"><span class="n">208</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/access/IAccessControl.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f1L4"><span class="n">4</span><code>pragma solidity &gt;=0.8.4;</code></div>
+<p class="void">lines 5 to 8: comments or nothing</p>
+<div class="l" id="f1L9"><span class="n">9</span><code>interface <i>IAccessControl</i> {</code></div>
+<p class="void">lines 10 to 12: comments or nothing</p>
+<div class="l" id="f1L13"><span class="n">13</span><code>    error <b class=k title="AccessControlUnauthorizedAccount(address,bytes32) fits 0xe2517d3f, an error">AccessControlUnauthorizedAccount</b>(address <i>account</i>, bytes32 <i>neededRole</i>);</code></div>
+<p class="void">lines 14 to 19: comments or nothing</p>
+<div class="l" id="f1L20"><span class="n">20</span><code>    error <b class=k title="AccessControlBadConfirmation() fits 0x6697b232, an error">AccessControlBadConfirmation</b>();</code></div>
+<p class="void">lines 21 to 27: comments or nothing</p>
+<div class="l" id="f1L28"><span class="n">28</span><code>    event <i>RoleAdminChanged</i>(bytes32 indexed <i>role</i>, bytes32 indexed <i>previousAdminRole</i>, bytes32 indexed <i>newAdminRole</i>);</code></div>
+<p class="void">lines 29 to 35: comments or nothing</p>
+<div class="l" id="f1L36"><span class="n">36</span><code>    event <b class=k title="RoleGranted(bytes32,address,address): its whole hash is in the deployed code">RoleGranted</b>(bytes32 indexed <i>role</i>, address indexed <i>account</i>, address indexed <i>sender</i>);</code></div>
+<p class="void">lines 37 to 44: comments or nothing</p>
+<div class="l" id="f1L45"><span class="n">45</span><code>    event <b class=k title="RoleRevoked(bytes32,address,address): its whole hash is in the deployed code">RoleRevoked</b>(bytes32 indexed <i>role</i>, address indexed <i>account</i>, address indexed <i>sender</i>);</code></div>
+<p class="void">lines 46 to 49: comments or nothing</p>
+<div class="l" id="f1L50"><span class="n">50</span><code>    function <b class=k title="hasRole(bytes32,address) fits 0x91d14854, one of its functions">hasRole</b>(bytes32 <i>role</i>, address <i>account</i>) external view returns (bool);</code></div>
+<p class="void">lines 51 to 57: comments or nothing</p>
+<div class="l" id="f1L58"><span class="n">58</span><code>    function <b class=k title="getRoleAdmin(bytes32) fits 0x248a9ca3, one of its functions">getRoleAdmin</b>(bytes32 <i>role</i>) external view returns (bytes32);</code></div>
+<p class="void">lines 59 to 69: comments or nothing</p>
+<div class="l" id="f1L70"><span class="n">70</span><code>    function <b class=k title="grantRole(bytes32,address) fits 0x2f2ff15d, one of its functions">grantRole</b>(bytes32 <i>role</i>, address <i>account</i>) external;</code></div>
+<p class="void">lines 71 to 80: comments or nothing</p>
+<div class="l" id="f1L81"><span class="n">81</span><code>    function <b class=k title="revokeRole(bytes32,address) fits 0xd547741f, one of its functions">revokeRole</b>(bytes32 <i>role</i>, address <i>account</i>) external;</code></div>
+<p class="void">lines 82 to 96: comments or nothing</p>
+<div class="l" id="f1L97"><span class="n">97</span><code>    function <b class=k title="renounceRole(bytes32,address) fits 0x36568abe, one of its functions">renounceRole</b>(bytes32 <i>role</i>, address <i>callerConfirmation</i>) external;</code></div>
+<div class="l" id="f1L98"><span class="n">98</span><code>}</code></div>
+<div class="l" id="f1L99"><span class="n">99</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/interfaces/IERC1363.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f2L4"><span class="n">4</span><code>pragma solidity &gt;=0.6.2;</code></div>
+<div class="l" id="f2L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f2L6"><span class="n">6</span><code>import {<i>IERC20</i>} from <i>&quot;./IERC20.sol&quot;</i>;</code></div>
+<div class="l" id="f2L7"><span class="n">7</span><code>import {<i>IERC165</i>} from <i>&quot;./IERC165.sol&quot;</i>;</code></div>
+<p class="void">lines 8 to 15: comments or nothing</p>
+<div class="l" id="f2L16"><span class="n">16</span><code>interface <i>IERC1363</i> is <i>IERC20</i>, <i>IERC165</i> {</code></div>
+<p class="void">lines 17 to 34: comments or nothing</p>
+<div class="l" id="f2L35"><span class="n">35</span><code>    function <i>transferAndCall</i>(address <i>to</i>, uint256 <i>value</i>) external returns (bool);</code></div>
+<p class="void">lines 36 to 44: comments or nothing</p>
+<div class="l" id="f2L45"><span class="n">45</span><code>    function <i>transferAndCall</i>(address <i>to</i>, uint256 <i>value</i>, bytes calldata <i>data</i>) external returns (bool);</code></div>
+<p class="void">lines 46 to 54: comments or nothing</p>
+<div class="l" id="f2L55"><span class="n">55</span><code>    function <i>transferFromAndCall</i>(address <i>from</i>, address <i>to</i>, uint256 <i>value</i>) external returns (bool);</code></div>
+<p class="void">lines 56 to 65: comments or nothing</p>
+<div class="l" id="f2L66"><span class="n">66</span><code>    function <i>transferFromAndCall</i>(address <i>from</i>, address <i>to</i>, uint256 <i>value</i>, bytes calldata <i>data</i>) external returns (bool);</code></div>
+<p class="void">lines 67 to 74: comments or nothing</p>
+<div class="l" id="f2L75"><span class="n">75</span><code>    function <i>approveAndCall</i>(address <i>spender</i>, uint256 <i>value</i>) external returns (bool);</code></div>
+<p class="void">lines 76 to 84: comments or nothing</p>
+<div class="l" id="f2L85"><span class="n">85</span><code>    function <i>approveAndCall</i>(address <i>spender</i>, uint256 <i>value</i>, bytes calldata <i>data</i>) external returns (bool);</code></div>
+<div class="l" id="f2L86"><span class="n">86</span><code>}</code></div>
+<div class="l" id="f2L87"><span class="n">87</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/interfaces/IERC165.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f3L4"><span class="n">4</span><code>pragma solidity &gt;=0.4.16;</code></div>
+<div class="l" id="f3L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f3L6"><span class="n">6</span><code>import {<i>IERC165</i>} from <i>&quot;../utils/introspection/IERC165.sol&quot;</i>;</code></div>
+<div class="l" id="f3L7"><span class="n">7</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/interfaces/IERC20.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f4L4"><span class="n">4</span><code>pragma solidity &gt;=0.4.16;</code></div>
+<div class="l" id="f4L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f4L6"><span class="n">6</span><code>import {<i>IERC20</i>} from <i>&quot;../token/ERC20/IERC20.sol&quot;</i>;</code></div>
+<div class="l" id="f4L7"><span class="n">7</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/token/ERC20/IERC20.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f5L4"><span class="n">4</span><code>pragma solidity &gt;=0.4.16;</code></div>
+<p class="void">lines 5 to 8: comments or nothing</p>
+<div class="l" id="f5L9"><span class="n">9</span><code>interface <i>IERC20</i> {</code></div>
+<p class="void">lines 10 to 15: comments or nothing</p>
+<div class="l" id="f5L16"><span class="n">16</span><code>    event <i>Transfer</i>(address indexed <i>from</i>, address indexed <i>to</i>, uint256 <i>value</i>);</code></div>
+<p class="void">lines 17 to 21: comments or nothing</p>
+<div class="l" id="f5L22"><span class="n">22</span><code>    event <i>Approval</i>(address indexed <i>owner</i>, address indexed <i>spender</i>, uint256 <i>value</i>);</code></div>
+<p class="void">lines 23 to 26: comments or nothing</p>
+<div class="l" id="f5L27"><span class="n">27</span><code>    function <i>totalSupply</i>() external view returns (uint256);</code></div>
+<p class="void">lines 28 to 31: comments or nothing</p>
+<div class="l" id="f5L32"><span class="n">32</span><code>    function <b class=k title="balanceOf(address) fits 0x70a08231, an id in its code">balanceOf</b>(address <i>account</i>) external view returns (uint256);</code></div>
+<p class="void">lines 33 to 40: comments or nothing</p>
+<div class="l" id="f5L41"><span class="n">41</span><code>    function <b class=k title="transfer(address,uint256) fits 0xa9059cbb, an id in its code">transfer</b>(address <i>to</i>, uint256 <i>value</i>) external returns (bool);</code></div>
+<p class="void">lines 42 to 49: comments or nothing</p>
+<div class="l" id="f5L50"><span class="n">50</span><code>    function <i>allowance</i>(address <i>owner</i>, address <i>spender</i>) external view returns (uint256);</code></div>
+<p class="void">lines 51 to 66: comments or nothing</p>
+<div class="l" id="f5L67"><span class="n">67</span><code>    function <i>approve</i>(address <i>spender</i>, uint256 <i>value</i>) external returns (bool);</code></div>
+<p class="void">lines 68 to 77: comments or nothing</p>
+<div class="l" id="f5L78"><span class="n">78</span><code>    function <b class=k title="transferFrom(address,address,uint256) fits 0x23b872dd, an id in its code">transferFrom</b>(address <i>from</i>, address <i>to</i>, uint256 <i>value</i>) external returns (bool);</code></div>
+<div class="l" id="f5L79"><span class="n">79</span><code>}</code></div>
+<div class="l" id="f5L80"><span class="n">80</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f6L4"><span class="n">4</span><code>pragma solidity ^0.8.20;</code></div>
+<div class="l" id="f6L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f6L6"><span class="n">6</span><code>import {<i>IERC20</i>} from <i>&quot;../IERC20.sol&quot;</i>;</code></div>
+<div class="l" id="f6L7"><span class="n">7</span><code>import {<i>IERC1363</i>} from <i>&quot;../../../interfaces/IERC1363.sol&quot;</i>;</code></div>
+<p class="void">lines 8 to 17: comments or nothing</p>
+<div class="l" id="f6L18"><span class="n">18</span><code>library <i>SafeERC20</i> {</code></div>
+<p class="void">lines 19 to 21: comments or nothing</p>
+<div class="l" id="f6L22"><span class="n">22</span><code>    error <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address <i>token</i>);</code></div>
+<p class="void">lines 23 to 26: comments or nothing</p>
+<div class="l" id="f6L27"><span class="n">27</span><code>    error <i>SafeERC20FailedDecreaseAllowance</i>(address <i>spender</i>, uint256 <i>currentAllowance</i>, uint256 <i>requestedDecrease</i>);</code></div>
+<p class="void">lines 28 to 32: comments or nothing</p>
+<div class="l" id="f6L33"><span class="n">33</span><code>    function <i>safeTransfer</i>(<i>IERC20</i> <i>token</i>, address <i>to</i>, uint256 <i>value</i>) internal {</code></div>
+<div class="l" id="f6L34"><span class="n">34</span><code>        if (!<i>_safeTransfer</i>(<i>token</i>, <i>to</i>, <i>value</i>, true)) {</code></div>
+<div class="l" id="f6L35"><span class="n">35</span><code>            revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</code></div>
+<div class="l" id="f6L36"><span class="n">36</span><code>        }</code></div>
+<div class="l" id="f6L37"><span class="n">37</span><code>    }</code></div>
+<p class="void">lines 38 to 42: comments or nothing</p>
+<div class="l" id="f6L43"><span class="n">43</span><code>    function <i>safeTransferFrom</i>(<i>IERC20</i> <i>token</i>, address <i>from</i>, address <i>to</i>, uint256 <i>value</i>) internal {</code></div>
+<div class="l" id="f6L44"><span class="n">44</span><code>        if (!<i>_safeTransferFrom</i>(<i>token</i>, <i>from</i>, <i>to</i>, <i>value</i>, true)) {</code></div>
+<div class="l" id="f6L45"><span class="n">45</span><code>            revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</code></div>
+<div class="l" id="f6L46"><span class="n">46</span><code>        }</code></div>
+<div class="l" id="f6L47"><span class="n">47</span><code>    }</code></div>
+<p class="void">lines 48 to 51: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 52 to 54.</p>
+<div class="l" id="f6L52"><span class="n">52</span><code>    <s>function <i>trySafeTransfer</i>(<i>IERC20</i> <i>token</i>, address <i>to</i>, uint256 <i>value</i>) internal returns (bool) {</s></code></div>
+<div class="l" id="f6L53"><span class="n">53</span><code>        <s>return <i>_safeTransfer</i>(<i>token</i>, <i>to</i>, <i>value</i>, false);</s></code></div>
+<div class="l" id="f6L54"><span class="n">54</span><code>    <s>}</s></code></div>
+<p class="void">lines 55 to 58: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 59 to 61.</p>
+<div class="l" id="f6L59"><span class="n">59</span><code>    <s>function <i>trySafeTransferFrom</i>(<i>IERC20</i> <i>token</i>, address <i>from</i>, address <i>to</i>, uint256 <i>value</i>) internal returns (bool) {</s></code></div>
+<div class="l" id="f6L60"><span class="n">60</span><code>        <s>return <i>_safeTransferFrom</i>(<i>token</i>, <i>from</i>, <i>to</i>, <i>value</i>, false);</s></code></div>
+<div class="l" id="f6L61"><span class="n">61</span><code>    <s>}</s></code></div>
+<p class="void">lines 62 to 71: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 72 to 75.</p>
+<div class="l" id="f6L72"><span class="n">72</span><code>    <s>function <i>safeIncreaseAllowance</i>(<i>IERC20</i> <i>token</i>, address <i>spender</i>, uint256 <i>value</i>) internal {</s></code></div>
+<div class="l" id="f6L73"><span class="n">73</span><code>        <s>uint256 <i>oldAllowance</i> = <i>token</i>.<i>allowance</i>(address(this), <i>spender</i>);</s></code></div>
+<div class="l" id="f6L74"><span class="n">74</span><code>        <s><i>forceApprove</i>(<i>token</i>, <i>spender</i>, <i>oldAllowance</i> + <i>value</i>);</s></code></div>
+<div class="l" id="f6L75"><span class="n">75</span><code>    <s>}</s></code></div>
+<p class="void">lines 76 to 85: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 86 to 94.</p>
+<div class="l" id="f6L86"><span class="n">86</span><code>    <s>function <i>safeDecreaseAllowance</i>(<i>IERC20</i> <i>token</i>, address <i>spender</i>, uint256 <i>requestedDecrease</i>) internal {</s></code></div>
+<div class="l" id="f6L87"><span class="n">87</span><code>        <s>unchecked {</s></code></div>
+<div class="l" id="f6L88"><span class="n">88</span><code>            <s>uint256 <i>currentAllowance</i> = <i>token</i>.<i>allowance</i>(address(this), <i>spender</i>);</s></code></div>
+<div class="l" id="f6L89"><span class="n">89</span><code>            <s>if (<i>currentAllowance</i> &lt; <i>requestedDecrease</i>) {</s></code></div>
+<div class="l" id="f6L90"><span class="n">90</span><code>                <s>revert <i>SafeERC20FailedDecreaseAllowance</i>(<i>spender</i>, <i>currentAllowance</i>, <i>requestedDecrease</i>);</s></code></div>
+<div class="l" id="f6L91"><span class="n">91</span><code>            <s>}</s></code></div>
+<div class="l" id="f6L92"><span class="n">92</span><code>            <s><i>forceApprove</i>(<i>token</i>, <i>spender</i>, <i>currentAllowance</i> - <i>requestedDecrease</i>);</s></code></div>
+<div class="l" id="f6L93"><span class="n">93</span><code>        <s>}</s></code></div>
+<div class="l" id="f6L94"><span class="n">94</span><code>    <s>}</s></code></div>
+<p class="void">lines 95 to 104: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 105 to 110.</p>
+<div class="l" id="f6L105"><span class="n">105</span><code>    <s>function <i>forceApprove</i>(<i>IERC20</i> <i>token</i>, address <i>spender</i>, uint256 <i>value</i>) internal {</s></code></div>
+<div class="l" id="f6L106"><span class="n">106</span><code>        <s>if (!<i>_safeApprove</i>(<i>token</i>, <i>spender</i>, <i>value</i>, false)) {</s></code></div>
+<div class="l" id="f6L107"><span class="n">107</span><code>            <s>if (!<i>_safeApprove</i>(<i>token</i>, <i>spender</i>, 0, true)) revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</s></code></div>
+<div class="l" id="f6L108"><span class="n">108</span><code>            <s>if (!<i>_safeApprove</i>(<i>token</i>, <i>spender</i>, <i>value</i>, true)) revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</s></code></div>
+<div class="l" id="f6L109"><span class="n">109</span><code>        <s>}</s></code></div>
+<div class="l" id="f6L110"><span class="n">110</span><code>    <s>}</s></code></div>
+<p class="void">lines 111 to 118: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 119 to 125.</p>
+<div class="l" id="f6L119"><span class="n">119</span><code>    <s>function <i>transferAndCallRelaxed</i>(<i>IERC1363</i> <i>token</i>, address <i>to</i>, uint256 <i>value</i>, bytes memory <i>data</i>) internal {</s></code></div>
+<div class="l" id="f6L120"><span class="n">120</span><code>        <s>if (<i>to</i>.code.length == 0) {</s></code></div>
+<div class="l" id="f6L121"><span class="n">121</span><code>            <s><i>safeTransfer</i>(<i>token</i>, <i>to</i>, <i>value</i>);</s></code></div>
+<div class="l" id="f6L122"><span class="n">122</span><code>        <s>} else if (!<i>token</i>.<i>transferAndCall</i>(<i>to</i>, <i>value</i>, <i>data</i>)) {</s></code></div>
+<div class="l" id="f6L123"><span class="n">123</span><code>            <s>revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</s></code></div>
+<div class="l" id="f6L124"><span class="n">124</span><code>        <s>}</s></code></div>
+<div class="l" id="f6L125"><span class="n">125</span><code>    <s>}</s></code></div>
+<p class="void">lines 126 to 133: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 134 to 146.</p>
+<div class="l" id="f6L134"><span class="n">134</span><code>    <s>function <i>transferFromAndCallRelaxed</i>(</s></code></div>
+<div class="l" id="f6L135"><span class="n">135</span><code>        <s><i>IERC1363</i> <i>token</i>,</s></code></div>
+<div class="l" id="f6L136"><span class="n">136</span><code>        <s>address <i>from</i>,</s></code></div>
+<div class="l" id="f6L137"><span class="n">137</span><code>        <s>address <i>to</i>,</s></code></div>
+<div class="l" id="f6L138"><span class="n">138</span><code>        <s>uint256 <i>value</i>,</s></code></div>
+<div class="l" id="f6L139"><span class="n">139</span><code>        <s>bytes memory <i>data</i></s></code></div>
+<div class="l" id="f6L140"><span class="n">140</span><code>    <s>) internal {</s></code></div>
+<div class="l" id="f6L141"><span class="n">141</span><code>        <s>if (<i>to</i>.code.length == 0) {</s></code></div>
+<div class="l" id="f6L142"><span class="n">142</span><code>            <s><i>safeTransferFrom</i>(<i>token</i>, <i>from</i>, <i>to</i>, <i>value</i>);</s></code></div>
+<div class="l" id="f6L143"><span class="n">143</span><code>        <s>} else if (!<i>token</i>.<i>transferFromAndCall</i>(<i>from</i>, <i>to</i>, <i>value</i>, <i>data</i>)) {</s></code></div>
+<div class="l" id="f6L144"><span class="n">144</span><code>            <s>revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</s></code></div>
+<div class="l" id="f6L145"><span class="n">145</span><code>        <s>}</s></code></div>
+<div class="l" id="f6L146"><span class="n">146</span><code>    <s>}</s></code></div>
+<p class="void">lines 147 to 158: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 159 to 165.</p>
+<div class="l" id="f6L159"><span class="n">159</span><code>    <s>function <i>approveAndCallRelaxed</i>(<i>IERC1363</i> <i>token</i>, address <i>to</i>, uint256 <i>value</i>, bytes memory <i>data</i>) internal {</s></code></div>
+<div class="l" id="f6L160"><span class="n">160</span><code>        <s>if (<i>to</i>.code.length == 0) {</s></code></div>
+<div class="l" id="f6L161"><span class="n">161</span><code>            <s><i>forceApprove</i>(<i>token</i>, <i>to</i>, <i>value</i>);</s></code></div>
+<div class="l" id="f6L162"><span class="n">162</span><code>        <s>} else if (!<i>token</i>.<i>approveAndCall</i>(<i>to</i>, <i>value</i>, <i>data</i>)) {</s></code></div>
+<div class="l" id="f6L163"><span class="n">163</span><code>            <s>revert <b class=k title="SafeERC20FailedOperation(address) fits 0x5274afe7, an error">SafeERC20FailedOperation</b>(address(<i>token</i>));</s></code></div>
+<div class="l" id="f6L164"><span class="n">164</span><code>        <s>}</s></code></div>
+<div class="l" id="f6L165"><span class="n">165</span><code>    <s>}</s></code></div>
+<p class="void">lines 166 to 175: comments or nothing</p>
+<div class="l" id="f6L176"><span class="n">176</span><code>    function <i>_safeTransfer</i>(<i>IERC20</i> <i>token</i>, address <i>to</i>, uint256 <i>value</i>, bool <i>bubble</i>) private returns (bool <i>success</i>) {</code></div>
+<div class="l" id="f6L177"><span class="n">177</span><code>        bytes4 <i>selector</i> = <i>IERC20</i>.<b class=k title="transfer(address,uint256) fits 0xa9059cbb, an id in its code">transfer</b>.selector;</code></div>
+<div class="l" id="f6L178"><span class="n">178</span><code></code></div>
+<div class="l" id="f6L179"><span class="n">179</span><code>        assembly (&quot;memory-safe&quot;) {</code></div>
+<div class="l" id="f6L180"><span class="n">180</span><code>            let <i>fmp</i> := mload(0x40)</code></div>
+<div class="l" id="f6L181"><span class="n">181</span><code>            mstore(0x00, <i>selector</i>)</code></div>
+<div class="l" id="f6L182"><span class="n">182</span><code>            mstore(0x04, and(<i>to</i>, shr(96, not(0))))</code></div>
+<div class="l" id="f6L183"><span class="n">183</span><code>            mstore(0x24, <i>value</i>)</code></div>
+<div class="l" id="f6L184"><span class="n">184</span><code>            <i>success</i> := call(gas(), <i>token</i>, 0, 0x00, 0x44, 0x00, 0x20)</code></div>
+<div class="l" id="f6L185"><span class="n">185</span><code></code></div>
+<div class="l" id="f6L186"><span class="n">186</span><code></code></div>
+<div class="l" id="f6L187"><span class="n">187</span><code>            if iszero(and(<i>success</i>, eq(mload(0x00), 1))) {</code></div>
+<div class="l" id="f6L188"><span class="n">188</span><code></code></div>
+<div class="l" id="f6L189"><span class="n">189</span><code>                if and(iszero(<i>success</i>), <i>bubble</i>) {</code></div>
+<div class="l" id="f6L190"><span class="n">190</span><code>                    returndatacopy(<i>fmp</i>, 0x00, returndatasize())</code></div>
+<div class="l" id="f6L191"><span class="n">191</span><code>                    revert(<i>fmp</i>, returndatasize())</code></div>
+<div class="l" id="f6L192"><span class="n">192</span><code>                }</code></div>
+<p class="void">lines 193 to 195: comments or nothing</p>
+<div class="l" id="f6L196"><span class="n">196</span><code>                <i>success</i> := and(<i>success</i>, and(iszero(returndatasize()), gt(extcodesize(<i>token</i>), 0)))</code></div>
+<div class="l" id="f6L197"><span class="n">197</span><code>            }</code></div>
+<div class="l" id="f6L198"><span class="n">198</span><code>            mstore(0x40, <i>fmp</i>)</code></div>
+<div class="l" id="f6L199"><span class="n">199</span><code>        }</code></div>
+<div class="l" id="f6L200"><span class="n">200</span><code>    }</code></div>
+<p class="void">lines 201 to 211: comments or nothing</p>
+<div class="l" id="f6L212"><span class="n">212</span><code>    function <i>_safeTransferFrom</i>(</code></div>
+<div class="l" id="f6L213"><span class="n">213</span><code>        <i>IERC20</i> <i>token</i>,</code></div>
+<div class="l" id="f6L214"><span class="n">214</span><code>        address <i>from</i>,</code></div>
+<div class="l" id="f6L215"><span class="n">215</span><code>        address <i>to</i>,</code></div>
+<div class="l" id="f6L216"><span class="n">216</span><code>        uint256 <i>value</i>,</code></div>
+<div class="l" id="f6L217"><span class="n">217</span><code>        bool <i>bubble</i></code></div>
+<div class="l" id="f6L218"><span class="n">218</span><code>    ) private returns (bool <i>success</i>) {</code></div>
+<div class="l" id="f6L219"><span class="n">219</span><code>        bytes4 <i>selector</i> = <i>IERC20</i>.<b class=k title="transferFrom(address,address,uint256) fits 0x23b872dd, an id in its code">transferFrom</b>.selector;</code></div>
+<div class="l" id="f6L220"><span class="n">220</span><code></code></div>
+<div class="l" id="f6L221"><span class="n">221</span><code>        assembly (&quot;memory-safe&quot;) {</code></div>
+<div class="l" id="f6L222"><span class="n">222</span><code>            let <i>fmp</i> := mload(0x40)</code></div>
+<div class="l" id="f6L223"><span class="n">223</span><code>            mstore(0x00, <i>selector</i>)</code></div>
+<div class="l" id="f6L224"><span class="n">224</span><code>            mstore(0x04, and(<i>from</i>, shr(96, not(0))))</code></div>
+<div class="l" id="f6L225"><span class="n">225</span><code>            mstore(0x24, and(<i>to</i>, shr(96, not(0))))</code></div>
+<div class="l" id="f6L226"><span class="n">226</span><code>            mstore(0x44, <i>value</i>)</code></div>
+<div class="l" id="f6L227"><span class="n">227</span><code>            <i>success</i> := call(gas(), <i>token</i>, 0, 0x00, 0x64, 0x00, 0x20)</code></div>
+<div class="l" id="f6L228"><span class="n">228</span><code></code></div>
+<div class="l" id="f6L229"><span class="n">229</span><code></code></div>
+<div class="l" id="f6L230"><span class="n">230</span><code>            if iszero(and(<i>success</i>, eq(mload(0x00), 1))) {</code></div>
+<div class="l" id="f6L231"><span class="n">231</span><code></code></div>
+<div class="l" id="f6L232"><span class="n">232</span><code>                if and(iszero(<i>success</i>), <i>bubble</i>) {</code></div>
+<div class="l" id="f6L233"><span class="n">233</span><code>                    returndatacopy(<i>fmp</i>, 0x00, returndatasize())</code></div>
+<div class="l" id="f6L234"><span class="n">234</span><code>                    revert(<i>fmp</i>, returndatasize())</code></div>
+<div class="l" id="f6L235"><span class="n">235</span><code>                }</code></div>
+<p class="void">lines 236 to 238: comments or nothing</p>
+<div class="l" id="f6L239"><span class="n">239</span><code>                <i>success</i> := and(<i>success</i>, and(iszero(returndatasize()), gt(extcodesize(<i>token</i>), 0)))</code></div>
+<div class="l" id="f6L240"><span class="n">240</span><code>            }</code></div>
+<div class="l" id="f6L241"><span class="n">241</span><code>            mstore(0x40, <i>fmp</i>)</code></div>
+<div class="l" id="f6L242"><span class="n">242</span><code>            mstore(0x60, 0)</code></div>
+<div class="l" id="f6L243"><span class="n">243</span><code>        }</code></div>
+<div class="l" id="f6L244"><span class="n">244</span><code>    }</code></div>
+<p class="void">lines 245 to 254: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 255 to 279.</p>
+<div class="l" id="f6L255"><span class="n">255</span><code>    <s>function <i>_safeApprove</i>(<i>IERC20</i> <i>token</i>, address <i>spender</i>, uint256 <i>value</i>, bool <i>bubble</i>) private returns (bool <i>success</i>) {</s></code></div>
+<div class="l" id="f6L256"><span class="n">256</span><code>        <s>bytes4 <i>selector</i> = <i>IERC20</i>.<i>approve</i>.selector;</s></code></div>
+<div class="l" id="f6L257"><span class="n">257</span><code></code></div>
+<div class="l" id="f6L258"><span class="n">258</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f6L259"><span class="n">259</span><code>            <s>let <i>fmp</i> := mload(0x40)</s></code></div>
+<div class="l" id="f6L260"><span class="n">260</span><code>            <s>mstore(0x00, <i>selector</i>)</s></code></div>
+<div class="l" id="f6L261"><span class="n">261</span><code>            <s>mstore(0x04, and(<i>spender</i>, shr(96, not(0))))</s></code></div>
+<div class="l" id="f6L262"><span class="n">262</span><code>            <s>mstore(0x24, <i>value</i>)</s></code></div>
+<div class="l" id="f6L263"><span class="n">263</span><code>            <s><i>success</i> := call(gas(), <i>token</i>, 0, 0x00, 0x44, 0x00, 0x20)</s></code></div>
+<div class="l" id="f6L264"><span class="n">264</span><code></code></div>
+<div class="l" id="f6L265"><span class="n">265</span><code></code></div>
+<div class="l" id="f6L266"><span class="n">266</span><code>            <s>if iszero(and(<i>success</i>, eq(mload(0x00), 1))) {</s></code></div>
+<div class="l" id="f6L267"><span class="n">267</span><code></code></div>
+<div class="l" id="f6L268"><span class="n">268</span><code>                <s>if and(iszero(<i>success</i>), <i>bubble</i>) {</s></code></div>
+<div class="l" id="f6L269"><span class="n">269</span><code>                    <s>returndatacopy(<i>fmp</i>, 0x00, returndatasize())</s></code></div>
+<div class="l" id="f6L270"><span class="n">270</span><code>                    <s>revert(<i>fmp</i>, returndatasize())</s></code></div>
+<div class="l" id="f6L271"><span class="n">271</span><code>                <s>}</s></code></div>
+<p class="void">lines 272 to 274: comments or nothing</p>
+<div class="l" id="f6L275"><span class="n">275</span><code>                <s><i>success</i> := and(<i>success</i>, and(iszero(returndatasize()), gt(extcodesize(<i>token</i>), 0)))</s></code></div>
+<div class="l" id="f6L276"><span class="n">276</span><code>            <s>}</s></code></div>
+<div class="l" id="f6L277"><span class="n">277</span><code>            <s>mstore(0x40, <i>fmp</i>)</s></code></div>
+<div class="l" id="f6L278"><span class="n">278</span><code>        <s>}</s></code></div>
+<div class="l" id="f6L279"><span class="n">279</span><code>    <s>}</s></code></div>
+<div class="l" id="f6L280"><span class="n">280</span><code>}</code></div>
+<div class="l" id="f6L281"><span class="n">281</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/Context.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f7L4"><span class="n">4</span><code>pragma solidity ^0.8.20;</code></div>
+<p class="void">lines 5 to 15: comments or nothing</p>
+<div class="l" id="f7L16"><span class="n">16</span><code>abstract contract <i>Context</i> {</code></div>
+<div class="l" id="f7L17"><span class="n">17</span><code>    function <i>_msgSender</i>() internal view virtual returns (address) {</code></div>
+<div class="l" id="f7L18"><span class="n">18</span><code>        return msg.sender;</code></div>
+<div class="l" id="f7L19"><span class="n">19</span><code>    }</code></div>
+<div class="l" id="f7L20"><span class="n">20</span><code></code></div>
+<p class="say gone">Not in the program: no instruction comes from lines 21 to 23.</p>
+<div class="l" id="f7L21"><span class="n">21</span><code>    <s>function <i>_msgData</i>() internal view virtual returns (bytes calldata) {</s></code></div>
+<div class="l" id="f7L22"><span class="n">22</span><code>        <s>return msg.data;</s></code></div>
+<div class="l" id="f7L23"><span class="n">23</span><code>    <s>}</s></code></div>
+<div class="l" id="f7L24"><span class="n">24</span><code></code></div>
+<p class="say gone">Not in the program: no instruction comes from lines 25 to 27.</p>
+<div class="l" id="f7L25"><span class="n">25</span><code>    <s>function <i>_contextSuffixLength</i>() internal view virtual returns (uint256) {</s></code></div>
+<div class="l" id="f7L26"><span class="n">26</span><code>        <s>return 0;</s></code></div>
+<div class="l" id="f7L27"><span class="n">27</span><code>    <s>}</s></code></div>
+<div class="l" id="f7L28"><span class="n">28</span><code>}</code></div>
+<div class="l" id="f7L29"><span class="n">29</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/Pausable.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f8L4"><span class="n">4</span><code>pragma solidity ^0.8.20;</code></div>
+<div class="l" id="f8L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f8L6"><span class="n">6</span><code>import {<i>Context</i>} from <i>&quot;../utils/Context.sol&quot;</i>;</code></div>
+<p class="void">lines 7 to 16: comments or nothing</p>
+<div class="l" id="f8L17"><span class="n">17</span><code>abstract contract <i>Pausable</i> is <i>Context</i> {</code></div>
+<div class="l" id="f8L18"><span class="n">18</span><code>    bool private <i>_paused</i>;</code></div>
+<p class="void">lines 19 to 22: comments or nothing</p>
+<div class="l" id="f8L23"><span class="n">23</span><code>    event <b class=k title="Paused(address): its whole hash is in the deployed code">Paused</b>(address <i>account</i>);</code></div>
+<p class="void">lines 24 to 27: comments or nothing</p>
+<div class="l" id="f8L28"><span class="n">28</span><code>    event <b class=k title="Unpaused(address): its whole hash is in the deployed code">Unpaused</b>(address <i>account</i>);</code></div>
+<p class="void">lines 29 to 32: comments or nothing</p>
+<div class="l" id="f8L33"><span class="n">33</span><code>    error <b class=k title="EnforcedPause() fits 0xd93c0665, an error">EnforcedPause</b>();</code></div>
+<p class="void">lines 34 to 37: comments or nothing</p>
+<div class="l" id="f8L38"><span class="n">38</span><code>    error <b class=k title="ExpectedPause() fits 0x8dfc202b, an error">ExpectedPause</b>();</code></div>
+<p class="void">lines 39 to 46: comments or nothing</p>
+<div class="l" id="f8L47"><span class="n">47</span><code>    modifier <i>whenNotPaused</i>() {</code></div>
+<div class="l" id="f8L48"><span class="n">48</span><code>        <i>_requireNotPaused</i>();</code></div>
+<div class="l" id="f8L49"><span class="n">49</span><code>        _;</code></div>
+<div class="l" id="f8L50"><span class="n">50</span><code>    }</code></div>
+<p class="void">lines 51 to 58: comments or nothing</p>
+<div class="l" id="f8L59"><span class="n">59</span><code>    modifier <i>whenPaused</i>() {</code></div>
+<div class="l" id="f8L60"><span class="n">60</span><code>        <i>_requirePaused</i>();</code></div>
+<div class="l" id="f8L61"><span class="n">61</span><code>        _;</code></div>
+<div class="l" id="f8L62"><span class="n">62</span><code>    }</code></div>
+<p class="void">lines 63 to 66: comments or nothing</p>
+<div class="l" id="f8L67"><span class="n">67</span><code>    function <b class=k title="paused() fits 0x5c975abb, one of its functions">paused</b>() public view virtual returns (bool) {</code></div>
+<div class="l" id="f8L68"><span class="n">68</span><code>        return <i>_paused</i>;</code></div>
+<div class="l" id="f8L69"><span class="n">69</span><code>    }</code></div>
+<p class="void">lines 70 to 73: comments or nothing</p>
+<div class="l" id="f8L74"><span class="n">74</span><code>    function <i>_requireNotPaused</i>() internal view virtual {</code></div>
+<div class="l" id="f8L75"><span class="n">75</span><code>        if (<b class=k title="paused() fits 0x5c975abb, one of its functions">paused</b>()) {</code></div>
+<div class="l" id="f8L76"><span class="n">76</span><code>            revert <b class=k title="EnforcedPause() fits 0xd93c0665, an error">EnforcedPause</b>();</code></div>
+<div class="l" id="f8L77"><span class="n">77</span><code>        }</code></div>
+<div class="l" id="f8L78"><span class="n">78</span><code>    }</code></div>
+<p class="void">lines 79 to 82: comments or nothing</p>
+<div class="l" id="f8L83"><span class="n">83</span><code>    function <i>_requirePaused</i>() internal view virtual {</code></div>
+<div class="l" id="f8L84"><span class="n">84</span><code>        if (!<b class=k title="paused() fits 0x5c975abb, one of its functions">paused</b>()) {</code></div>
+<div class="l" id="f8L85"><span class="n">85</span><code>            revert <b class=k title="ExpectedPause() fits 0x8dfc202b, an error">ExpectedPause</b>();</code></div>
+<div class="l" id="f8L86"><span class="n">86</span><code>        }</code></div>
+<div class="l" id="f8L87"><span class="n">87</span><code>    }</code></div>
+<p class="void">lines 88 to 95: comments or nothing</p>
+<div class="l" id="f8L96"><span class="n">96</span><code>    function <i>_pause</i>() internal virtual <i>whenNotPaused</i> {</code></div>
+<div class="l" id="f8L97"><span class="n">97</span><code>        <i>_paused</i> = true;</code></div>
+<div class="l" id="f8L98"><span class="n">98</span><code>        emit <b class=k title="Paused(address): its whole hash is in the deployed code">Paused</b>(<i>_msgSender</i>());</code></div>
+<div class="l" id="f8L99"><span class="n">99</span><code>    }</code></div>
+<p class="void">lines 100 to 107: comments or nothing</p>
+<div class="l" id="f8L108"><span class="n">108</span><code>    function <i>_unpause</i>() internal virtual <i>whenPaused</i> {</code></div>
+<div class="l" id="f8L109"><span class="n">109</span><code>        <i>_paused</i> = false;</code></div>
+<div class="l" id="f8L110"><span class="n">110</span><code>        emit <b class=k title="Unpaused(address): its whole hash is in the deployed code">Unpaused</b>(<i>_msgSender</i>());</code></div>
+<div class="l" id="f8L111"><span class="n">111</span><code>    }</code></div>
+<div class="l" id="f8L112"><span class="n">112</span><code>}</code></div>
+<div class="l" id="f8L113"><span class="n">113</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/ReentrancyGuard.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f9L4"><span class="n">4</span><code>pragma solidity ^0.8.20;</code></div>
+<div class="l" id="f9L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f9L6"><span class="n">6</span><code>import {<i>StorageSlot</i>} from <i>&quot;./StorageSlot.sol&quot;</i>;</code></div>
+<p class="void">lines 7 to 31: comments or nothing</p>
+<div class="l" id="f9L32"><span class="n">32</span><code>abstract contract <i>ReentrancyGuard</i> {</code></div>
+<div class="l" id="f9L33"><span class="n">33</span><code>    using <i>StorageSlot</i> for bytes32;</code></div>
+<div class="l" id="f9L34"><span class="n">34</span><code></code></div>
+<div class="l" id="f9L35"><span class="n">35</span><code></code></div>
+<div class="l" id="f9L36"><span class="n">36</span><code>    bytes32 private constant <i>REENTRANCY_GUARD_STORAGE</i> =</code></div>
+<div class="l" id="f9L37"><span class="n">37</span><code>        0x9b779b17422d0df92223018b32b4d1fa46e071723d6817e2486d003becc55f00;</code></div>
+<p class="void">lines 38 to 49: comments or nothing</p>
+<div class="l" id="f9L50"><span class="n">50</span><code>    uint256 private constant <i>NOT_ENTERED</i> = 1;</code></div>
+<div class="l" id="f9L51"><span class="n">51</span><code>    uint256 private constant <i>ENTERED</i> = 2;</code></div>
+<p class="void">lines 52 to 55: comments or nothing</p>
+<div class="l" id="f9L56"><span class="n">56</span><code>    error <b class=k title="ReentrancyGuardReentrantCall() fits 0x3ee5aeb5, an error">ReentrancyGuardReentrantCall</b>();</code></div>
+<div class="l" id="f9L57"><span class="n">57</span><code></code></div>
+<p class="say gone">Not in the program: a constructor runs once, before the code is there. Lines 58 to 60 are the miner’s guess, and nobody can check it here.</p>
+<div class="l" id="f9L58"><span class="n">58</span><code>    <s>constructor() {</s></code></div>
+<div class="l" id="f9L59"><span class="n">59</span><code>        <s><i>_reentrancyGuardStorageSlot</i>().<i>getUint256Slot</i>().<i>value</i> = <i>NOT_ENTERED</i>;</s></code></div>
+<div class="l" id="f9L60"><span class="n">60</span><code>    <s>}</s></code></div>
+<p class="void">lines 61 to 68: comments or nothing</p>
+<div class="l" id="f9L69"><span class="n">69</span><code>    modifier <i>nonReentrant</i>() {</code></div>
+<div class="l" id="f9L70"><span class="n">70</span><code>        <i>_nonReentrantBefore</i>();</code></div>
+<div class="l" id="f9L71"><span class="n">71</span><code>        _;</code></div>
+<div class="l" id="f9L72"><span class="n">72</span><code>        <i>_nonReentrantAfter</i>();</code></div>
+<div class="l" id="f9L73"><span class="n">73</span><code>    }</code></div>
+<p class="void">lines 74 to 82: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 83 to 86.</p>
+<div class="l" id="f9L83"><span class="n">83</span><code>    <s>modifier <i>nonReentrantView</i>() {</s></code></div>
+<div class="l" id="f9L84"><span class="n">84</span><code>        <s><i>_nonReentrantBeforeView</i>();</s></code></div>
+<div class="l" id="f9L85"><span class="n">85</span><code>        <s>_;</s></code></div>
+<div class="l" id="f9L86"><span class="n">86</span><code>    <s>}</s></code></div>
+<div class="l" id="f9L87"><span class="n">87</span><code></code></div>
+<div class="l" id="f9L88"><span class="n">88</span><code>    function <i>_nonReentrantBeforeView</i>() private view {</code></div>
+<div class="l" id="f9L89"><span class="n">89</span><code>        if (<i>_reentrancyGuardEntered</i>()) {</code></div>
+<div class="l" id="f9L90"><span class="n">90</span><code>            revert <b class=k title="ReentrancyGuardReentrantCall() fits 0x3ee5aeb5, an error">ReentrancyGuardReentrantCall</b>();</code></div>
+<div class="l" id="f9L91"><span class="n">91</span><code>        }</code></div>
+<div class="l" id="f9L92"><span class="n">92</span><code>    }</code></div>
+<div class="l" id="f9L93"><span class="n">93</span><code></code></div>
+<div class="l" id="f9L94"><span class="n">94</span><code>    function <i>_nonReentrantBefore</i>() private {</code></div>
+<div class="l" id="f9L95"><span class="n">95</span><code></code></div>
+<div class="l" id="f9L96"><span class="n">96</span><code>        <i>_nonReentrantBeforeView</i>();</code></div>
+<div class="l" id="f9L97"><span class="n">97</span><code></code></div>
+<div class="l" id="f9L98"><span class="n">98</span><code></code></div>
+<div class="l" id="f9L99"><span class="n">99</span><code>        <i>_reentrancyGuardStorageSlot</i>().<i>getUint256Slot</i>().<i>value</i> = <i>ENTERED</i>;</code></div>
+<div class="l" id="f9L100"><span class="n">100</span><code>    }</code></div>
+<div class="l" id="f9L101"><span class="n">101</span><code></code></div>
+<div class="l" id="f9L102"><span class="n">102</span><code>    function <i>_nonReentrantAfter</i>() private {</code></div>
+<div class="l" id="f9L103"><span class="n">103</span><code></code></div>
+<div class="l" id="f9L104"><span class="n">104</span><code></code></div>
+<div class="l" id="f9L105"><span class="n">105</span><code>        <i>_reentrancyGuardStorageSlot</i>().<i>getUint256Slot</i>().<i>value</i> = <i>NOT_ENTERED</i>;</code></div>
+<div class="l" id="f9L106"><span class="n">106</span><code>    }</code></div>
+<p class="void">lines 107 to 111: comments or nothing</p>
+<div class="l" id="f9L112"><span class="n">112</span><code>    function <i>_reentrancyGuardEntered</i>() internal view returns (bool) {</code></div>
+<div class="l" id="f9L113"><span class="n">113</span><code>        return <i>_reentrancyGuardStorageSlot</i>().<i>getUint256Slot</i>().<i>value</i> == <i>ENTERED</i>;</code></div>
+<div class="l" id="f9L114"><span class="n">114</span><code>    }</code></div>
+<div class="l" id="f9L115"><span class="n">115</span><code></code></div>
+<div class="l" id="f9L116"><span class="n">116</span><code>    function <i>_reentrancyGuardStorageSlot</i>() internal pure virtual returns (bytes32) {</code></div>
+<div class="l" id="f9L117"><span class="n">117</span><code>        return <i>REENTRANCY_GUARD_STORAGE</i>;</code></div>
+<div class="l" id="f9L118"><span class="n">118</span><code>    }</code></div>
+<div class="l" id="f9L119"><span class="n">119</span><code>}</code></div>
+<div class="l" id="f9L120"><span class="n">120</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/StorageSlot.sol</i></code></h2>
+<p class="void">lines 1 to 4: comments or nothing</p>
+<div class="l" id="f10L5"><span class="n">5</span><code>pragma solidity ^0.8.20;</code></div>
+<p class="void">lines 6 to 33: comments or nothing</p>
+<div class="l" id="f10L34"><span class="n">34</span><code>library <i>StorageSlot</i> {</code></div>
+<div class="l" id="f10L35"><span class="n">35</span><code>    struct <i>AddressSlot</i> {</code></div>
+<div class="l" id="f10L36"><span class="n">36</span><code>        address <i>value</i>;</code></div>
+<div class="l" id="f10L37"><span class="n">37</span><code>    }</code></div>
+<div class="l" id="f10L38"><span class="n">38</span><code></code></div>
+<div class="l" id="f10L39"><span class="n">39</span><code>    struct <i>BooleanSlot</i> {</code></div>
+<div class="l" id="f10L40"><span class="n">40</span><code>        bool <i>value</i>;</code></div>
+<div class="l" id="f10L41"><span class="n">41</span><code>    }</code></div>
+<div class="l" id="f10L42"><span class="n">42</span><code></code></div>
+<div class="l" id="f10L43"><span class="n">43</span><code>    struct <i>Bytes32Slot</i> {</code></div>
+<div class="l" id="f10L44"><span class="n">44</span><code>        bytes32 <i>value</i>;</code></div>
+<div class="l" id="f10L45"><span class="n">45</span><code>    }</code></div>
+<div class="l" id="f10L46"><span class="n">46</span><code></code></div>
+<div class="l" id="f10L47"><span class="n">47</span><code>    struct <i>Uint256Slot</i> {</code></div>
+<div class="l" id="f10L48"><span class="n">48</span><code>        uint256 <i>value</i>;</code></div>
+<div class="l" id="f10L49"><span class="n">49</span><code>    }</code></div>
+<div class="l" id="f10L50"><span class="n">50</span><code></code></div>
+<div class="l" id="f10L51"><span class="n">51</span><code>    struct <i>Int256Slot</i> {</code></div>
+<div class="l" id="f10L52"><span class="n">52</span><code>        int256 <i>value</i>;</code></div>
+<div class="l" id="f10L53"><span class="n">53</span><code>    }</code></div>
+<div class="l" id="f10L54"><span class="n">54</span><code></code></div>
+<div class="l" id="f10L55"><span class="n">55</span><code>    struct <i>StringSlot</i> {</code></div>
+<div class="l" id="f10L56"><span class="n">56</span><code>        string <i>value</i>;</code></div>
+<div class="l" id="f10L57"><span class="n">57</span><code>    }</code></div>
+<div class="l" id="f10L58"><span class="n">58</span><code></code></div>
+<div class="l" id="f10L59"><span class="n">59</span><code>    struct <i>BytesSlot</i> {</code></div>
+<div class="l" id="f10L60"><span class="n">60</span><code>        bytes <i>value</i>;</code></div>
+<div class="l" id="f10L61"><span class="n">61</span><code>    }</code></div>
+<p class="void">lines 62 to 65: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 66 to 70.</p>
+<div class="l" id="f10L66"><span class="n">66</span><code>    <s>function <i>getAddressSlot</i>(bytes32 <i>slot</i>) internal pure returns (<i>AddressSlot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L67"><span class="n">67</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L68"><span class="n">68</span><code>            <s><i>r</i>.<i>slot</i> := <i>slot</i></s></code></div>
+<div class="l" id="f10L69"><span class="n">69</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L70"><span class="n">70</span><code>    <s>}</s></code></div>
+<p class="void">lines 71 to 74: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 75 to 79.</p>
+<div class="l" id="f10L75"><span class="n">75</span><code>    <s>function <i>getBooleanSlot</i>(bytes32 <i>slot</i>) internal pure returns (<i>BooleanSlot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L76"><span class="n">76</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L77"><span class="n">77</span><code>            <s><i>r</i>.<i>slot</i> := <i>slot</i></s></code></div>
+<div class="l" id="f10L78"><span class="n">78</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L79"><span class="n">79</span><code>    <s>}</s></code></div>
+<p class="void">lines 80 to 83: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 84 to 88.</p>
+<div class="l" id="f10L84"><span class="n">84</span><code>    <s>function <i>getBytes32Slot</i>(bytes32 <i>slot</i>) internal pure returns (<i>Bytes32Slot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L85"><span class="n">85</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L86"><span class="n">86</span><code>            <s><i>r</i>.<i>slot</i> := <i>slot</i></s></code></div>
+<div class="l" id="f10L87"><span class="n">87</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L88"><span class="n">88</span><code>    <s>}</s></code></div>
+<p class="void">lines 89 to 92: comments or nothing</p>
+<div class="l" id="f10L93"><span class="n">93</span><code>    function <i>getUint256Slot</i>(bytes32 <i>slot</i>) internal pure returns (<i>Uint256Slot</i> storage <i>r</i>) {</code></div>
+<div class="l" id="f10L94"><span class="n">94</span><code>        assembly (&quot;memory-safe&quot;) {</code></div>
+<div class="l" id="f10L95"><span class="n">95</span><code>            <i>r</i>.<i>slot</i> := <i>slot</i></code></div>
+<div class="l" id="f10L96"><span class="n">96</span><code>        }</code></div>
+<div class="l" id="f10L97"><span class="n">97</span><code>    }</code></div>
+<p class="void">lines 98 to 101: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 102 to 106.</p>
+<div class="l" id="f10L102"><span class="n">102</span><code>    <s>function <i>getInt256Slot</i>(bytes32 <i>slot</i>) internal pure returns (<i>Int256Slot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L103"><span class="n">103</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L104"><span class="n">104</span><code>            <s><i>r</i>.<i>slot</i> := <i>slot</i></s></code></div>
+<div class="l" id="f10L105"><span class="n">105</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L106"><span class="n">106</span><code>    <s>}</s></code></div>
+<p class="void">lines 107 to 110: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 111 to 115.</p>
+<div class="l" id="f10L111"><span class="n">111</span><code>    <s>function <i>getStringSlot</i>(bytes32 <i>slot</i>) internal pure returns (<i>StringSlot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L112"><span class="n">112</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L113"><span class="n">113</span><code>            <s><i>r</i>.<i>slot</i> := <i>slot</i></s></code></div>
+<div class="l" id="f10L114"><span class="n">114</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L115"><span class="n">115</span><code>    <s>}</s></code></div>
+<p class="void">lines 116 to 119: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 120 to 124.</p>
+<div class="l" id="f10L120"><span class="n">120</span><code>    <s>function <i>getStringSlot</i>(string storage <i>store</i>) internal pure returns (<i>StringSlot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L121"><span class="n">121</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L122"><span class="n">122</span><code>            <s><i>r</i>.<i>slot</i> := <i>store</i>.<i>slot</i></s></code></div>
+<div class="l" id="f10L123"><span class="n">123</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L124"><span class="n">124</span><code>    <s>}</s></code></div>
+<p class="void">lines 125 to 128: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 129 to 133.</p>
+<div class="l" id="f10L129"><span class="n">129</span><code>    <s>function <i>getBytesSlot</i>(bytes32 <i>slot</i>) internal pure returns (<i>BytesSlot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L130"><span class="n">130</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L131"><span class="n">131</span><code>            <s><i>r</i>.<i>slot</i> := <i>slot</i></s></code></div>
+<div class="l" id="f10L132"><span class="n">132</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L133"><span class="n">133</span><code>    <s>}</s></code></div>
+<p class="void">lines 134 to 137: comments or nothing</p>
+<p class="say gone">Not in the program: no instruction comes from lines 138 to 142.</p>
+<div class="l" id="f10L138"><span class="n">138</span><code>    <s>function <i>getBytesSlot</i>(bytes storage <i>store</i>) internal pure returns (<i>BytesSlot</i> storage <i>r</i>) {</s></code></div>
+<div class="l" id="f10L139"><span class="n">139</span><code>        <s>assembly (&quot;memory-safe&quot;) {</s></code></div>
+<div class="l" id="f10L140"><span class="n">140</span><code>            <s><i>r</i>.<i>slot</i> := <i>store</i>.<i>slot</i></s></code></div>
+<div class="l" id="f10L141"><span class="n">141</span><code>        <s>}</s></code></div>
+<div class="l" id="f10L142"><span class="n">142</span><code>    <s>}</s></code></div>
+<div class="l" id="f10L143"><span class="n">143</span><code>}</code></div>
+<div class="l" id="f10L144"><span class="n">144</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/introspection/ERC165.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f11L4"><span class="n">4</span><code>pragma solidity ^0.8.20;</code></div>
+<div class="l" id="f11L5"><span class="n">5</span><code></code></div>
+<div class="l" id="f11L6"><span class="n">6</span><code>import {<i>IERC165</i>} from <i>&quot;./IERC165.sol&quot;</i>;</code></div>
+<p class="void">lines 7 to 19: comments or nothing</p>
+<div class="l" id="f11L20"><span class="n">20</span><code>abstract contract <i>ERC165</i> is <i>IERC165</i> {</code></div>
+<div class="l" id="f11L21"><span class="n">21</span><code></code></div>
+<div class="l" id="f11L22"><span class="n">22</span><code>    function <b class=k title="supportsInterface(bytes4) fits 0x01ffc9a7, one of its functions">supportsInterface</b>(bytes4 <i>interfaceId</i>) public view virtual returns (bool) {</code></div>
+<div class="l" id="f11L23"><span class="n">23</span><code>        return <i>interfaceId</i> == type(<i>IERC165</i>).interfaceId;</code></div>
+<div class="l" id="f11L24"><span class="n">24</span><code>    }</code></div>
+<div class="l" id="f11L25"><span class="n">25</span><code>}</code></div>
+<div class="l" id="f11L26"><span class="n">26</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>@openzeppelin/contracts/utils/introspection/IERC165.sol</i></code></h2>
+<p class="void">lines 1 to 3: comments or nothing</p>
+<div class="l" id="f12L4"><span class="n">4</span><code>pragma solidity &gt;=0.4.16;</code></div>
+<p class="void">lines 5 to 14: comments or nothing</p>
+<div class="l" id="f12L15"><span class="n">15</span><code>interface <i>IERC165</i> {</code></div>
+<p class="void">lines 16 to 23: comments or nothing</p>
+<div class="l" id="f12L24"><span class="n">24</span><code>    function <b class=k title="supportsInterface(bytes4) fits 0x01ffc9a7, one of its functions">supportsInterface</b>(bytes4 <i>interfaceId</i>) external view returns (bool);</code></div>
+<div class="l" id="f12L25"><span class="n">25</span><code>}</code></div>
+<div class="l" id="f12L26"><span class="n">26</span><code></code></div>
+</section>
+<section class="file"><h2>File <code><i>Main.sol</i></code></h2>
+<div class="l" id="f13L1"><span class="n">1</span><code></code></div>
+<div class="l" id="f13L2"><span class="n">2</span><code>pragma solidity 0.8.24;</code></div>
+<div class="l" id="f13L3"><span class="n">3</span><code></code></div>
+<div class="l" id="f13L4"><span class="n">4</span><code>import {<i>AccessControl</i>} from <i>&quot;@openzeppelin/contracts/access/AccessControl.sol&quot;</i>;</code></div>
+<div class="l" id="f13L5"><span class="n">5</span><code>import {<i>Pausable</i>} from <i>&quot;@openzeppelin/contracts/utils/Pausable.sol&quot;</i>;</code></div>
+<div class="l" id="f13L6"><span class="n">6</span><code>import {<i>ReentrancyGuard</i>} from <i>&quot;@openzeppelin/contracts/utils/ReentrancyGuard.sol&quot;</i>;</code></div>
+<div class="l" id="f13L7"><span class="n">7</span><code>import {<i>IERC20</i>} from <i>&quot;@openzeppelin/contracts/token/ERC20/IERC20.sol&quot;</i>;</code></div>
+<div class="l" id="f13L8"><span class="n">8</span><code>import {<i>SafeERC20</i>} from <i>&quot;@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol&quot;</i>;</code></div>
+<p class="void">lines 9 to 21: comments or nothing</p>
+<p class="say here">This is the contract at 0x7ecad265e9161fa2c534f53c75d378a8ba6b5731.</p>
+<div class="l" id="f13L22"><span class="n">22</span><code>contract <i>LCENVault</i> is <i>AccessControl</i>, <i>Pausable</i>, <i>ReentrancyGuard</i> {</code></div>
+<div class="l" id="f13L23"><span class="n">23</span><code>    using <i>SafeERC20</i> for <i>IERC20</i>;</code></div>
+<div class="l" id="f13L24"><span class="n">24</span><code></code></div>
+<div class="l" id="f13L25"><span class="n">25</span><code></code></div>
+<div class="l" id="f13L26"><span class="n">26</span><code>    bytes32 public constant <b class=k title="OPERATOR_ROLE() fits 0xf5b541a6, one of its functions">OPERATOR_ROLE</b> = keccak256(&quot;OPERATOR_ROLE&quot;);</code></div>
+<div class="l" id="f13L27"><span class="n">27</span><code></code></div>
+<div class="l" id="f13L28"><span class="n">28</span><code></code></div>
+<p class="say chain">The value on the chain: 0x621f32668067e0678a8e0b06783484a0a69e7aba</p>
+<div class="l" id="f13L29"><span class="n">29</span><code>    <i>IERC20</i> public immutable <b title="lcen() fits 0x1360051b, one of its functions">lcen</b>;</code></div>
+<div class="l" id="f13L30"><span class="n">30</span><code></code></div>
+<div class="l" id="f13L31"><span class="n">31</span><code>    mapping(address =&gt; uint256) public <b class=k title="claimable(address) fits 0x402914f5, one of its functions">claimable</b>;</code></div>
+<div class="l" id="f13L32"><span class="n">32</span><code></code></div>
+<div class="l" id="f13L33"><span class="n">33</span><code>    uint256 public <b class=k title="totalClaimable() fits 0x4838ed19, one of its functions">totalClaimable</b>;</code></div>
+<div class="l" id="f13L34"><span class="n">34</span><code></code></div>
+<div class="l" id="f13L35"><span class="n">35</span><code>    mapping(uint256 =&gt; bool) public <b title="batchRegistered(uint256) fits 0x5eeab7e8, one of its functions">batchRegistered</b>;</code></div>
+<div class="l" id="f13L36"><span class="n">36</span><code></code></div>
+<div class="l" id="f13L37"><span class="n">37</span><code>    mapping(uint256 =&gt; uint256) public <b title="batchRegisteredAtBlock(uint256) fits 0x8f33020b, one of its functions">batchRegisteredAtBlock</b>;</code></div>
+<div class="l" id="f13L38"><span class="n">38</span><code></code></div>
+<div class="l" id="f13L39"><span class="n">39</span><code>    mapping(uint256 =&gt; bytes32) public <b title="batchPayloadHash(uint256) fits 0xd319916d, one of its functions">batchPayloadHash</b>;</code></div>
+<div class="l" id="f13L40"><span class="n">40</span><code></code></div>
+<div class="l" id="f13L41"><span class="n">41</span><code>    address public <b class=k title="feeAddr() fits 0x39e7fddc, one of its functions">feeAddr</b>;</code></div>
+<div class="l" id="f13L42"><span class="n">42</span><code></code></div>
+<div class="l" id="f13L43"><span class="n">43</span><code>    event <b class=k title="Claimable(address,uint256,uint256): its whole hash is in the deployed code">Claimable</b>(address indexed <i>user</i>, uint256 indexed <i>batchId</i>, uint256 <i>amount</i>);</code></div>
+<div class="l" id="f13L44"><span class="n">44</span><code>    event <b class=k title="Claimed(address,uint256): its whole hash is in the deployed code">Claimed</b>(address indexed <i>user</i>, uint256 <i>amount</i>);</code></div>
+<div class="l" id="f13L45"><span class="n">45</span><code>    event <b class=k title="TradeSettled(address,address,bytes32,uint256,uint256,address,uint256): its whole hash is in the deployed code">TradeSettled</b>(</code></div>
+<div class="l" id="f13L46"><span class="n">46</span><code>        address indexed <i>buyer</i>,</code></div>
+<div class="l" id="f13L47"><span class="n">47</span><code>        address indexed <i>seller</i>,</code></div>
+<div class="l" id="f13L48"><span class="n">48</span><code>        bytes32 indexed <i>ref</i>,</code></div>
+<div class="l" id="f13L49"><span class="n">49</span><code>        uint256 <i>amount</i>,</code></div>
+<div class="l" id="f13L50"><span class="n">50</span><code>        uint256 <i>sellerAmount</i>,</code></div>
+<div class="l" id="f13L51"><span class="n">51</span><code>        address <i>feeAddr</i>,</code></div>
+<div class="l" id="f13L52"><span class="n">52</span><code>        uint256 <i>fee</i></code></div>
+<div class="l" id="f13L53"><span class="n">53</span><code>    );</code></div>
+<div class="l" id="f13L54"><span class="n">54</span><code>    event <b class=k title="FeeAddrUpdated(address): its whole hash is in the deployed code">FeeAddrUpdated</b>(address <i>feeAddr</i>);</code></div>
+<p class="void">lines 55 to 58: comments or nothing</p>
+<p class="say gone">Not in the program: a constructor runs once, before the code is there. Lines 59 to 65 are the miner’s guess, and nobody can check it here.</p>
+<div class="l" id="f13L59"><span class="n">59</span><code>    <s>constructor(address <i>admin</i>, address <i>lcen_</i>, address <i>feeAddr_</i>) {</s></code></div>
+<div class="l" id="f13L60"><span class="n">60</span><code>        <s>require(<i>admin</i> != address(0) &amp;&amp; <i>lcen_</i> != address(0) &amp;&amp; <i>feeAddr_</i> != address(0), <i>&quot;Vault: zero addr&quot;</i>);</s></code></div>
+<div class="l" id="f13L61"><span class="n">61</span><code>        <s><i>_grantRole</i>(<b class=k title="DEFAULT_ADMIN_ROLE() fits 0xa217fddf, one of its functions">DEFAULT_ADMIN_ROLE</b>, <i>admin</i>);</s></code></div>
+<div class="l" id="f13L62"><span class="n">62</span><code>        <s><i>_grantRole</i>(<b class=k title="OPERATOR_ROLE() fits 0xf5b541a6, one of its functions">OPERATOR_ROLE</b>, <i>admin</i>);</s></code></div>
+<div class="l" id="f13L63"><span class="n">63</span><code>        <s><b class=k title="feeAddr() fits 0x39e7fddc, one of its functions">feeAddr</b> = <i>feeAddr_</i>;</s></code></div>
+<div class="l" id="f13L64"><span class="n">64</span><code>        <s><b title="lcen() fits 0x1360051b, one of its functions">lcen</b> = <i>IERC20</i>(<i>lcen_</i>);</s></code></div>
+<div class="l" id="f13L65"><span class="n">65</span><code>    <s>}</s></code></div>
+<div class="l" id="f13L66"><span class="n">66</span><code></code></div>
+<div class="l" id="f13L67"><span class="n">67</span><code></code></div>
+<div class="l" id="f13L68"><span class="n">68</span><code>    function <b class=k title="setFeeAddr(address) fits 0xb2855b4f, one of its functions">setFeeAddr</b>(address <i>newFeeAddr</i>) external <i>onlyRole</i>(<b class=k title="DEFAULT_ADMIN_ROLE() fits 0xa217fddf, one of its functions">DEFAULT_ADMIN_ROLE</b>) {</code></div>
+<div class="l" id="f13L69"><span class="n">69</span><code>        require(<i>newFeeAddr</i> != address(0), &quot;Vault: zero fee addr&quot;);</code></div>
+<div class="l" id="f13L70"><span class="n">70</span><code>        <b class=k title="feeAddr() fits 0x39e7fddc, one of its functions">feeAddr</b> = <i>newFeeAddr</i>;</code></div>
+<div class="l" id="f13L71"><span class="n">71</span><code>        emit <b class=k title="FeeAddrUpdated(address): its whole hash is in the deployed code">FeeAddrUpdated</b>(<i>newFeeAddr</i>);</code></div>
+<div class="l" id="f13L72"><span class="n">72</span><code>    }</code></div>
+<p class="void">lines 73 to 75: comments or nothing</p>
+<div class="l" id="f13L76"><span class="n">76</span><code>    function <b title="setClaimableBatch(address[],uint256[],uint256) fits 0xf8297d3c, one of its functions">setClaimableBatch</b>(address[] calldata <i>users</i>, uint256[] calldata <i>amounts</i>, uint256 <i>batchId</i>)</code></div>
+<div class="l" id="f13L77"><span class="n">77</span><code>        external</code></div>
+<div class="l" id="f13L78"><span class="n">78</span><code>        <i>onlyRole</i>(<b class=k title="OPERATOR_ROLE() fits 0xf5b541a6, one of its functions">OPERATOR_ROLE</b>)</code></div>
+<div class="l" id="f13L79"><span class="n">79</span><code>    {</code></div>
+<div class="l" id="f13L80"><span class="n">80</span><code>        require(<i>batchId</i> &gt; 0, &quot;Vault: batch id is zero&quot;);</code></div>
+<div class="l" id="f13L81"><span class="n">81</span><code>        require(<i>users</i>.length == <i>amounts</i>.length, &quot;Vault: length mismatch&quot;);</code></div>
+<div class="l" id="f13L82"><span class="n">82</span><code>        require(!<b title="batchRegistered(uint256) fits 0x5eeab7e8, one of its functions">batchRegistered</b>[<i>batchId</i>], &quot;Vault: batch already registered&quot;);</code></div>
+<div class="l" id="f13L83"><span class="n">83</span><code></code></div>
+<div class="l" id="f13L84"><span class="n">84</span><code>        <b title="batchRegistered(uint256) fits 0x5eeab7e8, one of its functions">batchRegistered</b>[<i>batchId</i>] = true;</code></div>
+<div class="l" id="f13L85"><span class="n">85</span><code>        <b title="batchRegisteredAtBlock(uint256) fits 0x8f33020b, one of its functions">batchRegisteredAtBlock</b>[<i>batchId</i>] = block.number;</code></div>
+<div class="l" id="f13L86"><span class="n">86</span><code>        <b title="batchPayloadHash(uint256) fits 0xd319916d, one of its functions">batchPayloadHash</b>[<i>batchId</i>] = keccak256(abi.encode(<i>users</i>, <i>amounts</i>));</code></div>
+<div class="l" id="f13L87"><span class="n">87</span><code></code></div>
+<div class="l" id="f13L88"><span class="n">88</span><code>        uint256 <i>total</i>;</code></div>
+<div class="l" id="f13L89"><span class="n">89</span><code>        for (uint256 <i>i</i> = 0; <i>i</i> &lt; <i>users</i>.length; <i>i</i>++) {</code></div>
+<div class="l" id="f13L90"><span class="n">90</span><code>            require(<i>users</i>[<i>i</i>] != address(0), &quot;Vault: zero user&quot;);</code></div>
+<div class="l" id="f13L91"><span class="n">91</span><code>            <b class=k title="claimable(address) fits 0x402914f5, one of its functions">claimable</b>[<i>users</i>[<i>i</i>]] += <i>amounts</i>[<i>i</i>];</code></div>
+<div class="l" id="f13L92"><span class="n">92</span><code>            <i>total</i> += <i>amounts</i>[<i>i</i>];</code></div>
+<div class="l" id="f13L93"><span class="n">93</span><code>            emit <b class=k title="Claimable(address,uint256,uint256): its whole hash is in the deployed code">Claimable</b>(<i>users</i>[<i>i</i>], <i>batchId</i>, <i>amounts</i>[<i>i</i>]);</code></div>
+<div class="l" id="f13L94"><span class="n">94</span><code>        }</code></div>
+<div class="l" id="f13L95"><span class="n">95</span><code>        <b class=k title="totalClaimable() fits 0x4838ed19, one of its functions">totalClaimable</b> += <i>total</i>;</code></div>
+<div class="l" id="f13L96"><span class="n">96</span><code>        require(<b title="lcen() fits 0x1360051b, one of its functions">lcen</b>.<b class=k title="balanceOf(address) fits 0x70a08231, an id in its code">balanceOf</b>(address(this)) &gt;= <b class=k title="totalClaimable() fits 0x4838ed19, one of its functions">totalClaimable</b>, &quot;Vault: underfunded&quot;);</code></div>
+<div class="l" id="f13L97"><span class="n">97</span><code>    }</code></div>
+<div class="l" id="f13L98"><span class="n">98</span><code></code></div>
+<div class="l" id="f13L99"><span class="n">99</span><code></code></div>
+<div class="l" id="f13L100"><span class="n">100</span><code>    function <b class=k title="claim() fits 0x4e71d92d, one of its functions">claim</b>() external <i>nonReentrant</i> <i>whenNotPaused</i> {</code></div>
+<div class="l" id="f13L101"><span class="n">101</span><code>        uint256 <i>amount</i> = <b class=k title="claimable(address) fits 0x402914f5, one of its functions">claimable</b>[msg.sender];</code></div>
+<div class="l" id="f13L102"><span class="n">102</span><code>        require(<i>amount</i> &gt; 0, &quot;Vault: nothing to claim&quot;);</code></div>
+<div class="l" id="f13L103"><span class="n">103</span><code>        <b class=k title="claimable(address) fits 0x402914f5, one of its functions">claimable</b>[msg.sender] = 0;</code></div>
+<div class="l" id="f13L104"><span class="n">104</span><code>        <b class=k title="totalClaimable() fits 0x4838ed19, one of its functions">totalClaimable</b> -= <i>amount</i>;</code></div>
+<div class="l" id="f13L105"><span class="n">105</span><code>        <b title="lcen() fits 0x1360051b, one of its functions">lcen</b>.<i>safeTransfer</i>(msg.sender, <i>amount</i>);</code></div>
+<div class="l" id="f13L106"><span class="n">106</span><code>        emit <b class=k title="Claimed(address,uint256): its whole hash is in the deployed code">Claimed</b>(msg.sender, <i>amount</i>);</code></div>
+<div class="l" id="f13L107"><span class="n">107</span><code>    }</code></div>
+<p class="void">lines 108 to 110: comments or nothing</p>
+<div class="l" id="f13L111"><span class="n">111</span><code>    function <b class=k title="settle(address,uint256,bytes32) fits 0x0f4d42f7, one of its functions">settle</b>(address <i>seller</i>, uint256 <i>amount</i>, bytes32 <i>ref</i>) external <i>nonReentrant</i> <i>whenNotPaused</i> {</code></div>
+<div class="l" id="f13L112"><span class="n">112</span><code>        require(<i>seller</i> != address(0), &quot;Vault: zero seller&quot;);</code></div>
+<div class="l" id="f13L113"><span class="n">113</span><code>        require(<b class=k title="feeAddr() fits 0x39e7fddc, one of its functions">feeAddr</b> != address(0), &quot;Vault: fee addr unset&quot;);</code></div>
+<div class="l" id="f13L114"><span class="n">114</span><code></code></div>
+<div class="l" id="f13L115"><span class="n">115</span><code>        uint256 <i>fee</i> = (<i>amount</i> * 10) / 100;</code></div>
+<div class="l" id="f13L116"><span class="n">116</span><code>        uint256 <i>sellerAmount</i> = <i>amount</i> - <i>fee</i>;</code></div>
+<div class="l" id="f13L117"><span class="n">117</span><code></code></div>
+<div class="l" id="f13L118"><span class="n">118</span><code>        <b title="lcen() fits 0x1360051b, one of its functions">lcen</b>.<i>safeTransferFrom</i>(msg.sender, address(this), <i>amount</i>);</code></div>
+<div class="l" id="f13L119"><span class="n">119</span><code>        if (<i>sellerAmount</i> &gt; 0) <b title="lcen() fits 0x1360051b, one of its functions">lcen</b>.<i>safeTransfer</i>(<i>seller</i>, <i>sellerAmount</i>);</code></div>
+<div class="l" id="f13L120"><span class="n">120</span><code>        if (<i>fee</i> &gt; 0) <b title="lcen() fits 0x1360051b, one of its functions">lcen</b>.<i>safeTransfer</i>(<b class=k title="feeAddr() fits 0x39e7fddc, one of its functions">feeAddr</b>, <i>fee</i>);</code></div>
+<div class="l" id="f13L121"><span class="n">121</span><code>        emit <b class=k title="TradeSettled(address,address,bytes32,uint256,uint256,address,uint256): its whole hash is in the deployed code">TradeSettled</b>(msg.sender, <i>seller</i>, <i>ref</i>, <i>amount</i>, <i>sellerAmount</i>, <b class=k title="feeAddr() fits 0x39e7fddc, one of its functions">feeAddr</b>, <i>fee</i>);</code></div>
+<div class="l" id="f13L122"><span class="n">122</span><code>    }</code></div>
+<div class="l" id="f13L123"><span class="n">123</span><code></code></div>
+<div class="l" id="f13L124"><span class="n">124</span><code></code></div>
+<div class="l" id="f13L125"><span class="n">125</span><code>    function <b class=k title="claimableOf(address) fits 0x8903ab9d, one of its functions">claimableOf</b>(address <i>user</i>) external view returns (uint256) {</code></div>
+<div class="l" id="f13L126"><span class="n">126</span><code>        return <b class=k title="claimable(address) fits 0x402914f5, one of its functions">claimable</b>[<i>user</i>];</code></div>
+<div class="l" id="f13L127"><span class="n">127</span><code>    }</code></div>
+<div class="l" id="f13L128"><span class="n">128</span><code></code></div>
+<div class="l" id="f13L129"><span class="n">129</span><code></code></div>
+<div class="l" id="f13L130"><span class="n">130</span><code>    function <b class=k title="rescueToken(address,address,uint256) fits 0xe5711e8b, one of its functions">rescueToken</b>(address <i>token</i>, address <i>to</i>, uint256 <i>amount</i>) external <i>onlyRole</i>(<b class=k title="DEFAULT_ADMIN_ROLE() fits 0xa217fddf, one of its functions">DEFAULT_ADMIN_ROLE</b>) {</code></div>
+<div class="l" id="f13L131"><span class="n">131</span><code>        require(<i>token</i> != address(<b title="lcen() fits 0x1360051b, one of its functions">lcen</b>), &quot;Vault: cannot rescue LCEN&quot;);</code></div>
+<div class="l" id="f13L132"><span class="n">132</span><code>        <i>IERC20</i>(<i>token</i>).<i>safeTransfer</i>(<i>to</i>, <i>amount</i>);</code></div>
+<div class="l" id="f13L133"><span class="n">133</span><code>    }</code></div>
+<div class="l" id="f13L134"><span class="n">134</span><code></code></div>
+<div class="l" id="f13L135"><span class="n">135</span><code></code></div>
+<div class="l" id="f13L136"><span class="n">136</span><code>    function <b class=k title="pause() fits 0x8456cb59, one of its functions">pause</b>() external <i>onlyRole</i>(<b class=k title="DEFAULT_ADMIN_ROLE() fits 0xa217fddf, one of its functions">DEFAULT_ADMIN_ROLE</b>) {</code></div>
+<div class="l" id="f13L137"><span class="n">137</span><code>        <i>_pause</i>();</code></div>
+<div class="l" id="f13L138"><span class="n">138</span><code>    }</code></div>
+<div class="l" id="f13L139"><span class="n">139</span><code></code></div>
+<div class="l" id="f13L140"><span class="n">140</span><code>    function <b class=k title="unpause() fits 0x3f4ba83a, one of its functions">unpause</b>() external <i>onlyRole</i>(<b class=k title="DEFAULT_ADMIN_ROLE() fits 0xa217fddf, one of its functions">DEFAULT_ADMIN_ROLE</b>) {</code></div>
+<div class="l" id="f13L141"><span class="n">141</span><code>        <i>_unpause</i>();</code></div>
+<div class="l" id="f13L142"><span class="n">142</span><code>    }</code></div>
+<div class="l" id="f13L143"><span class="n">143</span><code>}</code></div>
+<div class="l" id="f13L144"><span class="n">144</span><code></code></div>
+</section>
+<details class="words"><summary>The miner’s words. Nobody has checked them.</summary>
+<h3>In <code>@openzeppelin/contracts/access/AccessControl.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (access/AccessControl.sol)</pre></div>
+<div><span>line 10</span><pre>/**
+ * @dev Contract module that allows children to implement role-based access
+ * control mechanisms. This is a lightweight version that doesn&#x27;t allow enumerating role
+ * members except through off-chain means by accessing the contract event logs. Some
+ * applications may benefit from on-chain enumerability, for those cases see
+ * {AccessControlEnumerable}.
+ *
+ * Roles are referred to by their `bytes32` identifier. These should be exposed
+ * in the external API and be unique. The best way to achieve this is by
+ * using `public constant` hash digests:
+ *
+ * ```solidity
+ * bytes32 public constant MY_ROLE = keccak256(&quot;MY_ROLE&quot;);
+ * ```
+ *
+ * Roles can be used to represent a set of permissions. To restrict access to a
+ * function call, use {hasRole}:
+ *
+ * ```solidity
+ * function foo() public {
+ *     require(hasRole(MY_ROLE, msg.sender));
+ *     ...
+ * }
+ * ```
+ *
+ * Roles can be granted and revoked dynamically via the {grantRole} and
+ * {revokeRole} functions. Each role has an associated admin role, and only
+ * accounts that have a role&#x27;s admin role can call {grantRole} and {revokeRole}.
+ *
+ * By default, the admin role for all roles is `DEFAULT_ADMIN_ROLE`, which means
+ * that only accounts with this role will be able to grant or revoke other
+ * roles. More complex role relationships can be created by using
+ * {_setRoleAdmin}.
+ *
+ * WARNING: The `DEFAULT_ADMIN_ROLE` is also its own admin: it has permission to
+ * grant and revoke this role. Extra precautions should be taken to secure
+ * accounts that have been granted it. We recommend using {AccessControlDefaultAdminRules}
+ * to enforce additional security measures for this role.
+ */</pre></div>
+<div><span>line 59</span><pre>/**
+     * @dev Modifier that checks that an account has a specific role. Reverts
+     * with an {AccessControlUnauthorizedAccount} error including the required role.
+     */</pre></div>
+<div><span>line 68</span><pre>/// @inheritdoc IERC165</pre></div>
+<div><span>line 73</span><pre>/**
+     * @dev Returns `true` if `account` has been granted `role`.
+     */</pre></div>
+<div><span>line 80</span><pre>/**
+     * @dev Reverts with an {AccessControlUnauthorizedAccount} error if `_msgSender()`
+     * is missing `role`. Overriding this function changes the behavior of the {onlyRole} modifier.
+     */</pre></div>
+<div><span>line 88</span><pre>/**
+     * @dev Reverts with an {AccessControlUnauthorizedAccount} error if `account`
+     * is missing `role`.
+     */</pre></div>
+<div><span>line 98</span><pre>/**
+     * @dev Returns the admin role that controls `role`. See {grantRole} and
+     * {revokeRole}.
+     *
+     * To change a role&#x27;s admin, use {_setRoleAdmin}.
+     */</pre></div>
+<div><span>line 108</span><pre>/**
+     * @dev Grants `role` to `account`.
+     *
+     * If `account` had not been already granted `role`, emits a {RoleGranted}
+     * event.
+     *
+     * Requirements:
+     *
+     * - the caller must have ``role``&#x27;s admin role.
+     *
+     * May emit a {RoleGranted} event.
+     */</pre></div>
+<div><span>line 124</span><pre>/**
+     * @dev Revokes `role` from `account`.
+     *
+     * If `account` had been granted `role`, emits a {RoleRevoked} event.
+     *
+     * Requirements:
+     *
+     * - the caller must have ``role``&#x27;s admin role.
+     *
+     * May emit a {RoleRevoked} event.
+     */</pre></div>
+<div><span>line 139</span><pre>/**
+     * @dev Revokes `role` from the calling account.
+     *
+     * Roles are often managed via {grantRole} and {revokeRole}: this function&#x27;s
+     * purpose is to provide a mechanism for accounts to lose their privileges
+     * if they are compromised (such as when a trusted device is misplaced).
+     *
+     * If the calling account had been revoked `role`, emits a {RoleRevoked}
+     * event.
+     *
+     * Requirements:
+     *
+     * - the caller must be `callerConfirmation`.
+     *
+     * May emit a {RoleRevoked} event.
+     */</pre></div>
+<div><span>line 163</span><pre>/**
+     * @dev Sets `adminRole` as ``role``&#x27;s admin role.
+     *
+     * Emits a {RoleAdminChanged} event.
+     */</pre></div>
+<div><span>line 174</span><pre>/**
+     * @dev Attempts to grant `role` to `account` and returns a boolean indicating if `role` was granted.
+     *
+     * Internal function without access restriction.
+     *
+     * May emit a {RoleGranted} event.
+     */</pre></div>
+<div><span>line 191</span><pre>/**
+     * @dev Attempts to revoke `role` from `account` and returns a boolean indicating if `role` was revoked.
+     *
+     * Internal function without access restriction.
+     *
+     * May emit a {RoleRevoked} event.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/access/IAccessControl.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (access/IAccessControl.sol)</pre></div>
+<div><span>line 6</span><pre>/**
+ * @dev External interface of AccessControl declared to support ERC-165 detection.
+ */</pre></div>
+<div><span>line 10</span><pre>/**
+     * @dev The `account` is missing a role.
+     */</pre></div>
+<div><span>line 15</span><pre>/**
+     * @dev The caller of a function is not the expected one.
+     *
+     * NOTE: Don&#x27;t confuse with {AccessControlUnauthorizedAccount}.
+     */</pre></div>
+<div><span>line 22</span><pre>/**
+     * @dev Emitted when `newAdminRole` is set as ``role``&#x27;s admin role, replacing `previousAdminRole`
+     *
+     * `DEFAULT_ADMIN_ROLE` is the starting admin for all roles, despite
+     * {RoleAdminChanged} not being emitted to signal this.
+     */</pre></div>
+<div><span>line 30</span><pre>/**
+     * @dev Emitted when `account` is granted `role`.
+     *
+     * `sender` is the account that originated the contract call. This account bears the admin role (for the granted role).
+     * Expected in cases where the role was granted using the internal {AccessControl-_grantRole}.
+     */</pre></div>
+<div><span>line 38</span><pre>/**
+     * @dev Emitted when `account` is revoked `role`.
+     *
+     * `sender` is the account that originated the contract call:
+     *   - if using `revokeRole`, it is the admin role bearer
+     *   - if using `renounceRole`, it is the role bearer (i.e. `account`)
+     */</pre></div>
+<div><span>line 47</span><pre>/**
+     * @dev Returns `true` if `account` has been granted `role`.
+     */</pre></div>
+<div><span>line 52</span><pre>/**
+     * @dev Returns the admin role that controls `role`. See {grantRole} and
+     * {revokeRole}.
+     *
+     * To change a role&#x27;s admin, use {AccessControl-_setRoleAdmin}.
+     */</pre></div>
+<div><span>line 60</span><pre>/**
+     * @dev Grants `role` to `account`.
+     *
+     * If `account` had not been already granted `role`, emits a {RoleGranted}
+     * event.
+     *
+     * Requirements:
+     *
+     * - the caller must have ``role``&#x27;s admin role.
+     */</pre></div>
+<div><span>line 72</span><pre>/**
+     * @dev Revokes `role` from `account`.
+     *
+     * If `account` had been granted `role`, emits a {RoleRevoked} event.
+     *
+     * Requirements:
+     *
+     * - the caller must have ``role``&#x27;s admin role.
+     */</pre></div>
+<div><span>line 83</span><pre>/**
+     * @dev Revokes `role` from the calling account.
+     *
+     * Roles are often managed via {grantRole} and {revokeRole}: this function&#x27;s
+     * purpose is to provide a mechanism for accounts to lose their privileges
+     * if they are compromised (such as when a trusted device is misplaced).
+     *
+     * If the calling account had been granted `role`, emits a {RoleRevoked}
+     * event.
+     *
+     * Requirements:
+     *
+     * - the caller must be `callerConfirmation`.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/interfaces/IERC1363.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (interfaces/IERC1363.sol)</pre></div>
+<div><span>line 9</span><pre>/**
+ * @title IERC1363
+ * @dev Interface of the ERC-1363 standard as defined in the https://eips.ethereum.org/EIPS/eip-1363[ERC-1363].
+ *
+ * Defines an extension interface for ERC-20 tokens that supports executing code on a recipient contract
+ * after `transfer` or `transferFrom`, or code on a spender contract after `approve`, in a single transaction.
+ */</pre></div>
+<div><span>line 17</span><pre>/*
+     * Note: the ERC-165 identifier for this interface is 0xb0202a11.
+     * 0xb0202a11 ===
+     *   bytes4(keccak256(&#x27;transferAndCall(address,uint256)&#x27;)) ^
+     *   bytes4(keccak256(&#x27;transferAndCall(address,uint256,bytes)&#x27;)) ^
+     *   bytes4(keccak256(&#x27;transferFromAndCall(address,address,uint256)&#x27;)) ^
+     *   bytes4(keccak256(&#x27;transferFromAndCall(address,address,uint256,bytes)&#x27;)) ^
+     *   bytes4(keccak256(&#x27;approveAndCall(address,uint256)&#x27;)) ^
+     *   bytes4(keccak256(&#x27;approveAndCall(address,uint256,bytes)&#x27;))
+     */</pre></div>
+<div><span>line 28</span><pre>/**
+     * @dev Moves a `value` amount of tokens from the caller&#x27;s account to `to`
+     * and then calls {IERC1363Receiver-onTransferReceived} on `to`.
+     * @param to The address which you want to transfer to.
+     * @param value The amount of tokens to be transferred.
+     * @return A boolean value indicating whether the operation succeeded unless throwing.
+     */</pre></div>
+<div><span>line 37</span><pre>/**
+     * @dev Moves a `value` amount of tokens from the caller&#x27;s account to `to`
+     * and then calls {IERC1363Receiver-onTransferReceived} on `to`.
+     * @param to The address which you want to transfer to.
+     * @param value The amount of tokens to be transferred.
+     * @param data Additional data with no specified format, sent in call to `to`.
+     * @return A boolean value indicating whether the operation succeeded unless throwing.
+     */</pre></div>
+<div><span>line 47</span><pre>/**
+     * @dev Moves a `value` amount of tokens from `from` to `to` using the allowance mechanism
+     * and then calls {IERC1363Receiver-onTransferReceived} on `to`.
+     * @param from The address which you want to send tokens from.
+     * @param to The address which you want to transfer to.
+     * @param value The amount of tokens to be transferred.
+     * @return A boolean value indicating whether the operation succeeded unless throwing.
+     */</pre></div>
+<div><span>line 57</span><pre>/**
+     * @dev Moves a `value` amount of tokens from `from` to `to` using the allowance mechanism
+     * and then calls {IERC1363Receiver-onTransferReceived} on `to`.
+     * @param from The address which you want to send tokens from.
+     * @param to The address which you want to transfer to.
+     * @param value The amount of tokens to be transferred.
+     * @param data Additional data with no specified format, sent in call to `to`.
+     * @return A boolean value indicating whether the operation succeeded unless throwing.
+     */</pre></div>
+<div><span>line 68</span><pre>/**
+     * @dev Sets a `value` amount of tokens as the allowance of `spender` over the
+     * caller&#x27;s tokens and then calls {IERC1363Spender-onApprovalReceived} on `spender`.
+     * @param spender The address which will spend the funds.
+     * @param value The amount of tokens to be spent.
+     * @return A boolean value indicating whether the operation succeeded unless throwing.
+     */</pre></div>
+<div><span>line 77</span><pre>/**
+     * @dev Sets a `value` amount of tokens as the allowance of `spender` over the
+     * caller&#x27;s tokens and then calls {IERC1363Spender-onApprovalReceived} on `spender`.
+     * @param spender The address which will spend the funds.
+     * @param value The amount of tokens to be spent.
+     * @param data Additional data with no specified format, sent in call to `spender`.
+     * @return A boolean value indicating whether the operation succeeded unless throwing.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/interfaces/IERC165.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (interfaces/IERC165.sol)</pre></div>
+<h3>In <code>@openzeppelin/contracts/interfaces/IERC20.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (interfaces/IERC20.sol)</pre></div>
+<h3>In <code>@openzeppelin/contracts/token/ERC20/IERC20.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (token/ERC20/IERC20.sol)</pre></div>
+<div><span>line 6</span><pre>/**
+ * @dev Interface of the ERC-20 standard as defined in the ERC.
+ */</pre></div>
+<div><span>line 10</span><pre>/**
+     * @dev Emitted when `value` tokens are moved from one account (`from`) to
+     * another (`to`).
+     *
+     * Note that `value` may be zero.
+     */</pre></div>
+<div><span>line 18</span><pre>/**
+     * @dev Emitted when the allowance of a `spender` for an `owner` is set by
+     * a call to {approve}. `value` is the new allowance.
+     */</pre></div>
+<div><span>line 24</span><pre>/**
+     * @dev Returns the value of tokens in existence.
+     */</pre></div>
+<div><span>line 29</span><pre>/**
+     * @dev Returns the value of tokens owned by `account`.
+     */</pre></div>
+<div><span>line 34</span><pre>/**
+     * @dev Moves a `value` amount of tokens from the caller&#x27;s account to `to`.
+     *
+     * Returns a boolean value indicating whether the operation succeeded.
+     *
+     * Emits a {Transfer} event.
+     */</pre></div>
+<div><span>line 43</span><pre>/**
+     * @dev Returns the remaining number of tokens that `spender` will be
+     * allowed to spend on behalf of `owner` through {transferFrom}. This is
+     * zero by default.
+     *
+     * This value changes when {approve} or {transferFrom} are called.
+     */</pre></div>
+<div><span>line 52</span><pre>/**
+     * @dev Sets a `value` amount of tokens as the allowance of `spender` over the
+     * caller&#x27;s tokens.
+     *
+     * Returns a boolean value indicating whether the operation succeeded.
+     *
+     * IMPORTANT: Beware that changing an allowance with this method brings the risk
+     * that someone may use both the old and the new allowance by unfortunate
+     * transaction ordering. One possible solution to mitigate this race
+     * condition is to first reduce the spender&#x27;s allowance to 0 and set the
+     * desired value afterwards:
+     * https://github.com/ethereum/EIPs/issues/20#issuecomment-263524729
+     *
+     * Emits an {Approval} event.
+     */</pre></div>
+<div><span>line 69</span><pre>/**
+     * @dev Moves a `value` amount of tokens from `from` to `to` using the
+     * allowance mechanism. `value` is then deducted from the caller&#x27;s
+     * allowance.
+     *
+     * Returns a boolean value indicating whether the operation succeeded.
+     *
+     * Emits a {Transfer} event.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.5.0) (token/ERC20/utils/SafeERC20.sol)</pre></div>
+<div><span>line 9</span><pre>/**
+ * @title SafeERC20
+ * @dev Wrappers around ERC-20 operations that throw on failure (when the token
+ * contract returns false). Tokens that return no value (and instead revert or
+ * throw on failure) are also supported, non-reverting calls are assumed to be
+ * successful.
+ * To use this library you can add a `using SafeERC20 for IERC20;` statement to your contract,
+ * which allows you to call the safe operations as `token.safeTransfer(...)`, etc.
+ */</pre></div>
+<div><span>line 19</span><pre>/**
+     * @dev An operation with an ERC-20 token failed.
+     */</pre></div>
+<div><span>line 24</span><pre>/**
+     * @dev Indicates a failed `decreaseAllowance` request.
+     */</pre></div>
+<div><span>line 29</span><pre>/**
+     * @dev Transfer `value` amount of `token` from the calling contract to `to`. If `token` returns no value,
+     * non-reverting calls are assumed to be successful.
+     */</pre></div>
+<div><span>line 39</span><pre>/**
+     * @dev Transfer `value` amount of `token` from `from` to `to`, spending the approval given by `from` to the
+     * calling contract. If `token` returns no value, non-reverting calls are assumed to be successful.
+     */</pre></div>
+<div><span>line 49</span><pre>/**
+     * @dev Variant of {safeTransfer} that returns a bool instead of reverting if the operation is not successful.
+     */</pre></div>
+<div><span>line 56</span><pre>/**
+     * @dev Variant of {safeTransferFrom} that returns a bool instead of reverting if the operation is not successful.
+     */</pre></div>
+<div><span>line 63</span><pre>/**
+     * @dev Increase the calling contract&#x27;s allowance toward `spender` by `value`. If `token` returns no value,
+     * non-reverting calls are assumed to be successful.
+     *
+     * IMPORTANT: If the token implements ERC-7674 (ERC-20 with temporary allowance), and if the &quot;client&quot;
+     * smart contract uses ERC-7674 to set temporary allowances, then the &quot;client&quot; smart contract should avoid using
+     * this function. Performing a {safeIncreaseAllowance} or {safeDecreaseAllowance} operation on a token contract
+     * that has a non-zero temporary allowance (for that particular owner-spender) will result in unexpected behavior.
+     */</pre></div>
+<div><span>line 77</span><pre>/**
+     * @dev Decrease the calling contract&#x27;s allowance toward `spender` by `requestedDecrease`. If `token` returns no
+     * value, non-reverting calls are assumed to be successful.
+     *
+     * IMPORTANT: If the token implements ERC-7674 (ERC-20 with temporary allowance), and if the &quot;client&quot;
+     * smart contract uses ERC-7674 to set temporary allowances, then the &quot;client&quot; smart contract should avoid using
+     * this function. Performing a {safeIncreaseAllowance} or {safeDecreaseAllowance} operation on a token contract
+     * that has a non-zero temporary allowance (for that particular owner-spender) will result in unexpected behavior.
+     */</pre></div>
+<div><span>line 96</span><pre>/**
+     * @dev Set the calling contract&#x27;s allowance toward `spender` to `value`. If `token` returns no value,
+     * non-reverting calls are assumed to be successful. Meant to be used with tokens that require the approval
+     * to be set to zero before setting it to a non-zero value, such as USDT.
+     *
+     * NOTE: If the token implements ERC-7674, this function will not modify any temporary allowance. This function
+     * only sets the &quot;standard&quot; allowance. Any temporary allowance will remain active, in addition to the value being
+     * set here.
+     */</pre></div>
+<div><span>line 112</span><pre>/**
+     * @dev Performs an {ERC1363} transferAndCall, with a fallback to the simple {ERC20} transfer if the target has no
+     * code. This can be used to implement an {ERC721}-like safe transfer that relies on {ERC1363} checks when
+     * targeting contracts.
+     *
+     * Reverts if the returned value is other than `true`.
+     */</pre></div>
+<div><span>line 127</span><pre>/**
+     * @dev Performs an {ERC1363} transferFromAndCall, with a fallback to the simple {ERC20} transferFrom if the target
+     * has no code. This can be used to implement an {ERC721}-like safe transfer that relies on {ERC1363} checks when
+     * targeting contracts.
+     *
+     * Reverts if the returned value is other than `true`.
+     */</pre></div>
+<div><span>line 148</span><pre>/**
+     * @dev Performs an {ERC1363} approveAndCall, with a fallback to the simple {ERC20} approve if the target has no
+     * code. This can be used to implement an {ERC721}-like safe transfer that rely on {ERC1363} checks when
+     * targeting contracts.
+     *
+     * NOTE: When the recipient address (`to`) has no code (i.e. is an EOA), this function behaves as {forceApprove}.
+     * Oppositely, when the recipient address (`to`) has code, this function only attempts to call {ERC1363-approveAndCall}
+     * once without retrying, and relies on the returned value to be true.
+     *
+     * Reverts if the returned value is other than `true`.
+     */</pre></div>
+<div><span>line 167</span><pre>/**
+     * @dev Imitates a Solidity `token.transfer(to, value)` call, relaxing the requirement on the return value: the
+     * return value is optional (but if data is returned, it must not be false).
+     *
+     * @param token The token targeted by the call.
+     * @param to The recipient of the tokens
+     * @param value The amount of token to transfer
+     * @param bubble Behavior switch if the transfer call reverts: bubble the revert reason or return a false boolean.
+     */</pre></div>
+<div><span>line 185</span><pre>// if call success and return is true, all is good.</pre></div>
+<div><span>line 186</span><pre>// otherwise (not success or return is not true), we need to perform further checks</pre></div>
+<div><span>line 188</span><pre>// if the call was a failure and bubble is enabled, bubble the error</pre></div>
+<div><span>line 193</span><pre>// if the return value is not true, then the call is only successful if:</pre></div>
+<div><span>line 194</span><pre>// - the token address has code</pre></div>
+<div><span>line 195</span><pre>// - the returndata is empty</pre></div>
+<div><span>line 202</span><pre>/**
+     * @dev Imitates a Solidity `token.transferFrom(from, to, value)` call, relaxing the requirement on the return
+     * value: the return value is optional (but if data is returned, it must not be false).
+     *
+     * @param token The token targeted by the call.
+     * @param from The sender of the tokens
+     * @param to The recipient of the tokens
+     * @param value The amount of token to transfer
+     * @param bubble Behavior switch if the transfer call reverts: bubble the revert reason or return a false boolean.
+     */</pre></div>
+<div><span>line 228</span><pre>// if call success and return is true, all is good.</pre></div>
+<div><span>line 229</span><pre>// otherwise (not success or return is not true), we need to perform further checks</pre></div>
+<div><span>line 231</span><pre>// if the call was a failure and bubble is enabled, bubble the error</pre></div>
+<div><span>line 236</span><pre>// if the return value is not true, then the call is only successful if:</pre></div>
+<div><span>line 237</span><pre>// - the token address has code</pre></div>
+<div><span>line 238</span><pre>// - the returndata is empty</pre></div>
+<div><span>line 246</span><pre>/**
+     * @dev Imitates a Solidity `token.approve(spender, value)` call, relaxing the requirement on the return value:
+     * the return value is optional (but if data is returned, it must not be false).
+     *
+     * @param token The token targeted by the call.
+     * @param spender The spender of the tokens
+     * @param value The amount of token to transfer
+     * @param bubble Behavior switch if the transfer call reverts: bubble the revert reason or return a false boolean.
+     */</pre></div>
+<div><span>line 264</span><pre>// if call success and return is true, all is good.</pre></div>
+<div><span>line 265</span><pre>// otherwise (not success or return is not true), we need to perform further checks</pre></div>
+<div><span>line 267</span><pre>// if the call was a failure and bubble is enabled, bubble the error</pre></div>
+<div><span>line 272</span><pre>// if the return value is not true, then the call is only successful if:</pre></div>
+<div><span>line 273</span><pre>// - the token address has code</pre></div>
+<div><span>line 274</span><pre>// - the returndata is empty</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/Context.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.0.1) (utils/Context.sol)</pre></div>
+<div><span>line 6</span><pre>/**
+ * @dev Provides information about the current execution context, including the
+ * sender of the transaction and its data. While these are generally available
+ * via msg.sender and msg.data, they should not be accessed in such a direct
+ * manner, since when dealing with meta-transactions the account sending and
+ * paying for execution may not be the actual sender (as far as an application
+ * is concerned).
+ *
+ * This contract is only required for intermediate, library-like contracts.
+ */</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/Pausable.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.3.0) (utils/Pausable.sol)</pre></div>
+<div><span>line 8</span><pre>/**
+ * @dev Contract module which allows children to implement an emergency stop
+ * mechanism that can be triggered by an authorized account.
+ *
+ * This module is used through inheritance. It will make available the
+ * modifiers `whenNotPaused` and `whenPaused`, which can be applied to
+ * the functions of your contract. Note that they will not be pausable by
+ * simply including this module, only once the modifiers are put in place.
+ */</pre></div>
+<div><span>line 20</span><pre>/**
+     * @dev Emitted when the pause is triggered by `account`.
+     */</pre></div>
+<div><span>line 25</span><pre>/**
+     * @dev Emitted when the pause is lifted by `account`.
+     */</pre></div>
+<div><span>line 30</span><pre>/**
+     * @dev The operation failed because the contract is paused.
+     */</pre></div>
+<div><span>line 35</span><pre>/**
+     * @dev The operation failed because the contract is not paused.
+     */</pre></div>
+<div><span>line 40</span><pre>/**
+     * @dev Modifier to make a function callable only when the contract is not paused.
+     *
+     * Requirements:
+     *
+     * - The contract must not be paused.
+     */</pre></div>
+<div><span>line 52</span><pre>/**
+     * @dev Modifier to make a function callable only when the contract is paused.
+     *
+     * Requirements:
+     *
+     * - The contract must be paused.
+     */</pre></div>
+<div><span>line 64</span><pre>/**
+     * @dev Returns true if the contract is paused, and false otherwise.
+     */</pre></div>
+<div><span>line 71</span><pre>/**
+     * @dev Throws if the contract is paused.
+     */</pre></div>
+<div><span>line 80</span><pre>/**
+     * @dev Throws if the contract is not paused.
+     */</pre></div>
+<div><span>line 89</span><pre>/**
+     * @dev Triggers stopped state.
+     *
+     * Requirements:
+     *
+     * - The contract must not be paused.
+     */</pre></div>
+<div><span>line 101</span><pre>/**
+     * @dev Returns to normal state.
+     *
+     * Requirements:
+     *
+     * - The contract must be paused.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/ReentrancyGuard.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.5.0) (utils/ReentrancyGuard.sol)</pre></div>
+<div><span>line 8</span><pre>/**
+ * @dev Contract module that helps prevent reentrant calls to a function.
+ *
+ * Inheriting from `ReentrancyGuard` will make the {nonReentrant} modifier
+ * available, which can be applied to functions to make sure there are no nested
+ * (reentrant) calls to them.
+ *
+ * Note that because there is a single `nonReentrant` guard, functions marked as
+ * `nonReentrant` may not call one another. This can be worked around by making
+ * those functions `private`, and then adding `external` `nonReentrant` entry
+ * points to them.
+ *
+ * TIP: If EIP-1153 (transient storage) is available on the chain you&#x27;re deploying at,
+ * consider using {ReentrancyGuardTransient} instead.
+ *
+ * TIP: If you would like to learn more about reentrancy and alternative ways
+ * to protect against it, check out our blog post
+ * https://blog.openzeppelin.com/reentrancy-after-istanbul/[Reentrancy After Istanbul].
+ *
+ * IMPORTANT: Deprecated. This storage-based reentrancy guard will be removed and replaced
+ * by the {ReentrancyGuardTransient} variant in v6.0.
+ *
+ * @custom:stateless
+ */</pre></div>
+<div><span>line 35</span><pre>// keccak256(abi.encode(uint256(keccak256(&quot;openzeppelin.storage.ReentrancyGuard&quot;)) - 1)) &amp; ~bytes32(uint256(0xff))</pre></div>
+<div><span>line 39</span><pre>// Booleans are more expensive than uint256 or any type that takes up a full</pre></div>
+<div><span>line 40</span><pre>// word because each write operation emits an extra SLOAD to first read the</pre></div>
+<div><span>line 41</span><pre>// slot&#x27;s contents, replace the bits taken up by the boolean, and then write</pre></div>
+<div><span>line 42</span><pre>// back. This is the compiler&#x27;s defense against contract upgrades and</pre></div>
+<div><span>line 43</span><pre>// pointer aliasing, and it cannot be disabled.</pre></div>
+<div><span>line 45</span><pre>// The values being non-zero value makes deployment a bit more expensive,</pre></div>
+<div><span>line 46</span><pre>// but in exchange the refund on every call to nonReentrant will be lower in</pre></div>
+<div><span>line 47</span><pre>// amount. Since refunds are capped to a percentage of the total</pre></div>
+<div><span>line 48</span><pre>// transaction&#x27;s gas, it is best to keep them low in cases like this one, to</pre></div>
+<div><span>line 49</span><pre>// increase the likelihood of the full refund coming into effect.</pre></div>
+<div><span>line 53</span><pre>/**
+     * @dev Unauthorized reentrant call.
+     */</pre></div>
+<div><span>line 62</span><pre>/**
+     * @dev Prevents a contract from calling itself, directly or indirectly.
+     * Calling a `nonReentrant` function from another `nonReentrant`
+     * function is not supported. It is possible to prevent this from happening
+     * by making the `nonReentrant` function external, and making it call a
+     * `private` function that does the actual work.
+     */</pre></div>
+<div><span>line 75</span><pre>/**
+     * @dev A `view` only version of {nonReentrant}. Use to block view functions
+     * from being called, preventing reading from inconsistent contract state.
+     *
+     * CAUTION: This is a &quot;view&quot; modifier and does not change the reentrancy
+     * status. Use it only on view functions. For payable or non-payable functions,
+     * use the standard {nonReentrant} modifier instead.
+     */</pre></div>
+<div><span>line 95</span><pre>// On the first call to nonReentrant, _status will be NOT_ENTERED</pre></div>
+<div><span>line 98</span><pre>// Any calls to nonReentrant after this point will fail</pre></div>
+<div><span>line 103</span><pre>// By storing the original value once again, a refund is triggered (see</pre></div>
+<div><span>line 104</span><pre>// https://eips.ethereum.org/EIPS/eip-2200)</pre></div>
+<div><span>line 108</span><pre>/**
+     * @dev Returns true if the reentrancy guard is currently set to &quot;entered&quot;, which indicates there is a
+     * `nonReentrant` function in the call stack.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/StorageSlot.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.1.0) (utils/StorageSlot.sol)</pre></div>
+<div><span>line 3</span><pre>// This file was procedurally generated from scripts/generate/templates/StorageSlot.js.</pre></div>
+<div><span>line 7</span><pre>/**
+ * @dev Library for reading and writing primitive types to specific storage slots.
+ *
+ * Storage slots are often used to avoid storage conflict when dealing with upgradeable contracts.
+ * This library helps with reading and writing to such slots without the need for inline assembly.
+ *
+ * The functions in this library return Slot structs that contain a `value` member that can be used to read or write.
+ *
+ * Example usage to set ERC-1967 implementation slot:
+ * ```solidity
+ * contract ERC1967 {
+ *     // Define the slot. Alternatively, use the SlotDerivation library to derive the slot.
+ *     bytes32 internal constant _IMPLEMENTATION_SLOT = 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc;
+ *
+ *     function _getImplementation() internal view returns (address) {
+ *         return StorageSlot.getAddressSlot(_IMPLEMENTATION_SLOT).value;
+ *     }
+ *
+ *     function _setImplementation(address newImplementation) internal {
+ *         require(newImplementation.code.length &gt; 0);
+ *         StorageSlot.getAddressSlot(_IMPLEMENTATION_SLOT).value = newImplementation;
+ *     }
+ * }
+ * ```
+ *
+ * TIP: Consider using this library along with {SlotDerivation}.
+ */</pre></div>
+<div><span>line 63</span><pre>/**
+     * @dev Returns an `AddressSlot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 72</span><pre>/**
+     * @dev Returns a `BooleanSlot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 81</span><pre>/**
+     * @dev Returns a `Bytes32Slot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 90</span><pre>/**
+     * @dev Returns a `Uint256Slot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 99</span><pre>/**
+     * @dev Returns a `Int256Slot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 108</span><pre>/**
+     * @dev Returns a `StringSlot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 117</span><pre>/**
+     * @dev Returns an `StringSlot` representation of the string storage pointer `store`.
+     */</pre></div>
+<div><span>line 126</span><pre>/**
+     * @dev Returns a `BytesSlot` with member `value` located at `slot`.
+     */</pre></div>
+<div><span>line 135</span><pre>/**
+     * @dev Returns an `BytesSlot` representation of the bytes storage pointer `store`.
+     */</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/introspection/ERC165.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (utils/introspection/ERC165.sol)</pre></div>
+<div><span>line 8</span><pre>/**
+ * @dev Implementation of the {IERC165} interface.
+ *
+ * Contracts that want to implement ERC-165 should inherit from this contract and override {supportsInterface} to check
+ * for the additional interface id that will be supported. For example:
+ *
+ * ```solidity
+ * function supportsInterface(bytes4 interfaceId) public view virtual override returns (bool) {
+ *     return interfaceId == type(MyInterface).interfaceId || super.supportsInterface(interfaceId);
+ * }
+ * ```
+ */</pre></div>
+<div><span>line 21</span><pre>/// @inheritdoc IERC165</pre></div>
+<h3>In <code>@openzeppelin/contracts/utils/introspection/IERC165.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: MIT</pre></div>
+<div><span>line 2</span><pre>// OpenZeppelin Contracts (last updated v5.4.0) (utils/introspection/IERC165.sol)</pre></div>
+<div><span>line 6</span><pre>/**
+ * @dev Interface of the ERC-165 standard, as defined in the
+ * https://eips.ethereum.org/EIPS/eip-165[ERC].
+ *
+ * Implementers can declare support of contract interfaces, which can then be
+ * queried by others ({ERC165Checker}).
+ *
+ * For an implementation, see {ERC165}.
+ */</pre></div>
+<div><span>line 16</span><pre>/**
+     * @dev Returns true if this contract implements the interface defined by
+     * `interfaceId`. See the corresponding
+     * https://eips.ethereum.org/EIPS/eip-165#how-interfaces-are-identified[ERC section]
+     * to learn more about how these ids are created.
+     *
+     * This function call must use less than 30 000 gas.
+     */</pre></div>
+<h3>In <code>Main.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: UNLICENSED</pre></div>
+<div><span>line 10</span><pre>/// @title Vault for the LCEN token</pre></div>
+<div><span>line 11</span><pre>/// @notice Does two separate things:</pre></div>
+<div><span>line 12</span><pre>///  1. Payouts: the operator credits users in numbered batches, and each user collects with claim().</pre></div>
+<div><span>line 13</span><pre>///  2. Trades: a buyer pays a seller through settle(), and 10% of the amount goes to feeAddr.</pre></div>
+<div><span>line 14</span><pre>/// @dev Who has power here:</pre></div>
+<div><span>line 15</span><pre>///  - DEFAULT_ADMIN_ROLE pauses, which blocks claim() and settle() for as long as it likes; changes feeAddr;</pre></div>
+<div><span>line 16</span><pre>///    withdraws any token except LCEN; and hands out both roles.</pre></div>
+<div><span>line 17</span><pre>///  - OPERATOR_ROLE decides alone who is credited and how much. It can credit itself, but only LCEN that is not</pre></div>
+<div><span>line 18</span><pre>///    yet owed to somebody. No function takes back a credit.</pre></div>
+<div><span>line 19</span><pre>///  - No function withdraws surplus LCEN directly; it only leaves through a credit and a claim.</pre></div>
+<div><span>line 20</span><pre>/// The contract name, and the names of parameters and local variables, are guesses. The names of functions, public</pre></div>
+<div><span>line 21</span><pre>/// variables and events fit their ids in the bytecode.</pre></div>
+<div><span>line 25</span><pre>/// @notice May register payout batches.</pre></div>
+<div><span>line 28</span><pre>/// @notice The only token that is paid out and settled.</pre></div>
+<div><span>line 30</span><pre>/// @notice LCEN a user can collect now.</pre></div>
+<div><span>line 32</span><pre>/// @notice Sum of all credits not collected yet.</pre></div>
+<div><span>line 34</span><pre>/// @notice Whether a batch id was used; each id works once.</pre></div>
+<div><span>line 36</span><pre>/// @notice Block in which a batch was registered.</pre></div>
+<div><span>line 38</span><pre>/// @notice keccak256(abi.encode(users, amounts)) of a batch.</pre></div>
+<div><span>line 40</span><pre>/// @notice Receives the fee of every settlement.</pre></div>
+<div><span>line 56</span><pre>/// @param admin Receives both DEFAULT_ADMIN_ROLE and OPERATOR_ROLE.</pre></div>
+<div><span>line 57</span><pre>/// @param lcen_ The LCEN token; can never be changed.</pre></div>
+<div><span>line 58</span><pre>/// @param feeAddr_ First receiver of the settlement fee.</pre></div>
+<div><span>line 67</span><pre>/// @notice Changes who receives the fee, at once and without a delay.</pre></div>
+<div><span>line 74</span><pre>/// @notice Adds amounts[i] to what users[i] can claim. The vault must already hold enough LCEN for all open credits.</pre></div>
+<div><span>line 75</span><pre>/// Works while paused too.</pre></div>
+<div><span>line 99</span><pre>/// @notice Pays the caller everything credited so far.</pre></div>
+<div><span>line 109</span><pre>/// @notice Pays `amount` LCEN from the caller to `seller`, less a fixed fee of 10%.</pre></div>
+<div><span>line 110</span><pre>/// @param ref Free reference; it is only logged. It is not checked, so the same one can be used again.</pre></div>
+<div><span>line 124</span><pre>/// @notice Same value as claimable(user).</pre></div>
+<div><span>line 129</span><pre>/// @notice Sends any token except LCEN out of the vault.</pre></div>
+<div><span>line 135</span><pre>/// @notice Blocks claim() and settle().</pre></div>
+</details>
+<div class="end">
+<p>A name that fits is still only a name. Nothing makes a function do what it is called. What it does stands in its lines.</p>
+<p>The compiler proves the program and says nothing about words. This page takes them out of the way. It does not say whether the program is safe.</p>
+<p>Anybody can make it again from the answer and the chain, with <code>missing read</code> from <a href="https://github.com/nobosslab/missing-source">our code</a>.</p>
+</div>
+</main>
+</body>
+</html>

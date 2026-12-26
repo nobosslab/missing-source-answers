@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-2dxwHeJrsCH3/mssGS6yr7Ec0NjdvX8C+BasjgzOmOc='; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>0x452e253eeb3bb16e40337d647c01b6c910aa84b3: a source without the miner’s comments</title>
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#111;--weak:#666;--line:#d9d9d6;--gone:#efefec;--red:#c01c0c}
+@media (prefers-color-scheme:dark){:root{--paper:#121212;--ink:#f1f1ee;--weak:#999;--line:#3a3a3a;--gone:#262626;--red:#ff8370}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:1120px;padding:28px clamp(14px,4vw,56px) 72px;background:var(--paper);color:var(--ink);font:17px/1.5 "Libre Franklin","Franklin Gothic",Arial,sans-serif}
+p,ul,h1,h2,h3,pre{margin:0;padding:0}
+.top{font-weight:700}
+h1{font-size:clamp(24px,4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:900;margin:28px 0 6px}
+.at{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.is{font-size:clamp(18px,2vw,22px);line-height:1.35;font-weight:600;max-width:46ch;margin-top:20px}
+.no{color:var(--red)}
+.sum{margin-top:14px;max-width:68ch}
+.key{list-style:none;margin-top:24px;border-top:2px solid;max-width:860px}
+.key li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+code,.words pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-variant-ligatures:none;tab-size:4;direction:ltr;unicode-bidi:bidi-override;white-space:pre-wrap;overflow-wrap:anywhere}
+.l code{padding-left:6ch;text-indent:-6ch}
+.key code{font-size:14px;line-height:1.6}
+b{font-weight:800}
+b.k{text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+code i{color:var(--weak)}
+s{text-decoration:none;background:var(--gone);color:var(--weak)}
+s b,s b.k{font-weight:400}
+em{font-style:normal;font-weight:700;color:var(--red)}
+.look{margin-top:26px;border-left:4px solid var(--red);padding-left:16px;max-width:80ch}
+.look h2{font-size:18px}
+.look ul{padding-left:1.1em}
+.look li{margin-top:6px;overflow-wrap:anywhere}
+.file{margin-top:44px}
+.file h2{font-size:16px;font-weight:400;border-bottom:2px solid;padding-bottom:6px;margin-bottom:8px}
+.l{display:grid;grid-template-columns:4.2ch minmax(0,1fr);gap:0 14px;font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.n{color:var(--weak);text-align:right;user-select:none;-webkit-user-select:none}
+.l:target{outline:2px solid}
+.say{font-size:14px;line-height:1.4;margin:10px 0 3px calc(4.2ch + 8px);padding-left:10px;border-left:3px solid var(--weak);max-width:80ch;overflow-wrap:anywhere}
+.here{border-color:var(--ink);font-weight:700}
+.void{color:var(--weak);font-size:13px;margin:3px 0 3px calc(4.2ch + 8px);padding-left:10px}
+details{margin-top:48px;border:2px solid;padding:0 16px}
+summary{position:sticky;top:0;background:var(--paper);font-weight:800;font-size:18px;line-height:1.3;padding:14px 0;cursor:pointer}
+.words h3{font-size:15px;font-weight:400;margin-top:18px}
+.words div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:2px 14px;border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.words pre{font-size:13px;line-height:1.5}
+.end{margin-top:40px;border-top:2px solid;padding-top:14px;max-width:72ch;font-size:16px}
+.end p+p{margin-top:10px}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid;outline-offset:3px}
+@media (max-width:560px){.l{font-size:12px;grid-template-columns:3.4ch minmax(0,1fr);gap:0 9px}.l code{padding-left:3ch;text-indent:-3ch}.say,.void{margin-left:0}.key li,.words div{grid-template-columns:minmax(0,1fr)}}
+@media print{details{display:none}}
+</style>
+</head>
+<body>
+<p class="top">Missing Source</p>
+<main>
+<h1>The code first. The miner’s words last.</h1>
+<p class="at">0x452e253eeb3bb16e40337d647c01b6c910aa84b3, solc 0.8.20<br>answer d90cdb595b7c315f1e0c0d80420af3ad177d339d0406050b13572b9812659dbe</p>
+<p class="is">This source compiles to the program on the chain, byte for byte. It was compiled as you see it here, without its comments.</p>
+<p class="sum">17 names fit an id in the deployed code (6 functions and 11 functions of other contracts). 111 names are the miner’s word. 10 texts are in the deployed code. 46 comments are taken out.</p>
+<p class="sum"><a href="#f0L79">The contract itself begins in line 79 of <code><i>Main.sol</i></code>.</a></p>
+<ul class="key">
+<li><code><b>rescue_x7Kq2a</b></code><span>This name fits an id in the deployed code. An id has only four bytes, so other names can be found that fit it too.</span></li>
+<li><code><b class=k>transfer</b></code><span>Underlined: public lists of names have it for this id as well.</span></li>
+<li><code><i>checkOwner</i></code><span>The miner’s word. Nothing in the deployed code confirms it.</span></li>
+<li><code>&quot;a text&quot; <i>&quot;a text&quot;</i></code><span>Upright: these letters are in the deployed code. That does not make them true. Slanted and pale: they were not found there.</span></li>
+<li><code><s>owner = msg.sender;</s></code><span>Shaded: this is not in the program.</span></li>
+</ul>
+<section class="look"><h2>Look twice</h2><ul>
+<li>swap fits 0x52bbbe29, but public lists of names have Sub2JunionOnYoutube(int184,uint72[],bytes9[],int256,uint208[],bytes8[]) for it too.</li>
+<li>startFlashLoan_KByO0I fits 0x9425dd93, but no public list of names has it: it may be made up to fit.</li>
+<li>Lines that change nothing were searched for 60 seconds, and not all were tried. A check that is not marked can still be an empty one.</li>
+</ul></section>
+<section class="file"><h2>File <code><i>Main.sol</i></code></h2>
+<div class="l" id="f0L1"><span class="n">1</span><code></code></div>
+<div class="l" id="f0L2"><span class="n">2</span><code>pragma solidity 0.8.20;</code></div>
+<p class="void">lines 3 to 21: comments or nothing</p>
+<div class="l" id="f0L22"><span class="n">22</span><code>interface <i>IERC20</i> {</code></div>
+<div class="l" id="f0L23"><span class="n">23</span><code>    function <b class=k title="transfer(address,uint256) fits 0xa9059cbb, an id in its code">transfer</b>(address <i>to</i>, uint256 <i>amount</i>) external returns (bool);</code></div>
+<div class="l" id="f0L24"><span class="n">24</span><code>    function <b class=k title="balanceOf(address) fits 0x70a08231, an id in its code">balanceOf</b>(address <i>account</i>) external view returns (uint256);</code></div>
+<div class="l" id="f0L25"><span class="n">25</span><code>    function <b class=k title="approve(address,uint256) fits 0x095ea7b3, an id in its code">approve</b>(address <i>spender</i>, uint256 <i>amount</i>) external returns (bool);</code></div>
+<div class="l" id="f0L26"><span class="n">26</span><code>}</code></div>
+<div class="l" id="f0L27"><span class="n">27</span><code></code></div>
+<div class="l" id="f0L28"><span class="n">28</span><code>interface <i>IFlashLender</i> {</code></div>
+<div class="l" id="f0L29"><span class="n">29</span><code>    function <b class=k title="flashLoan(address,address,uint256,bytes) fits 0x5cffe9de, an id in its code">flashLoan</b>(address <i>receiver</i>, address <i>token</i>, uint256 <i>amount</i>, bytes calldata <i>data</i>) external returns (bool);</code></div>
+<div class="l" id="f0L30"><span class="n">30</span><code>}</code></div>
+<div class="l" id="f0L31"><span class="n">31</span><code></code></div>
+<div class="l" id="f0L32"><span class="n">32</span><code>interface <i>IAavePool</i> {</code></div>
+<div class="l" id="f0L33"><span class="n">33</span><code>    function <b class=k title="supply(address,uint256,address,uint16) fits 0x617ba037, an id in its code">supply</b>(address <i>asset</i>, uint256 <i>amount</i>, address <i>onBehalfOf</i>, uint16 <i>referralCode</i>) external;</code></div>
+<div class="l" id="f0L34"><span class="n">34</span><code>    function <b class=k title="borrow(address,uint256,uint256,uint16,address) fits 0xa415bcad, an id in its code">borrow</b>(address <i>asset</i>, uint256 <i>amount</i>, uint256 <i>interestRateMode</i>, uint16 <i>referralCode</i>, address <i>onBehalfOf</i>) external;</code></div>
+<div class="l" id="f0L35"><span class="n">35</span><code>    function <b class=k title="repay(address,uint256,uint256,address) fits 0x573ade81, an id in its code">repay</b>(address <i>asset</i>, uint256 <i>amount</i>, uint256 <i>interestRateMode</i>, address <i>onBehalfOf</i>) external returns (uint256);</code></div>
+<div class="l" id="f0L36"><span class="n">36</span><code>    function <b class=k title="withdraw(address,uint256,address) fits 0x69328dec, an id in its code">withdraw</b>(address <i>asset</i>, uint256 <i>amount</i>, address <i>to</i>) external returns (uint256);</code></div>
+<div class="l" id="f0L37"><span class="n">37</span><code>}</code></div>
+<div class="l" id="f0L38"><span class="n">38</span><code></code></div>
+<div class="l" id="f0L39"><span class="n">39</span><code>interface <i>IUniswapV2Pair</i> {</code></div>
+<div class="l" id="f0L40"><span class="n">40</span><code>    function <b class=k title="getReserves() fits 0x0902f1ac, an id in its code">getReserves</b>() external view returns (uint112 <i>reserve0</i>, uint112 <i>reserve1</i>, uint32 <i>blockTimestampLast</i>);</code></div>
+<div class="l" id="f0L41"><span class="n">41</span><code>    function <b class=k title="swap(uint256,uint256,address,bytes) fits 0x022c0d9f, an id in its code">swap</b>(uint256 <i>amount0Out</i>, uint256 <i>amount1Out</i>, address <i>to</i>, bytes calldata <i>data</i>) external;</code></div>
+<div class="l" id="f0L42"><span class="n">42</span><code>}</code></div>
+<div class="l" id="f0L43"><span class="n">43</span><code></code></div>
+<div class="l" id="f0L44"><span class="n">44</span><code>interface <i>IUniswapV3Pool</i> {</code></div>
+<div class="l" id="f0L45"><span class="n">45</span><code>    function <b class=k title="swap(address,bool,int256,uint160,bytes) fits 0x128acb08, an id in its code">swap</b>(address <i>recipient</i>, bool <i>zeroForOne</i>, int256 <i>amountSpecified</i>, uint160 <i>sqrtPriceLimitX96</i>, bytes calldata <i>data</i>)</code></div>
+<div class="l" id="f0L46"><span class="n">46</span><code>        external</code></div>
+<div class="l" id="f0L47"><span class="n">47</span><code>        returns (int256 <i>amount0</i>, int256 <i>amount1</i>);</code></div>
+<div class="l" id="f0L48"><span class="n">48</span><code>}</code></div>
+<div class="l" id="f0L49"><span class="n">49</span><code></code></div>
+<div class="l" id="f0L50"><span class="n">50</span><code>interface <i>IBalancerPool</i> {</code></div>
+<div class="l" id="f0L51"><span class="n">51</span><code>    function <b class=k title="getPoolId() fits 0x38fff2d0, an id in its code">getPoolId</b>() external view returns (bytes32);</code></div>
+<div class="l" id="f0L52"><span class="n">52</span><code>}</code></div>
+<div class="l" id="f0L53"><span class="n">53</span><code></code></div>
+<div class="l" id="f0L54"><span class="n">54</span><code>interface <i>IBalancerVault</i> {</code></div>
+<div class="l" id="f0L55"><span class="n">55</span><code>    enum <i>SwapKind</i> { <i>GIVEN_IN</i>, <i>GIVEN_OUT</i> }</code></div>
+<div class="l" id="f0L56"><span class="n">56</span><code></code></div>
+<div class="l" id="f0L57"><span class="n">57</span><code>    struct <i>SingleSwap</i> {</code></div>
+<div class="l" id="f0L58"><span class="n">58</span><code>        bytes32 <i>poolId</i>;</code></div>
+<div class="l" id="f0L59"><span class="n">59</span><code>        <i>SwapKind</i> <i>kind</i>;</code></div>
+<div class="l" id="f0L60"><span class="n">60</span><code>        address <i>assetIn</i>;</code></div>
+<div class="l" id="f0L61"><span class="n">61</span><code>        address <i>assetOut</i>;</code></div>
+<div class="l" id="f0L62"><span class="n">62</span><code>        uint256 <i>amount</i>;</code></div>
+<div class="l" id="f0L63"><span class="n">63</span><code>        bytes <i>userData</i>;</code></div>
+<div class="l" id="f0L64"><span class="n">64</span><code>    }</code></div>
+<div class="l" id="f0L65"><span class="n">65</span><code></code></div>
+<div class="l" id="f0L66"><span class="n">66</span><code>    struct <i>FundManagement</i> {</code></div>
+<div class="l" id="f0L67"><span class="n">67</span><code>        address <i>sender</i>;</code></div>
+<div class="l" id="f0L68"><span class="n">68</span><code>        bool <i>fromInternalBalance</i>;</code></div>
+<div class="l" id="f0L69"><span class="n">69</span><code>        address payable <i>recipient</i>;</code></div>
+<div class="l" id="f0L70"><span class="n">70</span><code>        bool <i>toInternalBalance</i>;</code></div>
+<div class="l" id="f0L71"><span class="n">71</span><code>    }</code></div>
+<div class="l" id="f0L72"><span class="n">72</span><code></code></div>
+<div class="l" id="f0L73"><span class="n">73</span><code>    function <b class=k title="swap((bytes32,uint8,address,address,uint256,bytes),(address,bool,address,bool),uint256,uint256) fits 0x52bbbe29, an id in its code">swap</b>(<i>SingleSwap</i> calldata <i>singleSwap</i>, <i>FundManagement</i> calldata <i>funds</i>, uint256 <i>limit</i>, uint256 <i>deadline</i>)</code></div>
+<div class="l" id="f0L74"><span class="n">74</span><code>        external</code></div>
+<div class="l" id="f0L75"><span class="n">75</span><code>        payable</code></div>
+<div class="l" id="f0L76"><span class="n">76</span><code>        returns (uint256);</code></div>
+<div class="l" id="f0L77"><span class="n">77</span><code>}</code></div>
+<div class="l" id="f0L78"><span class="n">78</span><code></code></div>
+<p class="say here">This is the contract at 0x452e253eeb3bb16e40337d647c01b6c910aa84b3.</p>
+<div class="l" id="f0L79"><span class="n">79</span><code>contract <i>WrittenBack_452e253e</i> {</code></div>
+<div class="l" id="f0L80"><span class="n">80</span><code></code></div>
+<div class="l" id="f0L81"><span class="n">81</span><code>    address private constant <i>DAI</i> = 0x6B175474E89094C44Da98b954EedeAC495271d0F;</code></div>
+<div class="l" id="f0L82"><span class="n">82</span><code>    address private constant <i>WETH</i> = 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2;</code></div>
+<div class="l" id="f0L83"><span class="n">83</span><code>    address private constant <i>FLASH_LENDER</i> = 0x60744434d6339a6B27d73d9Eda62b6F66a0a04FA;</code></div>
+<div class="l" id="f0L84"><span class="n">84</span><code>    address private constant <i>AAVE_POOL</i> = 0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2;</code></div>
+<div class="l" id="f0L85"><span class="n">85</span><code>    address private constant <i>BALANCER_VAULT</i> = 0xBA12222222228d8Ba445958a75a0704d566BF2C8;</code></div>
+<div class="l" id="f0L86"><span class="n">86</span><code>    uint256 private constant <i>FLASH_AMOUNT</i> = 100_000_000 ether;</code></div>
+<div class="l" id="f0L87"><span class="n">87</span><code></code></div>
+<div class="l" id="f0L88"><span class="n">88</span><code></code></div>
+<div class="l" id="f0L89"><span class="n">89</span><code>    struct <i>OpenParams</i> {</code></div>
+<div class="l" id="f0L90"><span class="n">90</span><code>        uint256 <i>dexId</i>;</code></div>
+<div class="l" id="f0L91"><span class="n">91</span><code>        address <i>debtToken</i>;</code></div>
+<div class="l" id="f0L92"><span class="n">92</span><code>        address <i>collateralToken</i>;</code></div>
+<div class="l" id="f0L93"><span class="n">93</span><code>        uint256 <i>borrowAmount</i>;</code></div>
+<div class="l" id="f0L94"><span class="n">94</span><code>        uint256 <i>wethAmount</i>;</code></div>
+<div class="l" id="f0L95"><span class="n">95</span><code>    }</code></div>
+<div class="l" id="f0L96"><span class="n">96</span><code></code></div>
+<div class="l" id="f0L97"><span class="n">97</span><code>    struct <i>CloseParams</i> {</code></div>
+<div class="l" id="f0L98"><span class="n">98</span><code>        uint256 <i>dexId</i>;</code></div>
+<div class="l" id="f0L99"><span class="n">99</span><code>        address <i>debtToken</i>;</code></div>
+<div class="l" id="f0L100"><span class="n">100</span><code>        address <i>collateralToken</i>;</code></div>
+<div class="l" id="f0L101"><span class="n">101</span><code>        uint256 <i>leftoverDexId</i>;</code></div>
+<div class="l" id="f0L102"><span class="n">102</span><code>        address <i>leftoverPool</i>;</code></div>
+<div class="l" id="f0L103"><span class="n">103</span><code>    }</code></div>
+<div class="l" id="f0L104"><span class="n">104</span><code></code></div>
+<div class="l" id="f0L105"><span class="n">105</span><code>    struct <i>V2Swap</i> {</code></div>
+<div class="l" id="f0L106"><span class="n">106</span><code>        address <i>pool</i>;</code></div>
+<div class="l" id="f0L107"><span class="n">107</span><code>        address <i>tokenIn</i>;</code></div>
+<div class="l" id="f0L108"><span class="n">108</span><code>        address <i>tokenOut</i>;</code></div>
+<div class="l" id="f0L109"><span class="n">109</span><code>        uint256 <i>amountIn</i>;</code></div>
+<div class="l" id="f0L110"><span class="n">110</span><code>        uint256 <i>amountOut</i>;</code></div>
+<div class="l" id="f0L111"><span class="n">111</span><code>    }</code></div>
+<div class="l" id="f0L112"><span class="n">112</span><code></code></div>
+<div class="l" id="f0L113"><span class="n">113</span><code>    struct <i>V3Swap</i> {</code></div>
+<div class="l" id="f0L114"><span class="n">114</span><code>        address <i>pool</i>;</code></div>
+<div class="l" id="f0L115"><span class="n">115</span><code>        address <i>tokenIn</i>;</code></div>
+<div class="l" id="f0L116"><span class="n">116</span><code>        address <i>tokenOut</i>;</code></div>
+<div class="l" id="f0L117"><span class="n">117</span><code>        uint256 <i>amountIn</i>;</code></div>
+<div class="l" id="f0L118"><span class="n">118</span><code>    }</code></div>
+<div class="l" id="f0L119"><span class="n">119</span><code></code></div>
+<div class="l" id="f0L120"><span class="n">120</span><code>    struct <i>BalancerSwap</i> {</code></div>
+<div class="l" id="f0L121"><span class="n">121</span><code>        address <i>pool</i>;</code></div>
+<div class="l" id="f0L122"><span class="n">122</span><code>        address <i>tokenIn</i>;</code></div>
+<div class="l" id="f0L123"><span class="n">123</span><code>        address <i>tokenOut</i>;</code></div>
+<div class="l" id="f0L124"><span class="n">124</span><code>        uint256 <i>amountIn</i>;</code></div>
+<div class="l" id="f0L125"><span class="n">125</span><code>    }</code></div>
+<div class="l" id="f0L126"><span class="n">126</span><code></code></div>
+<div class="l" id="f0L127"><span class="n">127</span><code>    address private <i>owner</i>;</code></div>
+<p class="void">lines 128 to 130: comments or nothing</p>
+<p class="say gone">Not in the program: a constructor runs once, before the code is there. Lines 131 to 154 are the miner’s guess, and nobody can check it here.</p>
+<div class="l" id="f0L131"><span class="n">131</span><code>    <s>constructor() {</s></code></div>
+<div class="l" id="f0L132"><span class="n">132</span><code>        <s><i>owner</i> = msg.sender;</s></code></div>
+<div class="l" id="f0L133"><span class="n">133</span><code></code></div>
+<div class="l" id="f0L134"><span class="n">134</span><code>        <s>address[] memory <i>tokens</i> = new address[](8);</s></code></div>
+<div class="l" id="f0L135"><span class="n">135</span><code>        <s><i>tokens</i>[0] = <i>DAI</i>;</s></code></div>
+<div class="l" id="f0L136"><span class="n">136</span><code>        <s><i>tokens</i>[1] = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48;</s></code></div>
+<div class="l" id="f0L137"><span class="n">137</span><code>        <s><i>tokens</i>[2] = <i>WETH</i>;</s></code></div>
+<div class="l" id="f0L138"><span class="n">138</span><code>        <s><i>tokens</i>[3] = 0xdAC17F958D2ee523a2206206994597C13D831ec7;</s></code></div>
+<div class="l" id="f0L139"><span class="n">139</span><code>        <s><i>tokens</i>[4] = 0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0;</s></code></div>
+<div class="l" id="f0L140"><span class="n">140</span><code>        <s><i>tokens</i>[5] = 0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599;</s></code></div>
+<div class="l" id="f0L141"><span class="n">141</span><code>        <s><i>tokens</i>[6] = 0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee;</s></code></div>
+<div class="l" id="f0L142"><span class="n">142</span><code>        <s><i>tokens</i>[7] = 0xae78736Cd615f374D3085123A210448E74Fc6393;</s></code></div>
+<div class="l" id="f0L143"><span class="n">143</span><code></code></div>
+<div class="l" id="f0L144"><span class="n">144</span><code>        <s>address[] memory <i>spenders</i> = new address[](3);</s></code></div>
+<div class="l" id="f0L145"><span class="n">145</span><code>        <s><i>spenders</i>[0] = <i>FLASH_LENDER</i>;</s></code></div>
+<div class="l" id="f0L146"><span class="n">146</span><code>        <s><i>spenders</i>[1] = <i>AAVE_POOL</i>;</s></code></div>
+<div class="l" id="f0L147"><span class="n">147</span><code>        <s><i>spenders</i>[2] = <i>BALANCER_VAULT</i>;</s></code></div>
+<div class="l" id="f0L148"><span class="n">148</span><code></code></div>
+<div class="l" id="f0L149"><span class="n">149</span><code>        <s>for (uint256 <i>i</i> = 0; <i>i</i> &lt; <i>spenders</i>.length; <i>i</i>++) {</s></code></div>
+<div class="l" id="f0L150"><span class="n">150</span><code>            <s>for (uint256 <i>j</i> = 0; <i>j</i> &lt; <i>tokens</i>.length; <i>j</i>++) {</s></code></div>
+<div class="l" id="f0L151"><span class="n">151</span><code>                <s><i>_safeApprove</i>(<i>tokens</i>[<i>j</i>], <i>spenders</i>[<i>i</i>], type(uint256).max);</s></code></div>
+<div class="l" id="f0L152"><span class="n">152</span><code>            <s>}</s></code></div>
+<div class="l" id="f0L153"><span class="n">153</span><code>        <s>}</s></code></div>
+<div class="l" id="f0L154"><span class="n">154</span><code>    <s>}</s></code></div>
+<div class="l" id="f0L155"><span class="n">155</span><code></code></div>
+<div class="l" id="f0L156"><span class="n">156</span><code>    modifier <i>onlyOwner</i>() {</code></div>
+<div class="l" id="f0L157"><span class="n">157</span><code>        require(msg.sender == <i>owner</i>, &quot;Only owner&quot;);</code></div>
+<div class="l" id="f0L158"><span class="n">158</span><code>        _;</code></div>
+<div class="l" id="f0L159"><span class="n">159</span><code>    }</code></div>
+<div class="l" id="f0L160"><span class="n">160</span><code></code></div>
+<div class="l" id="f0L161"><span class="n">161</span><code>    function <b class=k title="setOwner(address) fits 0x13af4035, one of its functions">setOwner</b>(address <i>newOwner</i>) external <i>onlyOwner</i> {</code></div>
+<div class="l" id="f0L162"><span class="n">162</span><code>        <i>owner</i> = <i>newOwner</i>;</code></div>
+<div class="l" id="f0L163"><span class="n">163</span><code>    }</code></div>
+<div class="l" id="f0L164"><span class="n">164</span><code></code></div>
+<div class="l" id="f0L165"><span class="n">165</span><code></code></div>
+<div class="l" id="f0L166"><span class="n">166</span><code>    function <b class=k title="approveTokens(address[],address[],uint256[]) fits 0x887d3797, one of its functions">approveTokens</b>(address[] calldata <i>spenders</i>, address[] calldata <i>tokens</i>, uint256[] calldata <i>amounts</i>) external <i>onlyOwner</i> {</code></div>
+<div class="l" id="f0L167"><span class="n">167</span><code>        for (uint256 <i>i</i> = 0; <i>i</i> &lt; <i>spenders</i>.length; <i>i</i>++) {</code></div>
+<div class="l" id="f0L168"><span class="n">168</span><code>            <i>_safeApprove</i>(<i>tokens</i>[<i>i</i>], <i>spenders</i>[<i>i</i>], <i>amounts</i>[<i>i</i>]);</code></div>
+<div class="l" id="f0L169"><span class="n">169</span><code>        }</code></div>
+<div class="l" id="f0L170"><span class="n">170</span><code>    }</code></div>
+<div class="l" id="f0L171"><span class="n">171</span><code></code></div>
+<div class="l" id="f0L172"><span class="n">172</span><code></code></div>
+<div class="l" id="f0L173"><span class="n">173</span><code>    function <b class=k title="customCall(address[],bytes[]) fits 0xc5ecf5ea, one of its functions">customCall</b>(address[] calldata <i>targets</i>, bytes[] calldata <i>data</i>) external <i>onlyOwner</i> {</code></div>
+<div class="l" id="f0L174"><span class="n">174</span><code>        for (uint256 <i>i</i> = 0; <i>i</i> &lt; <i>targets</i>.length; <i>i</i>++) {</code></div>
+<div class="l" id="f0L175"><span class="n">175</span><code>            address <i>target</i> = <i>targets</i>[<i>i</i>];</code></div>
+<div class="l" id="f0L176"><span class="n">176</span><code>            bytes memory <i>callData</i> = <i>data</i>[<i>i</i>];</code></div>
+<div class="l" id="f0L177"><span class="n">177</span><code>            (bool <i>success</i>,) = <i>target</i>.call(<i>callData</i>);</code></div>
+<div class="l" id="f0L178"><span class="n">178</span><code>            require(<i>success</i>, &quot;Call failed&quot;);</code></div>
+<div class="l" id="f0L179"><span class="n">179</span><code>        }</code></div>
+<div class="l" id="f0L180"><span class="n">180</span><code>    }</code></div>
+<p class="void">lines 181 to 183: comments or nothing</p>
+<div class="l" id="f0L184"><span class="n">184</span><code>    function <b title="startFlashLoan_KByO0I(bytes) fits 0x9425dd93, one of its functions">startFlashLoan_KByO0I</b>(bytes calldata <i>data</i>) external <i>onlyOwner</i> {</code></div>
+<div class="l" id="f0L185"><span class="n">185</span><code>        <i>IFlashLender</i>(<i>FLASH_LENDER</i>).<b class=k title="flashLoan(address,address,uint256,bytes) fits 0x5cffe9de, an id in its code">flashLoan</b>(address(this), <i>DAI</i>, <i>FLASH_AMOUNT</i>, <i>data</i>);</code></div>
+<div class="l" id="f0L186"><span class="n">186</span><code>    }</code></div>
+<p class="void">lines 187 to 189: comments or nothing</p>
+<div class="l" id="f0L190"><span class="n">190</span><code>    function <b class=k title="onFlashLoan(address,address,uint256,uint256,bytes) fits 0x23e30c8b, one of its functions">onFlashLoan</b>(address <i>initiator</i>, address, uint256, uint256, bytes calldata <i>data</i>) external returns (bytes32) {</code></div>
+<div class="l" id="f0L191"><span class="n">191</span><code>        require(msg.sender == <i>FLASH_LENDER</i>, &quot;FlashBorrower: Untrusted lender&quot;);</code></div>
+<div class="l" id="f0L192"><span class="n">192</span><code>        require(<i>initiator</i> == address(this), &quot;FlashBorrower: Untrusted loan initiator&quot;);</code></div>
+<div class="l" id="f0L193"><span class="n">193</span><code>        (bool <i>open</i>, bytes memory <i>params</i>, bytes memory <i>swapData</i>) = abi.decode(<i>data</i>, (bool, bytes, bytes));</code></div>
+<div class="l" id="f0L194"><span class="n">194</span><code>        if (<i>open</i>) {</code></div>
+<div class="l" id="f0L195"><span class="n">195</span><code>            <i>_open</i>(<i>params</i>, <i>swapData</i>);</code></div>
+<div class="l" id="f0L196"><span class="n">196</span><code>        } else {</code></div>
+<div class="l" id="f0L197"><span class="n">197</span><code>            <i>_close</i>(<i>params</i>, <i>swapData</i>);</code></div>
+<div class="l" id="f0L198"><span class="n">198</span><code>        }</code></div>
+<div class="l" id="f0L199"><span class="n">199</span><code>        return keccak256(&quot;ERC3156FlashBorrower.onFlashLoan&quot;);</code></div>
+<div class="l" id="f0L200"><span class="n">200</span><code>    }</code></div>
+<p class="void">lines 201 to 204: comments or nothing</p>
+<div class="l" id="f0L205"><span class="n">205</span><code>    function <b class=k title="uniswapV3SwapCallback(int256,int256,bytes) fits 0xfa461e33, one of its functions">uniswapV3SwapCallback</b>(int256 <i>amount0Delta</i>, int256 <i>amount1Delta</i>, bytes calldata <i>data</i>) external {</code></div>
+<div class="l" id="f0L206"><span class="n">206</span><code>        require(<i>amount0Delta</i> &gt; 0 || <i>amount1Delta</i> &gt; 0);</code></div>
+<div class="l" id="f0L207"><span class="n">207</span><code>        (bool <i>zeroForOne</i>, address <i>tokenIn</i>) = abi.decode(<i>data</i>, (bool, address));</code></div>
+<div class="l" id="f0L208"><span class="n">208</span><code>        if (<i>zeroForOne</i>) {</code></div>
+<div class="l" id="f0L209"><span class="n">209</span><code>            <i>IERC20</i>(<i>tokenIn</i>).<b class=k title="transfer(address,uint256) fits 0xa9059cbb, an id in its code">transfer</b>(msg.sender, uint256(<i>amount0Delta</i>));</code></div>
+<div class="l" id="f0L210"><span class="n">210</span><code>        } else {</code></div>
+<div class="l" id="f0L211"><span class="n">211</span><code>            <i>IERC20</i>(<i>tokenIn</i>).<b class=k title="transfer(address,uint256) fits 0xa9059cbb, an id in its code">transfer</b>(msg.sender, uint256(<i>amount1Delta</i>));</code></div>
+<div class="l" id="f0L212"><span class="n">212</span><code>        }</code></div>
+<div class="l" id="f0L213"><span class="n">213</span><code>    }</code></div>
+<div class="l" id="f0L214"><span class="n">214</span><code></code></div>
+<div class="l" id="f0L215"><span class="n">215</span><code></code></div>
+<div class="l" id="f0L216"><span class="n">216</span><code>    function <i>_open</i>(bytes memory <i>params</i>, bytes memory <i>swapData</i>) private {</code></div>
+<div class="l" id="f0L217"><span class="n">217</span><code>        <i>OpenParams</i> memory <i>p</i> = abi.decode(<i>params</i>, (<i>OpenParams</i>));</code></div>
+<div class="l" id="f0L218"><span class="n">218</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="supply(address,uint256,address,uint16) fits 0x617ba037, an id in its code">supply</b>(<i>DAI</i>, <i>FLASH_AMOUNT</i>, address(this), 0);</code></div>
+<div class="l" id="f0L219"><span class="n">219</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="borrow(address,uint256,uint256,uint16,address) fits 0xa415bcad, an id in its code">borrow</b>(<i>p</i>.<i>debtToken</i>, <i>p</i>.<i>borrowAmount</i>, 2, 0, address(this));</code></div>
+<div class="l" id="f0L220"><span class="n">220</span><code>        <i>_swap</i>(<i>p</i>.<i>dexId</i>, <i>swapData</i>);</code></div>
+<div class="l" id="f0L221"><span class="n">221</span><code>        uint256 <i>balance</i> = <i>IERC20</i>(<i>p</i>.<i>collateralToken</i>).<b class=k title="balanceOf(address) fits 0x70a08231, an id in its code">balanceOf</b>(address(this));</code></div>
+<div class="l" id="f0L222"><span class="n">222</span><code>        if (<i>p</i>.<i>collateralToken</i> != <i>WETH</i>) {</code></div>
+<div class="l" id="f0L223"><span class="n">223</span><code>            <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="supply(address,uint256,address,uint16) fits 0x617ba037, an id in its code">supply</b>(<i>WETH</i>, <i>p</i>.<i>wethAmount</i>, address(this), 0);</code></div>
+<div class="l" id="f0L224"><span class="n">224</span><code>        }</code></div>
+<div class="l" id="f0L225"><span class="n">225</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="supply(address,uint256,address,uint16) fits 0x617ba037, an id in its code">supply</b>(<i>p</i>.<i>collateralToken</i>, <i>balance</i>, address(this), 0);</code></div>
+<div class="l" id="f0L226"><span class="n">226</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="withdraw(address,uint256,address) fits 0x69328dec, an id in its code">withdraw</b>(<i>DAI</i>, type(uint256).max, address(this));</code></div>
+<div class="l" id="f0L227"><span class="n">227</span><code>    }</code></div>
+<p class="void">lines 228 to 230: comments or nothing</p>
+<div class="l" id="f0L231"><span class="n">231</span><code>    function <i>_close</i>(bytes memory <i>params</i>, bytes memory <i>swapData</i>) private {</code></div>
+<div class="l" id="f0L232"><span class="n">232</span><code>        <i>CloseParams</i> memory <i>p</i> = abi.decode(<i>params</i>, (<i>CloseParams</i>));</code></div>
+<div class="l" id="f0L233"><span class="n">233</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="supply(address,uint256,address,uint16) fits 0x617ba037, an id in its code">supply</b>(<i>DAI</i>, <i>FLASH_AMOUNT</i>, address(this), 0);</code></div>
+<div class="l" id="f0L234"><span class="n">234</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="withdraw(address,uint256,address) fits 0x69328dec, an id in its code">withdraw</b>(<i>p</i>.<i>collateralToken</i>, type(uint256).max, address(this));</code></div>
+<div class="l" id="f0L235"><span class="n">235</span><code>        if (<i>p</i>.<i>collateralToken</i> != <i>WETH</i>) {</code></div>
+<div class="l" id="f0L236"><span class="n">236</span><code>            <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="withdraw(address,uint256,address) fits 0x69328dec, an id in its code">withdraw</b>(<i>WETH</i>, type(uint256).max, address(this));</code></div>
+<div class="l" id="f0L237"><span class="n">237</span><code>        }</code></div>
+<div class="l" id="f0L238"><span class="n">238</span><code>        <i>_swap</i>(<i>p</i>.<i>dexId</i>, <i>swapData</i>);</code></div>
+<div class="l" id="f0L239"><span class="n">239</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="repay(address,uint256,uint256,address) fits 0x573ade81, an id in its code">repay</b>(<i>p</i>.<i>debtToken</i>, type(uint256).max, 2, address(this));</code></div>
+<div class="l" id="f0L240"><span class="n">240</span><code>        <i>IAavePool</i>(<i>AAVE_POOL</i>).<b class=k title="withdraw(address,uint256,address) fits 0x69328dec, an id in its code">withdraw</b>(<i>DAI</i>, <i>FLASH_AMOUNT</i>, address(this));</code></div>
+<div class="l" id="f0L241"><span class="n">241</span><code>        if (<i>p</i>.<i>debtToken</i> != <i>WETH</i>) {</code></div>
+<div class="l" id="f0L242"><span class="n">242</span><code>            <i>_swapAll</i>(<i>p</i>.<i>leftoverDexId</i>, <i>p</i>.<i>leftoverPool</i>, <i>p</i>.<i>debtToken</i>);</code></div>
+<div class="l" id="f0L243"><span class="n">243</span><code>        }</code></div>
+<div class="l" id="f0L244"><span class="n">244</span><code>    }</code></div>
+<div class="l" id="f0L245"><span class="n">245</span><code></code></div>
+<div class="l" id="f0L246"><span class="n">246</span><code>    function <i>_swapAll</i>(uint256 <i>dexId</i>, address <i>pool</i>, address <i>tokenIn</i>) private {</code></div>
+<div class="l" id="f0L247"><span class="n">247</span><code>        uint256 <i>amountIn</i> = <i>IERC20</i>(<i>tokenIn</i>).<b class=k title="balanceOf(address) fits 0x70a08231, an id in its code">balanceOf</b>(address(this));</code></div>
+<div class="l" id="f0L248"><span class="n">248</span><code>        if (<i>dexId</i> == 0) {</code></div>
+<div class="l" id="f0L249"><span class="n">249</span><code>            (uint256 <i>reserveIn</i>, uint256 <i>reserveOut</i>) = <i>_reserves</i>(<i>pool</i>, <i>tokenIn</i>, <i>WETH</i>);</code></div>
+<div class="l" id="f0L250"><span class="n">250</span><code>            <i>_swapV2</i>(<i>V2Swap</i>(<i>pool</i>, <i>tokenIn</i>, <i>WETH</i>, <i>amountIn</i>, <i>_getAmountOut</i>(<i>amountIn</i>, <i>reserveIn</i>, <i>reserveOut</i>)));</code></div>
+<div class="l" id="f0L251"><span class="n">251</span><code>        } else if (<i>dexId</i> == 1) {</code></div>
+<div class="l" id="f0L252"><span class="n">252</span><code>            <i>_swapV3</i>(<i>V3Swap</i>(<i>pool</i>, <i>tokenIn</i>, <i>WETH</i>, <i>amountIn</i>));</code></div>
+<div class="l" id="f0L253"><span class="n">253</span><code>        } else if (<i>dexId</i> == 2) {</code></div>
+<div class="l" id="f0L254"><span class="n">254</span><code>            <i>_swapBalancer</i>(<i>BalancerSwap</i>(<i>pool</i>, <i>tokenIn</i>, <i>WETH</i>, <i>amountIn</i>));</code></div>
+<div class="l" id="f0L255"><span class="n">255</span><code>        } else {</code></div>
+<div class="l" id="f0L256"><span class="n">256</span><code>            revert(&quot;Unsupported dexId&quot;);</code></div>
+<div class="l" id="f0L257"><span class="n">257</span><code>        }</code></div>
+<div class="l" id="f0L258"><span class="n">258</span><code>    }</code></div>
+<div class="l" id="f0L259"><span class="n">259</span><code></code></div>
+<div class="l" id="f0L260"><span class="n">260</span><code>    function <i>_swap</i>(uint256 <i>dexId</i>, bytes memory <i>data</i>) private {</code></div>
+<div class="l" id="f0L261"><span class="n">261</span><code>        if (<i>dexId</i> == 0) {</code></div>
+<div class="l" id="f0L262"><span class="n">262</span><code>            <i>_swapV2</i>(abi.decode(<i>data</i>, (<i>V2Swap</i>)));</code></div>
+<div class="l" id="f0L263"><span class="n">263</span><code>        } else if (<i>dexId</i> == 1) {</code></div>
+<div class="l" id="f0L264"><span class="n">264</span><code>            <i>_swapV3</i>(abi.decode(<i>data</i>, (<i>V3Swap</i>)));</code></div>
+<div class="l" id="f0L265"><span class="n">265</span><code>        } else if (<i>dexId</i> == 2) {</code></div>
+<div class="l" id="f0L266"><span class="n">266</span><code>            <i>_swapBalancer</i>(abi.decode(<i>data</i>, (<i>BalancerSwap</i>)));</code></div>
+<div class="l" id="f0L267"><span class="n">267</span><code>        } else {</code></div>
+<div class="l" id="f0L268"><span class="n">268</span><code>            revert(&quot;Unsupported dexId&quot;);</code></div>
+<div class="l" id="f0L269"><span class="n">269</span><code>        }</code></div>
+<div class="l" id="f0L270"><span class="n">270</span><code>    }</code></div>
+<div class="l" id="f0L271"><span class="n">271</span><code></code></div>
+<div class="l" id="f0L272"><span class="n">272</span><code>    function <i>_swapBalancer</i>(<i>BalancerSwap</i> memory <i>p</i>) private {</code></div>
+<div class="l" id="f0L273"><span class="n">273</span><code>        bytes32 <i>poolId</i> = <i>IBalancerPool</i>(<i>p</i>.<i>pool</i>).<b class=k title="getPoolId() fits 0x38fff2d0, an id in its code">getPoolId</b>();</code></div>
+<div class="l" id="f0L274"><span class="n">274</span><code>        <i>IBalancerVault</i>(<i>BALANCER_VAULT</i>).<b class=k title="swap((bytes32,uint8,address,address,uint256,bytes),(address,bool,address,bool),uint256,uint256) fits 0x52bbbe29, an id in its code">swap</b>(</code></div>
+<div class="l" id="f0L275"><span class="n">275</span><code>            <i>IBalancerVault</i>.<i>SingleSwap</i>(<i>poolId</i>, <i>IBalancerVault</i>.<i>SwapKind</i>.<i>GIVEN_IN</i>, <i>p</i>.<i>tokenIn</i>, <i>p</i>.<i>tokenOut</i>, <i>p</i>.<i>amountIn</i>, new bytes(0)),</code></div>
+<div class="l" id="f0L276"><span class="n">276</span><code>            <i>IBalancerVault</i>.<i>FundManagement</i>(address(this), false, payable(address(this)), false),</code></div>
+<div class="l" id="f0L277"><span class="n">277</span><code>            0,</code></div>
+<div class="l" id="f0L278"><span class="n">278</span><code>            type(uint256).max</code></div>
+<div class="l" id="f0L279"><span class="n">279</span><code>        );</code></div>
+<div class="l" id="f0L280"><span class="n">280</span><code>    }</code></div>
+<div class="l" id="f0L281"><span class="n">281</span><code></code></div>
+<div class="l" id="f0L282"><span class="n">282</span><code>    function <i>_reserves</i>(address <i>pool</i>, address <i>tokenA</i>, address <i>tokenB</i>) private view returns (uint256 <i>reserveA</i>, uint256 <i>reserveB</i>) {</code></div>
+<div class="l" id="f0L283"><span class="n">283</span><code>        (uint256 <i>reserve0</i>, uint256 <i>reserve1</i>,) = <i>IUniswapV2Pair</i>(<i>pool</i>).<b class=k title="getReserves() fits 0x0902f1ac, an id in its code">getReserves</b>();</code></div>
+<div class="l" id="f0L284"><span class="n">284</span><code>        (<i>reserveA</i>, <i>reserveB</i>) = <i>tokenA</i> &lt; <i>tokenB</i> ? (<i>reserve0</i>, <i>reserve1</i>) : (<i>reserve1</i>, <i>reserve0</i>);</code></div>
+<div class="l" id="f0L285"><span class="n">285</span><code>    }</code></div>
+<div class="l" id="f0L286"><span class="n">286</span><code></code></div>
+<div class="l" id="f0L287"><span class="n">287</span><code></code></div>
+<div class="l" id="f0L288"><span class="n">288</span><code>    function <i>_getAmountOut</i>(uint256 <i>amountIn</i>, uint256 <i>reserveIn</i>, uint256 <i>reserveOut</i>) private pure returns (uint256) {</code></div>
+<div class="l" id="f0L289"><span class="n">289</span><code>        require(<i>amountIn</i> &gt; 0, &quot;UniswapV2Library: INSUFFICIENT_INPUT_AMOUNT&quot;);</code></div>
+<div class="l" id="f0L290"><span class="n">290</span><code>        require(<i>reserveIn</i> &gt; 0 &amp;&amp; <i>reserveOut</i> &gt; 0, &quot;UniswapV2Library: INSUFFICIENT_LIQUIDITY&quot;);</code></div>
+<div class="l" id="f0L291"><span class="n">291</span><code>        uint256 <i>amountInWithFee</i> = <i>amountIn</i> * 997;</code></div>
+<div class="l" id="f0L292"><span class="n">292</span><code>        uint256 <i>numerator</i> = <i>amountInWithFee</i> * <i>reserveOut</i>;</code></div>
+<div class="l" id="f0L293"><span class="n">293</span><code>        uint256 <i>denominator</i> = <i>reserveIn</i> * 1000 + <i>amountInWithFee</i>;</code></div>
+<div class="l" id="f0L294"><span class="n">294</span><code>        return <i>numerator</i> / <i>denominator</i>;</code></div>
+<div class="l" id="f0L295"><span class="n">295</span><code>    }</code></div>
+<div class="l" id="f0L296"><span class="n">296</span><code></code></div>
+<div class="l" id="f0L297"><span class="n">297</span><code></code></div>
+<div class="l" id="f0L298"><span class="n">298</span><code>    function <i>_swapV2</i>(<i>V2Swap</i> memory <i>p</i>) private {</code></div>
+<div class="l" id="f0L299"><span class="n">299</span><code>        <i>IUniswapV2Pair</i> <i>pair</i> = <i>IUniswapV2Pair</i>(<i>p</i>.<i>pool</i>);</code></div>
+<div class="l" id="f0L300"><span class="n">300</span><code>        <i>IERC20</i>(<i>p</i>.<i>tokenIn</i>).<b class=k title="transfer(address,uint256) fits 0xa9059cbb, an id in its code">transfer</b>(address(<i>pair</i>), <i>p</i>.<i>amountIn</i>);</code></div>
+<div class="l" id="f0L301"><span class="n">301</span><code>        (uint256 <i>amount0Out</i>, uint256 <i>amount1Out</i>) = <i>p</i>.<i>tokenIn</i> &lt; <i>p</i>.<i>tokenOut</i> ? (uint256(0), <i>p</i>.<i>amountOut</i>) : (<i>p</i>.<i>amountOut</i>, uint256(0));</code></div>
+<div class="l" id="f0L302"><span class="n">302</span><code>        <i>pair</i>.<b class=k title="swap(uint256,uint256,address,bytes) fits 0x022c0d9f, an id in its code">swap</b>(<i>amount0Out</i>, <i>amount1Out</i>, address(this), new bytes(0));</code></div>
+<div class="l" id="f0L303"><span class="n">303</span><code>    }</code></div>
+<div class="l" id="f0L304"><span class="n">304</span><code></code></div>
+<div class="l" id="f0L305"><span class="n">305</span><code>    function <i>_swapV3</i>(<i>V3Swap</i> memory <i>p</i>) private {</code></div>
+<div class="l" id="f0L306"><span class="n">306</span><code>        address <i>pool</i> = <i>p</i>.<i>pool</i>;</code></div>
+<div class="l" id="f0L307"><span class="n">307</span><code>        address <i>tokenIn</i> = <i>p</i>.<i>tokenIn</i>;</code></div>
+<div class="l" id="f0L308"><span class="n">308</span><code>        address <i>tokenOut</i> = <i>p</i>.<i>tokenOut</i>;</code></div>
+<div class="l" id="f0L309"><span class="n">309</span><code>        bool <i>zeroForOne</i> = <i>tokenIn</i> &lt; <i>tokenOut</i>;</code></div>
+<div class="l" id="f0L310"><span class="n">310</span><code></code></div>
+<div class="l" id="f0L311"><span class="n">311</span><code>        uint160 <i>priceLimit</i> = <i>zeroForOne</i> ? 4295128749 : 1461446703485210103287273052203988822378723970341;</code></div>
+<div class="l" id="f0L312"><span class="n">312</span><code>        bytes memory <i>data</i> = abi.encode(<i>zeroForOne</i>, <i>tokenIn</i>);</code></div>
+<div class="l" id="f0L313"><span class="n">313</span><code>        <i>IUniswapV3Pool</i>(<i>pool</i>).<b class=k title="swap(address,bool,int256,uint160,bytes) fits 0x128acb08, an id in its code">swap</b>(address(this), <i>zeroForOne</i>, int256(<i>p</i>.<i>amountIn</i>), <i>priceLimit</i>, <i>data</i>);</code></div>
+<div class="l" id="f0L314"><span class="n">314</span><code>    }</code></div>
+<div class="l" id="f0L315"><span class="n">315</span><code></code></div>
+<div class="l" id="f0L316"><span class="n">316</span><code></code></div>
+<div class="l" id="f0L317"><span class="n">317</span><code>    function <i>_safeApprove</i>(address <i>token</i>, address <i>spender</i>, uint256 <i>amount</i>) private {</code></div>
+<div class="l" id="f0L318"><span class="n">318</span><code>        (bool <i>success</i>, bytes memory <i>data</i>) = <i>token</i>.call(abi.encodeWithSelector(<i>IERC20</i>.<b class=k title="approve(address,uint256) fits 0x095ea7b3, an id in its code">approve</b>.selector, <i>spender</i>, <i>amount</i>));</code></div>
+<div class="l" id="f0L319"><span class="n">319</span><code>        require(<i>success</i> &amp;&amp; (<i>data</i>.length == 0 || abi.decode(<i>data</i>, (bool))), &quot;SA&quot;);</code></div>
+<div class="l" id="f0L320"><span class="n">320</span><code>    }</code></div>
+<div class="l" id="f0L321"><span class="n">321</span><code>}</code></div>
+<div class="l" id="f0L322"><span class="n">322</span><code></code></div>
+</section>
+<details class="words"><summary>The miner’s words. Nobody has checked them.</summary>
+<h3>In <code>Main.sol</code></h3>
+<div><span>line 1</span><pre>// SPDX-License-Identifier: UNLICENSED</pre></div>
+<div><span>line 4</span><pre>// Written back from the bytecode of 0x452e253eeb3bb16e40337d647c01b6c910aa84b3. This is not the author&#x27;s file.</pre></div>
+<div><span>line 5</span><pre>// It compiles to the same code; the hash of the source text at the very end is not compared.</pre></div>
+<div><span>line 6</span><pre>//</pre></div>
+<div><span>line 7</span><pre>// What it is for: one owner opens or closes a leveraged position on Aave V3 in a single transaction. A flash</pre></div>
+<div><span>line 8</span><pre>// loan of 100 million DAI from Maker serves as collateral for a moment, so that debt can be taken (or paid back)</pre></div>
+<div><span>line 9</span><pre>// before the real collateral is there. Three kinds of pools can do the swap in the middle: Uniswap V2, Uniswap V3</pre></div>
+<div><span>line 10</span><pre>// and Balancer. The owner&#x27;s own stake, WETH, lies in this contract.</pre></div>
+<div><span>line 11</span><pre>//</pre></div>
+<div><span>line 12</span><pre>// DO NOT USE. On July 3, 2024 27.349 WETH were taken out of it: uniswapV3SwapCallback below does not check who</pre></div>
+<div><span>line 13</span><pre>// calls it. This text is here to explain that, not to be deployed.</pre></div>
+<div><span>line 14</span><pre>//</pre></div>
+<div><span>line 15</span><pre>// Where the names come from:</pre></div>
+<div><span>line 16</span><pre>// - Certain: the fixed addresses and the error texts, which stand in the bytecode, and the functions of Maker, Aave,</pre></div>
+<div><span>line 17</span><pre>//   Uniswap and Balancer that it calls or answers.</pre></div>
+<div><span>line 18</span><pre>// - From public databases, and their four-byte ids fit: setOwner, approveTokens, customCall.</pre></div>
+<div><span>line 19</span><pre>// - Nobody knows the name with the id 0x9425dd93. The one below was made up by a search so that the id fits.</pre></div>
+<div><span>line 20</span><pre>// - Ours: the contract&#x27;s name, all structs and their fields, internal functions, arguments, variables and constants.</pre></div>
+<div><span>line 80</span><pre>// Fixed in the bytecode; that they are constants with these names is our guess.</pre></div>
+<div><span>line 88</span><pre>// dexId: 0 = Uniswap V2, 1 = Uniswap V3, 2 = Balancer</pre></div>
+<div><span>line 94</span><pre>// WETH of this contract to add when the collateral is another token</pre></div>
+<div><span>line 101</span><pre>// where to turn the rest of the debt token into WETH</pre></div>
+<div><span>line 129</span><pre>// The deployed code does not hold the constructor; this follows the data of the transaction that made the contract.</pre></div>
+<div><span>line 130</span><pre>// There the owner&#x27;s address was written into the code. We left it out: it is the same address that made the contract.</pre></div>
+<div><span>line 136</span><pre>// USDC</pre></div>
+<div><span>line 138</span><pre>// USDT</pre></div>
+<div><span>line 139</span><pre>// wstETH</pre></div>
+<div><span>line 140</span><pre>// WBTC</pre></div>
+<div><span>line 141</span><pre>// weETH</pre></div>
+<div><span>line 142</span><pre>// rETH</pre></div>
+<div><span>line 165</span><pre>/// Lets others move tokens that belong to this contract.</pre></div>
+<div><span>line 172</span><pre>/// The owner can make this contract call anything. This is also the way to take tokens out.</pre></div>
+<div><span>line 182</span><pre>/// Starts everything. `data` holds (bool open, bytes params, bytes swapData). Its real name is unknown;</pre></div>
+<div><span>line 183</span><pre>/// this one only fits the id. Up to December 25, 2026 nobody had called it.</pre></div>
+<div><span>line 188</span><pre>/// Maker calls this with the DAI. Both questions are asked here: who calls, and who asked for the loan.</pre></div>
+<div><span>line 189</span><pre>/// Maker then takes the DAI back by itself, through the approval given in the constructor.</pre></div>
+<div><span>line 202</span><pre>/// A Uniswap V3 pool calls this during a swap and expects to be paid.</pre></div>
+<div><span>line 203</span><pre>/// THE CAUSE OF THE LOSS: nothing here asks whether msg.sender is a pool, or whether a swap is running.</pre></div>
+<div><span>line 204</span><pre>/// Whoever calls names the token and the amount and gets it. A check like the one in onFlashLoan is missing.</pre></div>
+<div><span>line 215</span><pre>/// Loaned DAI in as collateral, debt out, swap, real collateral in, loaned DAI out again.</pre></div>
+<div><span>line 229</span><pre>/// Loaned DAI in as collateral, real collateral out, swap, debt paid, loaned DAI out again.</pre></div>
+<div><span>line 230</span><pre>/// The WETH stays in this contract.</pre></div>
+<div><span>line 287</span><pre>/// The formula of Uniswap&#x27;s own V2 library.</pre></div>
+<div><span>line 297</span><pre>/// The amount to receive comes from the caller or from _getAmountOut.</pre></div>
+<div><span>line 310</span><pre>// The first limit is ten above the lowest price a pool knows, the second one below the highest.</pre></div>
+<div><span>line 316</span><pre>/// The error text is the one of Uniswap&#x27;s TransferHelper.</pre></div>
+</details>
+<div class="end">
+<p>A name that fits is still only a name. Nothing makes a function do what it is called. What it does stands in its lines.</p>
+<p>The compiler proves the program and says nothing about words. This page takes them out of the way. It does not say whether the program is safe.</p>
+<p>Anybody can make it again from the answer and the chain, with <code>missing read</code> from <a href="https://github.com/nobosslab/missing-source">our code</a>.</p>
+</div>
+</main>
+</body>
+</html>
